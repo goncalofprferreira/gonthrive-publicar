@@ -1,0 +1,35 @@
+{
+  "P-04": {
+    "estado": "publicado",
+    "publicado": "2026-12-01T01:49:12.171Z",
+    "ig": {
+      "id": "18346607593272550",
+      "permalink": "https://www.instagram.com/p/DgY1jJulRFW/"
+    },
+    "fb": {
+      "id": "1507905375729537_122109892581554626"
+    },
+    "metricas": []
+  },
+  "R09": {
+    "estado": "agendado",
+    "quando": "2026-12-01T19:30:00.000Z"
+  },
+  "P-05": {
+    "estado": "publicado",
+    "publicado": "2026-12-01T01:52:50.453Z",
+    "ig": {
+      "id": "18097055606694600",
+      "permalink": "https://www.instagram.com/p/DgY1ukoCL_7/"
+    },
+    "fb": {
+      "id": "1507905375729537_122109894765554626"
+    },
+    "metricas": [],
+    "nota": "IG publicado à mão pelo Gonçalo; FB pela API."
+  },
+  "R03": {
+    "estado": "agendado",
+    "quando": "2026-12-01T12:30:00.000Z"
+  }
+}

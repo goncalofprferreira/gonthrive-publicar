@@ -1,0 +1,9 @@
+{
+  "nota": "IDs da ligação à Meta (25/11/2026). O token NÃO está aqui: vem da variável de utilizador META_TOKEN (utilizador de sistema «Painel», nunca expira).",
+  "api": "https://graph.facebook.com/v23.0",
+  "app": "Gonthrive Painel (1675901467456616, modo Desenvolvimento)",
+  "utilizador_sistema": "Painel (61596939990725)",
+  "pagina_facebook": { "nome": "Gonthrive", "id": "1507905375729537" },
+  "instagram": { "username": "gonthrive", "id": "17841417286056114" },
+  "permissoes": ["business_management", "instagram_basic", "instagram_content_publish", "instagram_manage_comments", "instagram_manage_insights", "pages_manage_posts", "pages_read_engagement", "pages_show_list", "read_insights"]
+}

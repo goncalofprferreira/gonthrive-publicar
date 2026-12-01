@@ -1,0 +1,55 @@
+// Corre no GitHub Actions (.github/workflows/publicar.yml, escrito pelo painel a cada agendamento).
+// Publica no Instagram e na página de Facebook o que o painel agendou, à hora marcada, e recolhe as métricas às 48 h e
+// aos 7 dias. Os ficheiros estão aqui nos mesmos caminhos que em SITES/Conteudo; o estado é maquina/publicacoes.json.
+// Teste sem publicar nada: node nuvem.js teste
+const fs = require('fs'), path = require('path');
+const meta = require('./painel/meta.js');
+const ESTADO = path.join(__dirname, 'maquina', 'publicacoes.json');
+const ler = () => JSON.parse(fs.readFileSync(ESTADO, 'utf8'));
+const gravar = e => fs.writeFileSync(ESTADO, JSON.stringify(e, null, 2));
+const espera = ms => new Promise(r => setTimeout(r, Math.max(0, ms)));
+const ficheiro = rel => path.join(__dirname, rel.replace(/^\/ficheiros\//, ''));
+const HORA = 3600 * 1000, JANELA = 15 * 60 * 1000;   // a corrida é marcada 7 min antes; o GitHub pode atrasá-la
+
+async function reel(p) {   // prepara o vídeo antes da hora e publica-o à hora certa
+  const f = ficheiro(p.peca.video), legenda = p.peca.legenda || '';
+  const c = await meta.graph('POST', `/${meta.IG}/media`, { media_type: 'REELS', upload_type: 'resumable', caption: legenda, share_to_feed: 'true' });
+  await meta.enviarFicheiro(c.uri, f, meta.token());
+  await meta.esperarContentor(c.id);
+  await espera(Date.parse(p.quando) - Date.now());
+  const pub = await meta.graph('POST', `/${meta.IG}/media_publish`, { creation_id: c.id });
+  p.ig = { id: pub.id, permalink: (await meta.graph('GET', `/${pub.id}`, { fields: 'permalink' })).permalink };
+  try { p.fb = await meta.reelFacebook(f, meta.legendaFB(legenda)); } catch (err) { p.erro_fb = String(err.message || err); }
+}
+async function carrossel(p) {   // leva cerca de 1,5 min a montar: começa antes
+  await espera(Date.parse(p.quando) - Date.now() - 90 * 1000);
+  const r = await meta.carrossel(p.peca.imagens.map(ficheiro), p.peca.legenda || '');
+  p.ig = r.ig; p.fb = r.fb;
+}
+
+(async () => {
+  if (process.argv[2] === 'teste') {
+    const c = await meta.graph('GET', `/${meta.IG}`, { fields: 'username,media_count' });
+    return console.log('ligação à Meta OK:', c.username, c.media_count, 'publicações');
+  }
+  const e = ler();
+  const prontos = Object.entries(e)
+    .filter(([, p]) => p.estado === 'agendado' && p.peca && Date.parse(p.quando) - Date.now() <= JANELA)
+    .sort((a, b) => Date.parse(a[1].quando) - Date.parse(b[1].quando));
+  for (const [item, p] of prontos) {
+    try { await (p.peca.video ? reel(p) : carrossel(p)); p.estado = 'publicado'; p.publicado = new Date().toISOString(); p.metricas = []; }
+    catch (err) { p.estado = 'falhou'; p.erro = String(err.message || err); }
+    gravar(e);
+    console.log(item, p.estado, p.ig?.permalink || p.erro || '');
+  }
+  for (const [item, p] of Object.entries(e)) {
+    if (p.estado !== 'publicado') continue;
+    for (const [tipo, h] of [['48h', 48], ['7d', 168]]) {
+      if (Date.now() - Date.parse(p.publicado) < h * HORA || (p.metricas || []).some(m => m.tipo === tipo)) continue;
+      const video = !!p.peca?.video;
+      (p.metricas ||= []).push({ tipo, ts: new Date().toISOString(), ig: p.ig ? await meta.metricasIG(p.ig.id, video) : {}, fb: p.fb && video ? await meta.metricasFB(p.fb.id) : {} });
+      gravar(e);
+      console.log(item, 'métricas', tipo);
+    }
+  }
+})().catch(err => { console.error(err); process.exit(1); });
