@@ -12,17 +12,17 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-01T02:27:29.142Z",
+      "ts": "2026-12-01T12:33:40.954Z",
       "ig": {
-        "views": 13,
-        "reach": 2,
+        "views": 582,
+        "reach": 111,
         "saved": 0,
-        "shares": 1,
+        "shares": 7,
         "comments": 0,
-        "likes": 1,
-        "total_interactions": 3,
-        "follows": 0,
-        "profile_visits": 1
+        "likes": 9,
+        "total_interactions": 19,
+        "follows": 4,
+        "profile_visits": 38
       },
       "fb": {}
     }
@@ -41,29 +41,30 @@
     "nota": "IG publicado à mão pelo Gonçalo; FB pela API.",
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-01T02:27:31.006Z",
+      "ts": "2026-12-01T12:33:42.954Z",
       "ig": {
-        "views": 11,
-        "reach": 2,
+        "views": 268,
+        "reach": 99,
         "saved": 0,
-        "shares": 0,
+        "shares": 2,
         "comments": 0,
-        "likes": 0,
-        "total_interactions": 0,
+        "likes": 4,
+        "total_interactions": 8,
         "follows": 0,
-        "profile_visits": 1
+        "profile_visits": 6
       },
       "fb": {}
     }
   },
   "R03": {
-    "estado": "agendado",
+    "estado": "falhou",
     "quando": "2026-12-01T12:30:00.000Z",
     "peca": {
       "legenda": "Na época baixa (novembro a março) um alojamento com dois apartamentos fatura entre 13 000 e 14 000 € e entrega entre 2 000 e 2 500 € às plataformas. É a época mais fraca. Agora imagine a época alta. Com um site seu, o hóspede reserva consigo, e a comissão fica em casa.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #reservasdiretas #booking #turismoportugal",
       "video": "/ficheiros/producao/videos/c003/c003.mp4",
       "duracao": 40.5
-    }
+    },
+    "erro": "envio do ficheiro falhou: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   },
   "R09": {
     "estado": "agendado",
