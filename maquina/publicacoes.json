@@ -113,29 +113,23 @@
       ]
     },
     "ig": {
-      "id": "18156108934558037",
-      "permalink": "https://www.instagram.com/p/DgaW4DVCaOV/"
+      "id": "18103863353408852",
+      "permalink": "https://www.instagram.com/p/DgaXhDYFUcw/"
     },
     "fb": {
-      "id": "1507905375729537_122110221525554626"
+      "id": "1507905375729537_122110226319554626"
     },
-    "publicado": "2026-12-01T15:59:46.916Z",
+    "publicado": "2026-12-01T16:05:14.147Z",
     "metricas": [],
-    "atual": {
-      "tipo": "agora",
-      "ts": "2026-12-01T15:59:57.091Z",
+    "antes": {
       "ig": {
-        "views": 0,
-        "reach": 0,
-        "saved": 0,
-        "shares": 0,
-        "comments": 0,
-        "likes": 0,
-        "total_interactions": 0,
-        "follows": 0,
-        "profile_visits": 0
+        "id": "18156108934558037",
+        "permalink": "https://www.instagram.com/p/DgaW4DVCaOV/"
       },
-      "fb": {}
+      "fb": {
+        "id": "1507905375729537_122110221525554626"
+      },
+      "nota": "apagado a 01/12: «terra» no passo 1"
     }
   },
   "R09": {
