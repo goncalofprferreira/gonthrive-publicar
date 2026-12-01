@@ -45,7 +45,8 @@ async function carrossel(p) {   // leva cerca de 1,5 min a montar: começa antes
   for (const [item, p] of Object.entries(e)) {
     if (p.estado !== 'publicado') continue;
     // números de agora, de hora a hora nos primeiros 8 dias (página Métricas do painel)
-    if (p.ig && Date.now() - Date.parse(p.publicado) < 8 * 24 * HORA && !(p.atual && p.atual.fb && Object.keys(p.atual.fb).length === 0 && p.fb) && !(p.atual && Date.now() - Date.parse(p.atual.ts) < 50 * 60 * 1000)) {
+    const semFB = p.fb && !Object.keys(p.atual?.fb || {}).length;   // carrosséis lidos antes de 01/12 sem números do Facebook
+    if (p.ig && Date.now() - Date.parse(p.publicado) < 8 * 24 * HORA && (semFB || !(p.atual && Date.now() - Date.parse(p.atual.ts) < 50 * 60 * 1000))) {
       const video = !!p.peca?.video;
       p.atual = { tipo: 'agora', ts: new Date().toISOString(), ig: await meta.metricasIG(p.ig.id, video), fb: p.fb ? await meta.metricasFB(p.fb.id, video) : {} };
       gravar(e);
