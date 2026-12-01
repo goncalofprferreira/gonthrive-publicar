@@ -87,22 +87,22 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-01T15:59:52.139Z",
+      "ts": "2026-12-01T16:50:33.469Z",
       "ig": {
-        "views": 271,
-        "reach": 141,
+        "views": 298,
+        "reach": 163,
         "saved": 0,
         "shares": 3,
         "comments": 2,
         "likes": 7,
         "total_interactions": 14,
-        "ig_reels_avg_watch_time": 10262,
-        "ig_reels_video_view_total_time": 1734334
+        "ig_reels_avg_watch_time": 9631,
+        "ig_reels_video_view_total_time": 1839567
       },
       "fb": {
-        "blue_reels_play_count": 202,
-        "fb_reels_total_plays": 220,
-        "post_video_avg_time_watched": 5814,
+        "blue_reels_play_count": 211,
+        "fb_reels_total_plays": 232,
+        "post_video_avg_time_watched": 5942,
         "post_video_followers": 0
       }
     }
