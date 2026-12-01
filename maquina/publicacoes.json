@@ -9,7 +9,23 @@
     "fb": {
       "id": "1507905375729537_122109892581554626"
     },
-    "metricas": []
+    "metricas": [],
+    "atual": {
+      "tipo": "agora",
+      "ts": "2026-12-01T02:27:29.142Z",
+      "ig": {
+        "views": 13,
+        "reach": 2,
+        "saved": 0,
+        "shares": 1,
+        "comments": 0,
+        "likes": 1,
+        "total_interactions": 3,
+        "follows": 0,
+        "profile_visits": 1
+      },
+      "fb": {}
+    }
   },
   "P-05": {
     "estado": "publicado",
@@ -22,7 +38,23 @@
       "id": "1507905375729537_122109894765554626"
     },
     "metricas": [],
-    "nota": "IG publicado à mão pelo Gonçalo; FB pela API."
+    "nota": "IG publicado à mão pelo Gonçalo; FB pela API.",
+    "atual": {
+      "tipo": "agora",
+      "ts": "2026-12-01T02:27:31.006Z",
+      "ig": {
+        "views": 11,
+        "reach": 2,
+        "saved": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0,
+        "total_interactions": 0,
+        "follows": 0,
+        "profile_visits": 1
+      },
+      "fb": {}
+    }
   },
   "R03": {
     "estado": "agendado",
