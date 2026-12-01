@@ -9,7 +9,7 @@ const ler = () => JSON.parse(fs.readFileSync(ESTADO, 'utf8'));
 const gravar = e => fs.writeFileSync(ESTADO, JSON.stringify(e, null, 2));
 const espera = ms => new Promise(r => setTimeout(r, Math.max(0, ms)));
 const ficheiro = rel => path.join(__dirname, rel.replace(/^\/ficheiros\//, ''));
-const HORA = 3600 * 1000, JANELA = 15 * 60 * 1000;   // a corrida é marcada 7 min antes; o GitHub pode atrasá-la
+const HORA = 3600 * 1000, JANELA = 15 * 60 * 1000;   // a corrida é marcada 10 min antes; o GitHub pode atrasá-la
 
 async function reel(p) {   // prepara o vídeo antes da hora e publica-o à hora certa
   const f = ficheiro(p.peca.video), legenda = p.peca.legenda || '';
