@@ -12,17 +12,17 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-01T13:46:00.475Z",
+      "ts": "2026-12-01T14:46:02.108Z",
       "ig": {
-        "views": 901,
-        "reach": 183,
+        "views": 1051,
+        "reach": 217,
         "saved": 0,
         "shares": 8,
         "comments": 0,
         "likes": 10,
         "total_interactions": 21,
         "follows": 7,
-        "profile_visits": 63
+        "profile_visits": 70
       },
       "fb": {}
     }
@@ -41,17 +41,17 @@
     "nota": "IG publicado à mão pelo Gonçalo; FB pela API.",
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-01T13:46:03.797Z",
+      "ts": "2026-12-01T14:46:04.377Z",
       "ig": {
-        "views": 397,
-        "reach": 154,
+        "views": 446,
+        "reach": 191,
         "saved": 0,
         "shares": 2,
         "comments": 0,
         "likes": 5,
         "total_interactions": 9,
         "follows": 0,
-        "profile_visits": 10
+        "profile_visits": 12
       },
       "fb": {}
     }
@@ -75,22 +75,22 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-01T13:46:07.477Z",
+      "ts": "2026-12-01T14:46:06.386Z",
       "ig": {
-        "views": 109,
-        "reach": 54,
+        "views": 163,
+        "reach": 84,
         "saved": 0,
         "shares": 1,
         "comments": 2,
         "likes": 5,
         "total_interactions": 9,
-        "ig_reels_avg_watch_time": 13204,
-        "ig_reels_video_view_total_time": 805484
+        "ig_reels_avg_watch_time": 12234,
+        "ig_reels_video_view_total_time": 1137827
       },
       "fb": {
-        "blue_reels_play_count": 11,
-        "fb_reels_total_plays": 13,
-        "post_video_avg_time_watched": 0,
+        "blue_reels_play_count": 28,
+        "fb_reels_total_plays": 33,
+        "post_video_avg_time_watched": 4799,
         "post_video_followers": 0
       }
     }
