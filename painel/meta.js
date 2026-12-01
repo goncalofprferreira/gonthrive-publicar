@@ -134,11 +134,11 @@ function aprovadoParaPublicar(item) {   // vídeo aprovado (e corrigido, se foi 
 
 // ---------- Nuvem ----------
 const git = (...a) => execSync('git ' + a.join(' '), { cwd: NUVEM, encoding: 'utf8', windowsHide: true, stdio: 'pipe' });
-// O GitHub corre o nuvem.js 7 min antes de cada hora marcada (pode atrasar uns minutos; o vídeo é preparado antes e
+// O GitHub corre o nuvem.js 10 min antes de cada hora marcada (pode atrasar uns minutos; o vídeo é preparado antes e
 // publicado à hora certa) e de hora a hora, para os atrasados e as métricas. As horas cron são UTC.
 function workflow(e) {
   const crons = Object.values(e).filter(p => p.estado === 'agendado').map(p => {
-    const d = new Date(Date.parse(p.quando) - 7 * 60 * 1000);
+    const d = new Date(Date.parse(p.quando) - 10 * 60 * 1000);
     return `    - cron: '${d.getUTCMinutes()} ${d.getUTCHours()} ${d.getUTCDate()} ${d.getUTCMonth() + 1} *'`;
   });
   return `name: publicar
