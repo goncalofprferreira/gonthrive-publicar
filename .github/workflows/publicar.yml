@@ -1,0 +1,23 @@
+name: publicar
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '41 7-21 * * *'
+    - cron: '23 19 1 12 *'
+concurrency: { group: publicar, cancel-in-progress: false }
+permissions: { contents: write }
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node nuvem.js teste && node nuvem.js
+        env: { META_TOKEN: ${{ secrets.META_TOKEN }} }
+      - if: always()
+        run: |
+          git config user.name painel && git config user.email painel@users.noreply.github.com
+          git add maquina/publicacoes.json
+          git diff --cached --quiet || (git commit -q -m "estado das publicações" && git pull -q --rebase && git push -q)
