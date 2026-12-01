@@ -12,17 +12,17 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-01T12:33:40.954Z",
+      "ts": "2026-12-01T13:46:00.475Z",
       "ig": {
-        "views": 582,
-        "reach": 111,
+        "views": 901,
+        "reach": 183,
         "saved": 0,
-        "shares": 7,
+        "shares": 8,
         "comments": 0,
-        "likes": 9,
-        "total_interactions": 19,
-        "follows": 4,
-        "profile_visits": 38
+        "likes": 10,
+        "total_interactions": 21,
+        "follows": 7,
+        "profile_visits": 63
       },
       "fb": {}
     }
@@ -41,17 +41,17 @@
     "nota": "IG publicado à mão pelo Gonçalo; FB pela API.",
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-01T12:33:42.954Z",
+      "ts": "2026-12-01T13:46:03.797Z",
       "ig": {
-        "views": 268,
-        "reach": 99,
+        "views": 397,
+        "reach": 154,
         "saved": 0,
         "shares": 2,
         "comments": 0,
-        "likes": 4,
-        "total_interactions": 8,
+        "likes": 5,
+        "total_interactions": 9,
         "follows": 0,
-        "profile_visits": 6
+        "profile_visits": 10
       },
       "fb": {}
     }
@@ -75,21 +75,21 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-01T12:39:28.013Z",
+      "ts": "2026-12-01T13:46:07.477Z",
       "ig": {
-        "views": 0,
-        "reach": 0,
+        "views": 109,
+        "reach": 54,
         "saved": 0,
-        "shares": 0,
-        "comments": 0,
-        "likes": 0,
-        "total_interactions": 0,
-        "ig_reels_avg_watch_time": 0,
-        "ig_reels_video_view_total_time": 0
+        "shares": 1,
+        "comments": 2,
+        "likes": 5,
+        "total_interactions": 9,
+        "ig_reels_avg_watch_time": 13204,
+        "ig_reels_video_view_total_time": 805484
       },
       "fb": {
-        "blue_reels_play_count": 0,
-        "fb_reels_total_plays": 0,
+        "blue_reels_play_count": 11,
+        "fb_reels_total_plays": 13,
         "post_video_avg_time_watched": 0,
         "post_video_followers": 0
       }
