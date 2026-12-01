@@ -12,17 +12,17 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-01T14:46:02.108Z",
+      "ts": "2026-12-01T15:59:46.917Z",
       "ig": {
-        "views": 1051,
-        "reach": 217,
+        "views": 1180,
+        "reach": 252,
         "saved": 0,
-        "shares": 8,
+        "shares": 12,
         "comments": 0,
-        "likes": 10,
-        "total_interactions": 21,
-        "follows": 7,
-        "profile_visits": 70
+        "likes": 12,
+        "total_interactions": 28,
+        "follows": 8,
+        "profile_visits": 76
       },
       "fb": {}
     }
@@ -41,15 +41,15 @@
     "nota": "IG publicado à mão pelo Gonçalo; FB pela API.",
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-01T14:46:04.377Z",
+      "ts": "2026-12-01T15:59:49.833Z",
       "ig": {
-        "views": 446,
-        "reach": 191,
+        "views": 508,
+        "reach": 216,
         "saved": 0,
         "shares": 2,
         "comments": 0,
-        "likes": 5,
-        "total_interactions": 9,
+        "likes": 7,
+        "total_interactions": 11,
         "follows": 0,
         "profile_visits": 12
       },
@@ -75,28 +75,28 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-01T14:46:06.386Z",
+      "ts": "2026-12-01T15:59:52.139Z",
       "ig": {
-        "views": 163,
-        "reach": 84,
+        "views": 271,
+        "reach": 141,
         "saved": 0,
-        "shares": 1,
+        "shares": 3,
         "comments": 2,
-        "likes": 5,
-        "total_interactions": 9,
-        "ig_reels_avg_watch_time": 12234,
-        "ig_reels_video_view_total_time": 1137827
+        "likes": 7,
+        "total_interactions": 14,
+        "ig_reels_avg_watch_time": 10262,
+        "ig_reels_video_view_total_time": 1734334
       },
       "fb": {
-        "blue_reels_play_count": 28,
-        "fb_reels_total_plays": 33,
-        "post_video_avg_time_watched": 4799,
+        "blue_reels_play_count": 202,
+        "fb_reels_total_plays": 220,
+        "post_video_avg_time_watched": 5814,
         "post_video_followers": 0
       }
     }
   },
   "C02": {
-    "estado": "agendado",
+    "estado": "publicado",
     "quando": "2026-12-01T16:00:00.000Z",
     "peca": {
       "legenda": "Um hóspede procura onde ficar. Do Google à reserva, passa por 7 passos no site da casa, e em cada um fica ou vai embora. O 4.º é obrigatório por lei.\n\nEm que passo é que o site da sua casa o perde?\n\nGuarde para rever o seu.\n\n#alojamentolocal #reservasdiretas #turismoportugal",
@@ -111,6 +111,31 @@
         "/ficheiros/publicar/2026-12-01/C02-08.png",
         "/ficheiros/publicar/2026-12-01/C02-09.png"
       ]
+    },
+    "ig": {
+      "id": "18156108934558037",
+      "permalink": "https://www.instagram.com/p/DgaW4DVCaOV/"
+    },
+    "fb": {
+      "id": "1507905375729537_122110221525554626"
+    },
+    "publicado": "2026-12-01T15:59:46.916Z",
+    "metricas": [],
+    "atual": {
+      "tipo": "agora",
+      "ts": "2026-12-01T15:59:57.091Z",
+      "ig": {
+        "views": 0,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0,
+        "total_interactions": 0,
+        "follows": 0,
+        "profile_visits": 0
+      },
+      "fb": {}
     }
   },
   "R09": {
