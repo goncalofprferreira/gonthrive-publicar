@@ -169,12 +169,42 @@
     }
   },
   "R09": {
-    "estado": "agendado",
+    "estado": "publicado",
     "quando": "2026-12-01T19:30:00.000Z",
     "peca": {
       "legenda": "As plataformas têm site. O hotel da rua tem site. Só a sua casa é que vive em casa dos outros, e paga renda.\n\nMito 1: «não preciso de site, tenho o Booking». Qual é o que mais ouve? Esta semana, o próximo mito.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #reservasdiretas #turismoportugal",
       "video": "/ficheiros/producao/videos/c004/c004.mp4",
       "duracao": 31.9
+    },
+    "ig": {
+      "id": "18140047354723896",
+      "permalink": "https://www.instagram.com/reel/Dgat5adxXY9/"
+    },
+    "fb": {
+      "id": "1704664277919098"
+    },
+    "publicado": "2026-12-01T19:30:16.016Z",
+    "metricas": [],
+    "atual": {
+      "tipo": "agora",
+      "ts": "2026-12-01T19:30:16.017Z",
+      "ig": {
+        "views": 0,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 0,
+        "ig_reels_video_view_total_time": 0
+      },
+      "fb": {
+        "blue_reels_play_count": 0,
+        "fb_reels_total_plays": 0,
+        "post_video_avg_time_watched": 0,
+        "post_video_followers": 0
+      }
     }
   }
 }
