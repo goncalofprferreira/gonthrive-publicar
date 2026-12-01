@@ -41,5 +41,23 @@
       "video": "/ficheiros/producao/videos/c004/c004.mp4",
       "duracao": 31.9
     }
+  },
+  "C02": {
+    "estado": "agendado",
+    "quando": "2026-12-01T16:00:00.000Z",
+    "peca": {
+      "legenda": "Um hóspede procura onde ficar. Do Google à reserva, passa por 7 passos no site da casa, e em cada um fica ou vai embora. O 4.º é obrigatório por lei.\n\nEm que passo é que o site da sua casa o perde?\n\nGuarde para rever o seu.\n\n#alojamentolocal #reservasdiretas #turismoportugal",
+      "imagens": [
+        "/ficheiros/publicar/2026-12-01/C02-01.png",
+        "/ficheiros/publicar/2026-12-01/C02-02.png",
+        "/ficheiros/publicar/2026-12-01/C02-03.png",
+        "/ficheiros/publicar/2026-12-01/C02-04.png",
+        "/ficheiros/publicar/2026-12-01/C02-05.png",
+        "/ficheiros/publicar/2026-12-01/C02-06.png",
+        "/ficheiros/publicar/2026-12-01/C02-07.png",
+        "/ficheiros/publicar/2026-12-01/C02-08.png",
+        "/ficheiros/publicar/2026-12-01/C02-09.png"
+      ]
+    }
   }
 }
