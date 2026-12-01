@@ -236,10 +236,12 @@ function agendar(item, quando) {
   const peca = aprovadoParaPublicar(item);
   if (!peca) throw new Error('Só se agenda o que tem o vídeo aprovado.');
   const t = Date.parse(quando); if (!t) throw new Error('Data inválida.');
+  let duracao;   // segundos do vídeo, para a retenção na página Métricas
+  if (peca.video) try { duracao = Math.round(Number(execSync(`ffprobe -v error -show_entries format=duration -of csv=p=0 "${path.join(RAIZ, peca.video.replace(/^\/ficheiros\//, ''))}"`, { encoding: 'utf8', windowsHide: true })) * 10) / 10 || undefined; } catch { }
   const alterar = e => {
     if (e[item]?.estado === 'publicado' || e[item]?.estado === 'a-publicar') throw new Error('Já foi publicado.');
     // a nuvem não tem o painel.json: leva a peça tal como está agora (legenda e ficheiros)
-    e[item] = { estado: 'agendado', quando: new Date(t).toISOString(), peca: { legenda: peca.legenda || '', video: peca.video, imagens: peca.imagens } };
+    e[item] = { estado: 'agendado', quando: new Date(t).toISOString(), peca: { legenda: peca.legenda || '', video: peca.video, imagens: peca.imagens, duracao } };
   };
   if (NA_NUVEM) return naNuvem(alterar, `agendar ${item} ${new Date(t).toISOString()}`, peca.video ? [peca.video] : peca.imagens || []);
   const e = ler(); alterar(e); gravar(e);
