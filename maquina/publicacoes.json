@@ -11,10 +11,6 @@
     },
     "metricas": []
   },
-  "R09": {
-    "estado": "agendado",
-    "quando": "2026-12-01T19:30:00.000Z"
-  },
   "P-05": {
     "estado": "publicado",
     "publicado": "2026-12-01T01:52:50.453Z",
