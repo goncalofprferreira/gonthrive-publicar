@@ -12,19 +12,26 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-01T15:59:46.917Z",
+      "ts": "2026-12-01T16:19:58.876Z",
       "ig": {
-        "views": 1180,
-        "reach": 252,
+        "views": 1196,
+        "reach": 258,
         "saved": 0,
         "shares": 12,
         "comments": 0,
-        "likes": 12,
-        "total_interactions": 28,
+        "likes": 13,
+        "total_interactions": 29,
         "follows": 8,
-        "profile_visits": 76
+        "profile_visits": 78
       },
-      "fb": {}
+      "fb": {
+        "post_media_view": 65,
+        "post_total_media_view_unique": 29,
+        "post_clicks": 8,
+        "post_reactions_by_type_total": {
+          "love": 2
+        }
+      }
     }
   },
   "P-05": {
@@ -41,19 +48,24 @@
     "nota": "IG publicado à mão pelo Gonçalo; FB pela API.",
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-01T15:59:49.833Z",
+      "ts": "2026-12-01T16:20:03.959Z",
       "ig": {
-        "views": 508,
+        "views": 516,
         "reach": 216,
         "saved": 0,
         "shares": 2,
         "comments": 0,
-        "likes": 7,
-        "total_interactions": 11,
+        "likes": 8,
+        "total_interactions": 12,
         "follows": 0,
         "profile_visits": 12
       },
-      "fb": {}
+      "fb": {
+        "post_media_view": 25,
+        "post_total_media_view_unique": 8,
+        "post_clicks": 0,
+        "post_reactions_by_type_total": {}
+      }
     }
   },
   "R03": {
@@ -130,6 +142,27 @@
         "id": "1507905375729537_122110221525554626"
       },
       "nota": "apagado a 01/12: «terra» no passo 1"
+    },
+    "atual": {
+      "tipo": "agora",
+      "ts": "2026-12-01T16:20:07.911Z",
+      "ig": {
+        "views": 8,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 1,
+        "total_interactions": 2,
+        "follows": 0,
+        "profile_visits": 0
+      },
+      "fb": {
+        "post_media_view": 0,
+        "post_total_media_view_unique": 0,
+        "post_clicks": 0,
+        "post_reactions_by_type_total": {}
+      }
     }
   },
   "R09": {
