@@ -57,14 +57,43 @@
     }
   },
   "R03": {
-    "estado": "falhou",
+    "estado": "publicado",
     "quando": "2026-12-01T12:30:00.000Z",
     "peca": {
       "legenda": "Na época baixa (novembro a março) um alojamento com dois apartamentos fatura entre 13 000 e 14 000 € e entrega entre 2 000 e 2 500 € às plataformas. É a época mais fraca. Agora imagine a época alta. Com um site seu, o hóspede reserva consigo, e a comissão fica em casa.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #reservasdiretas #booking #turismoportugal",
       "video": "/ficheiros/producao/videos/c003/c003.mp4",
       "duracao": 40.5
     },
-    "erro": "envio do ficheiro falhou: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "ig": {
+      "id": "18137622520739676",
+      "permalink": "https://www.instagram.com/reel/DgZ_6UMhN8A/"
+    },
+    "fb": {
+      "id": "1473509207445377"
+    },
+    "publicado": "2026-12-01T12:39:28.011Z",
+    "metricas": [],
+    "atual": {
+      "tipo": "agora",
+      "ts": "2026-12-01T12:39:28.013Z",
+      "ig": {
+        "views": 0,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 0,
+        "ig_reels_video_view_total_time": 0
+      },
+      "fb": {
+        "blue_reels_play_count": 0,
+        "fb_reels_total_plays": 0,
+        "post_video_avg_time_watched": 0,
+        "post_video_followers": 0
+      }
+    }
   },
   "R09": {
     "estado": "agendado",
