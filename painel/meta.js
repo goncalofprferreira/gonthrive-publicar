@@ -110,10 +110,13 @@ async function metricasIG(id, reel) {
   }
   return r;
 }
-async function metricasFB(id) {
+async function metricasFB(id, video = true) {
   const tk = await tokenPagina(), r = {};
-  for (const m of ['blue_reels_play_count', 'fb_reels_total_plays', 'post_impressions_unique', 'post_video_avg_time_watched', 'post_video_followers']) {
-    try { const j = await graph('GET', `/${id}/video_insights`, { metric: m }, tk); r[m] = j.data?.[0]?.values?.[0]?.value; } catch { }
+  // reels: video_insights; posts normais (carrosséis): insights com os nomes de 2026 (post_impressions deixou de existir)
+  const [rota, lista] = video ? ['video_insights', ['blue_reels_play_count', 'fb_reels_total_plays', 'post_impressions_unique', 'post_video_avg_time_watched', 'post_video_followers']]
+    : ['insights', ['post_media_view', 'post_total_media_view_unique', 'post_clicks', 'post_reactions_by_type_total']];
+  for (const m of lista) {
+    try { const j = await graph('GET', `/${id}/${rota}`, { metric: m }, tk); r[m] = j.data?.[0]?.values?.[0]?.value; } catch { }
   }
   return r;
 }
@@ -196,6 +199,10 @@ function cicloNuvem() {   // traz o estado da nuvem e marca no painel o que já 
   if (Date.now() - ultimoPull > 5 * 60 * 1000) { ultimoPull = Date.now(); try { git('pull', '-q', '--rebase'); } catch { } }
   // Rede de segurança (01/12): o agendador do GitHub falhou o dia inteiro num repositório novo. Com o PC ligado, o painel
   // dá ele o sinal 10 min antes da hora e outra vez 20 min depois, se ainda não saiu. Corridas a mais não publicam nada.
+  const h = new Date(), horaK = 'hora' + h.toISOString().slice(0, 13);   // e uma volta por hora (7h-22h) para os números
+  if (h.getHours() >= 7 && h.getHours() <= 22 && h.getMinutes() >= 45 && !sinais.has(horaK)) {
+    sinais.add(horaK); try { execSync('gh workflow run publicar.yml --repo goncalofprferreira/gonthrive-publicar', { windowsHide: true, stdio: 'pipe' }); } catch { }
+  }
   for (const [item, p] of Object.entries(ler())) {
     if (p.estado !== 'agendado') continue;
     const falta = Date.parse(p.quando) - Date.now();
