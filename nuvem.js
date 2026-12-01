@@ -36,7 +36,12 @@ async function carrossel(p) {   // leva cerca de 1,5 min a montar: começa antes
   const prontos = Object.entries(e)
     .filter(([, p]) => p.estado === 'agendado' && p.peca && Date.parse(p.quando) - Date.now() <= JANELA)
     .sort((a, b) => Date.parse(a[1].quando) - Date.parse(b[1].quando));
+  // 01/12: uma corrida em espera publicou o C02 uma 2.ª vez (o checkout era o da hora do disparo). Agora o checkout é o
+  // main mais recente e, por cima, nada sai se já houver no Instagram um post com a mesma legenda nas últimas 6 h.
+  const recentes = (await meta.graph('GET', `/${meta.IG}/media`, { fields: 'id,caption,timestamp,permalink', limit: '15' })).data || [];
   for (const [item, p] of prontos) {
+    const igual = recentes.find(m => (m.caption || '') === (p.peca.legenda || '') && Date.now() - Date.parse(m.timestamp) < 6 * HORA);
+    if (igual) { p.estado = 'publicado'; p.publicado = igual.timestamp; p.ig = { id: igual.id, permalink: igual.permalink }; p.metricas = []; p.nota = 'já estava publicado: não saiu outra vez'; gravar(e); console.log(item, 'já publicado, ignorado'); continue; }
     try { await (p.peca.video ? reel(p) : carrossel(p)); p.estado = 'publicado'; p.publicado = new Date().toISOString(); p.metricas = []; }
     catch (err) { p.estado = 'falhou'; p.erro = String(err.message || err); }
     gravar(e);
