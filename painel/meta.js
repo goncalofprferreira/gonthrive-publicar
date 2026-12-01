@@ -174,9 +174,13 @@ function naNuvem(alterar, mensagem, ficheiros = []) {
   const atual = ler();
   alterar(atual);
   for (const rel of ficheiros) {
-    const r = rel.replace(/^\/ficheiros\//, '');
-    fs.mkdirSync(path.dirname(path.join(NUVEM, r)), { recursive: true });
-    fs.copyFileSync(path.join(RAIZ, r), path.join(NUVEM, r));
+    const r = rel.replace(/^\/ficheiros\//, ''), de = path.join(RAIZ, r), para = path.join(NUVEM, r);
+    fs.mkdirSync(path.dirname(para), { recursive: true });
+    // 01/12: o envio do Instagram recusou um vídeo de 24 MB («ProcessingFailedError») e aceitou-o a 12 MB.
+    // Acima de 15 MB vai recomprimido (o Instagram volta a comprimir; não se nota).
+    if (/\.mp4$/i.test(r) && fs.statSync(de).size > 15 * 1024 * 1024)
+      execSync(`ffmpeg -v error -y -i "${de}" -c:v libx264 -preset slow -crf 20 -maxrate 3500k -bufsize 7000k -pix_fmt yuv420p -c:a copy -movflags +faststart "${para}"`, { windowsHide: true });
+    else fs.copyFileSync(de, para);
   }
   fs.copyFileSync(__filename, path.join(NUVEM, 'painel', 'meta.js'));
   fs.copyFileSync(path.join(MAQ, 'meta.json'), path.join(NUVEM, 'maquina', 'meta.json'));
@@ -187,8 +191,17 @@ function naNuvem(alterar, mensagem, ficheiros = []) {
   git('push', '-q');
 }
 let ultimoPull = 0;
+const sinais = new Set();
 function cicloNuvem() {   // traz o estado da nuvem e marca no painel o que já saiu
   if (Date.now() - ultimoPull > 5 * 60 * 1000) { ultimoPull = Date.now(); try { git('pull', '-q', '--rebase'); } catch { } }
+  // Rede de segurança (01/12): o agendador do GitHub falhou o dia inteiro num repositório novo. Com o PC ligado, o painel
+  // dá ele o sinal 10 min antes da hora e outra vez 20 min depois, se ainda não saiu. Corridas a mais não publicam nada.
+  for (const [item, p] of Object.entries(ler())) {
+    if (p.estado !== 'agendado') continue;
+    const falta = Date.parse(p.quando) - Date.now();
+    for (const [k, quando] of [['antes', falta <= 10 * 60 * 1000], ['depois', falta <= -20 * 60 * 1000]])
+      if (quando && !sinais.has(item + k)) { sinais.add(item + k); try { execSync('gh workflow run publicar.yml --repo goncalofprferreira/gonthrive-publicar', { windowsHide: true, stdio: 'pipe' }); } catch { sinais.delete(item + k); } }
+  }
   const { decisoes } = painelAPI();
   for (const [item, p] of Object.entries(ler()))
     if (p.estado === 'publicado' && p.peca && !decisoes.some(d => d.item === item && d.acao === 'publicado')) painelAPI().marcarPublicado(item, p.ig?.permalink);
