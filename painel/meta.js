@@ -39,11 +39,16 @@ async function graph(metodo, caminho, params = {}, tk = token()) {
   return j;
 }
 async function enviarFicheiro(url, ficheiro, tk) {   // envio «resumable» para rupload.facebook.com
-  const dados = fs.readFileSync(ficheiro);
-  const r = await fetch(url, { method: 'POST', headers: { Authorization: `OAuth ${tk}`, offset: '0', file_size: String(dados.length) }, body: dados });
-  const j = await r.json().catch(() => ({}));
-  if (!r.ok || j.success === false || j.error) throw new Error('envio do ficheiro falhou: ' + JSON.stringify(j).slice(0, 200));
-  return j;
+  // 02/12: o vídeo inteiro num só pedido passou a demorar ~2 min do lado da Meta e a cair em ProcessingFailedError;
+  // aos bocados de 2 MB cada pedido leva ~5 s (a Meta responde 206 «PartialRequestError» até ao último, que dá 200).
+  const dados = fs.readFileSync(ficheiro), PEDACO = 2 * 1024 * 1024;
+  for (let off = 0; ; off += PEDACO) {
+    const r = await fetch(url, { method: 'POST', headers: { Authorization: `OAuth ${tk}`, offset: String(off), file_size: String(dados.length) }, body: dados.subarray(off, off + PEDACO) });
+    const j = await r.json().catch(() => ({}));
+    if (r.status === 206 && off + PEDACO < dados.length) continue;
+    if (!r.ok || j.success === false || j.error) throw new Error('envio do ficheiro falhou: ' + JSON.stringify(j).slice(0, 200));
+    return j;
+  }
 }
 async function esperarContentor(id) {
   for (let i = 0; i < 90; i++) {   // até 7,5 min
@@ -277,12 +282,14 @@ function agendar(item, quando) {
   const t = Date.parse(quando); if (!t) throw new Error('Data inválida.');
   let duracao;   // segundos do vídeo, para a retenção na página Métricas
   if (peca.video) try { duracao = Math.round(Number(execSync(`ffprobe -v error -show_entries format=duration -of csv=p=0 "${path.join(RAIZ, peca.video.replace(/^\/ficheiros\//, ''))}"`, { encoding: 'utf8', windowsHide: true })) * 10) / 10 || undefined; } catch { }
+  // 02/12: capa do reel (grelha do perfil) feita em posts/capas-reels/fonte/capas.js; segue com o vídeo se existir
+  const capa = peca.video && fs.existsSync(path.join(RAIZ, 'posts', 'capas-reels', item + '.jpg')) ? `/ficheiros/posts/capas-reels/${item}.jpg` : undefined;
   const alterar = e => {
     if (e[item]?.estado === 'publicado' || e[item]?.estado === 'a-publicar') throw new Error('Já foi publicado.');
     // a nuvem não tem o painel.json: leva a peça tal como está agora (legenda e ficheiros)
-    e[item] = { estado: 'agendado', quando: new Date(t).toISOString(), peca: { legenda: peca.legenda || '', video: peca.video, video_fb: peca.video_fb, imagens: peca.imagens, duracao } };
+    e[item] = { estado: 'agendado', quando: new Date(t).toISOString(), peca: { legenda: peca.legenda || '', video: peca.video, video_fb: peca.video_fb, capa, imagens: peca.imagens, duracao } };
   };
-  if (NA_NUVEM) return naNuvem(alterar, `agendar ${item} ${new Date(t).toISOString()}`, peca.video ? [peca.video, ...(peca.video_fb ? [peca.video_fb] : [])] : peca.imagens || []);
+  if (NA_NUVEM) return naNuvem(alterar, `agendar ${item} ${new Date(t).toISOString()}`, peca.video ? [peca.video, ...(peca.video_fb ? [peca.video_fb] : []), ...(capa ? [capa] : [])] : peca.imagens || []);
   const e = ler(); alterar(e); gravar(e);
 }
 function desagendar(item) {
@@ -293,4 +300,4 @@ function desagendar(item) {
 
 function iniciar(a) { api = a; setTimeout(ciclo, 20 * 1000); setInterval(ciclo, 60 * 1000); }
 
-module.exports = { serie, legendaFB, carrossel, reelFacebook, metricasIG, metricasFB, iniciar, agendar, desagendar, ler, token, graph, reelInstagram, esperarContentor, enviarFicheiro, IG };
+module.exports = { fotoNaPagina, tokenPagina, serie, legendaFB, carrossel, reelFacebook, metricasIG, metricasFB, iniciar, agendar, desagendar, ler, token, graph, reelInstagram, esperarContentor, enviarFicheiro, IG };

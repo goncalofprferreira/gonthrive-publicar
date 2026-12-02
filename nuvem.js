@@ -13,8 +13,15 @@ const HORA = 3600 * 1000, JANELA = 15 * 60 * 1000;   // a corrida é marcada 10 
 
 async function reel(p) {   // prepara o vídeo antes da hora e publica-o à hora certa
   const f = ficheiro(p.peca.video), legenda = p.peca.legenda || '';
-  const c = await meta.graph('POST', `/${meta.IG}/media`, { media_type: 'REELS', upload_type: 'resumable', caption: legenda, share_to_feed: 'true' });
-  await meta.enviarFicheiro(c.uri, f, meta.token());
+  // 02/12: capa própria (sem ela, a grelha do perfil mostra o 1.º fotograma); endereço público via foto não publicada na página
+  const capa = p.peca.capa ? { cover_url: (await meta.fotoNaPagina(ficheiro(p.peca.capa), await meta.tokenPagina())).url } : {};
+  // 02/12: rede de segurança; a causa (vídeo num só pedido) está corrigida em enviarFicheiro, que agora envia aos bocados
+  let c;
+  for (let tentativa = 1; ; tentativa++) {
+    c = await meta.graph('POST', `/${meta.IG}/media`, { media_type: 'REELS', upload_type: 'resumable', caption: legenda, share_to_feed: 'true', ...capa });
+    try { await meta.enviarFicheiro(c.uri, f, meta.token()); break; }
+    catch (err) { if (tentativa >= 6) throw err; console.log('envio falhou, tentativa', tentativa); await espera(15000); }
+  }
   await meta.esperarContentor(c.id);
   await espera(Date.parse(p.quando) - Date.now());
   const pub = await meta.graph('POST', `/${meta.IG}/media_publish`, { creation_id: c.id });

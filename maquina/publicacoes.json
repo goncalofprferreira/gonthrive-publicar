@@ -300,7 +300,7 @@
     }
   },
   "R08": {
-    "estado": "falhou",
+    "estado": "publicado",
     "quando": "2026-12-02T18:00:00.000Z",
     "peca": {
       "legenda": "Um destes sites foi feito com inteligência artificial. Qual acha que foi: esquerda ou direita? A resposta está no fim do vídeo.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #reservasdiretas #turismoportugal #design",
@@ -309,6 +309,35 @@
       "duracao": 47.5
     },
     "nota_falha": "02/12: falhou às 18h (app bloqueada) e às 20:33 (ProcessingFailedError com 14 MB); vídeo recomprimido para 8 MB",
-    "erro": "envio do ficheiro falhou: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "ig": {
+      "id": "18083725502463287",
+      "permalink": "https://www.instagram.com/reel/DgdcOuQN22Z/"
+    },
+    "fb": {
+      "id": "2277702589457050"
+    },
+    "publicado": "2026-12-02T20:44:55.113Z",
+    "metricas": [],
+    "atual": {
+      "tipo": "agora",
+      "ts": "2026-12-02T20:44:55.120Z",
+      "ig": {
+        "views": 0,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 0,
+        "ig_reels_video_view_total_time": 0
+      },
+      "fb": {
+        "blue_reels_play_count": 0,
+        "fb_reels_total_plays": 0,
+        "post_video_avg_time_watched": 0,
+        "post_video_followers": 0
+      }
+    }
   }
 }
