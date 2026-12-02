@@ -68,7 +68,8 @@ async function fotoNaPagina(ficheiro, tkPag) {
 
 // ---------- Publicar ----------
 // O ManyChat só responde a «QUERO» no Instagram: no Facebook a frase do CTA passa a link (que lá é clicável).
-const legendaFB = l => l.replace(/^.*(Comente QUERO|está na bio).*$/im, 'Veja o site da sua casa: https://gonthrive.pt/versao-base/?src=fb');
+// Facebook (02/12): sem ManyChat lá, o pedido é o link. Vai na 1.ª linha (a que se vê sem «ver mais») e sai o «Comente QUERO».
+const legendaFB = l => 'Veja o site da sua casa: https://gonthrive.pt/versao-base/?src=fb\n\n' + l.replace(/^.*(Comente QUERO|está na bio).*$\n?/gim, '').replace(/\n{3,}/g, '\n\n').trim();
 async function reelInstagram(video, legenda) {
   const c = await graph('POST', `/${IG}/media`, { media_type: 'REELS', upload_type: 'resumable', caption: legenda, share_to_feed: 'true' });
   await enviarFicheiro(c.uri, video, token());
@@ -119,6 +120,22 @@ async function metricasFB(id, video = true) {
     try { const j = await graph('GET', `/${id}/${rota}`, { metric: m }, tk); r[m] = j.data?.[0]?.values?.[0]?.value; } catch { }
   }
   return r;
+}
+
+// Curvas para a página Métricas: a nuvem guarda só a última leitura («atual»), mas cada leitura de hora a hora fica
+// num commit do publicar-nuvem. O histórico do git é a série. Cada commit lê-se uma vez (fica em memória).
+const lidos = new Map();
+function serie() {
+  if (!NA_NUVEM) return {};
+  const hs = git('log', '--format=%H', '--', 'maquina/publicacoes.json').trim().split('\n').filter(Boolean).reverse();
+  const s = {};
+  for (const h of hs) {
+    if (!lidos.has(h)) { let e = {}; try { e = JSON.parse(git('show', `${h}:maquina/publicacoes.json`)); } catch { } lidos.set(h, e); }
+    for (const [id, p] of Object.entries(lidos.get(h)))
+      for (const m of [...(p.metricas || []), p.atual]) if (m?.ts && !(s[id] ||= []).some(x => x.ts === m.ts)) s[id].push({ ts: m.ts, ig: m.ig || {}, fb: m.fb || {} });
+  }
+  for (const l of Object.values(s)) l.sort((a, b) => a.ts.localeCompare(b.ts));
+  return s;
 }
 
 // ---------- Ciclo ----------
@@ -230,7 +247,8 @@ async function ciclo() {
           if (peca.video) {
             const f = path.join(RAIZ, peca.video.replace(/^\/ficheiros\//, ''));
             p.ig = await reelInstagram(f, legenda);
-            try { p.fb = await reelFacebook(f, legendaFB(legenda)); } catch (err) { p.erro_fb = String(err.message || err); }
+            const ffb = peca.video_fb ? path.join(RAIZ, peca.video_fb.replace(/^\/ficheiros\//, '')) : f;   // versão que acaba em «Clique no link da descrição»
+            try { p.fb = await reelFacebook(ffb, legendaFB(legenda)); } catch (err) { p.erro_fb = String(err.message || err); }
           } else {
             const r = await carrossel(peca.imagens.map(x => path.join(RAIZ, x.replace(/^\/ficheiros\//, ''))), legenda);
             p.ig = r.ig; p.fb = r.fb;
@@ -262,9 +280,9 @@ function agendar(item, quando) {
   const alterar = e => {
     if (e[item]?.estado === 'publicado' || e[item]?.estado === 'a-publicar') throw new Error('Já foi publicado.');
     // a nuvem não tem o painel.json: leva a peça tal como está agora (legenda e ficheiros)
-    e[item] = { estado: 'agendado', quando: new Date(t).toISOString(), peca: { legenda: peca.legenda || '', video: peca.video, imagens: peca.imagens, duracao } };
+    e[item] = { estado: 'agendado', quando: new Date(t).toISOString(), peca: { legenda: peca.legenda || '', video: peca.video, video_fb: peca.video_fb, imagens: peca.imagens, duracao } };
   };
-  if (NA_NUVEM) return naNuvem(alterar, `agendar ${item} ${new Date(t).toISOString()}`, peca.video ? [peca.video] : peca.imagens || []);
+  if (NA_NUVEM) return naNuvem(alterar, `agendar ${item} ${new Date(t).toISOString()}`, peca.video ? [peca.video, ...(peca.video_fb ? [peca.video_fb] : [])] : peca.imagens || []);
   const e = ler(); alterar(e); gravar(e);
 }
 function desagendar(item) {
@@ -275,4 +293,4 @@ function desagendar(item) {
 
 function iniciar(a) { api = a; setTimeout(ciclo, 20 * 1000); setInterval(ciclo, 60 * 1000); }
 
-module.exports = { legendaFB, carrossel, reelFacebook, metricasIG, metricasFB, iniciar, agendar, desagendar, ler, token, graph, reelInstagram, esperarContentor, enviarFicheiro, IG };
+module.exports = { serie, legendaFB, carrossel, reelFacebook, metricasIG, metricasFB, iniciar, agendar, desagendar, ler, token, graph, reelInstagram, esperarContentor, enviarFicheiro, IG };

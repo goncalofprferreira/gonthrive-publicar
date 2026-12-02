@@ -19,7 +19,8 @@ async function reel(p) {   // prepara o vídeo antes da hora e publica-o à hora
   await espera(Date.parse(p.quando) - Date.now());
   const pub = await meta.graph('POST', `/${meta.IG}/media_publish`, { creation_id: c.id });
   p.ig = { id: pub.id, permalink: (await meta.graph('GET', `/${pub.id}`, { fields: 'permalink' })).permalink };
-  try { p.fb = await meta.reelFacebook(f, meta.legendaFB(legenda)); } catch (err) { p.erro_fb = String(err.message || err); }
+  const ffb = p.peca.video_fb ? ficheiro(p.peca.video_fb) : f;   // 02/12: no Facebook, a versão que acaba em «Clique no link da descrição»
+  try { p.fb = await meta.reelFacebook(ffb, meta.legendaFB(legenda)); } catch (err) { p.erro_fb = String(err.message || err); }
 }
 async function carrossel(p) {   // leva cerca de 1,5 min a montar: começa antes
   await espera(Date.parse(p.quando) - Date.now() - 90 * 1000);

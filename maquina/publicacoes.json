@@ -246,5 +246,25 @@
         "post_video_followers": 0
       }
     }
+  },
+  "C06": {
+    "estado": "agendado",
+    "quando": "2026-12-02T13:00:00.000Z",
+    "peca": {
+      "legenda": "O guia do hóspede: uma página do site da casa, só para quem reservou, com a resposta antes da pergunta. Na língua de quem chega.\n\nQual é a pergunta que mais lhe fazem depois das onze da noite?\n\nComente QUERO e veja o guia da sua casa.\n\n#alojamentolocal #guiadohospede #turismoportugal #reservasdiretas",
+      "imagens": [
+        "/ficheiros/publicar/2026-12-02/C06-01.png",
+        "/ficheiros/publicar/2026-12-02/C06-02.png",
+        "/ficheiros/publicar/2026-12-02/C06-03.png",
+        "/ficheiros/publicar/2026-12-02/C06-04.png",
+        "/ficheiros/publicar/2026-12-02/C06-05.png",
+        "/ficheiros/publicar/2026-12-02/C06-06.png",
+        "/ficheiros/publicar/2026-12-02/C06-07.png",
+        "/ficheiros/publicar/2026-12-02/C06-08.png",
+        "/ficheiros/publicar/2026-12-02/C06-09.png",
+        "/ficheiros/publicar/2026-12-02/C06-10.png",
+        "/ficheiros/publicar/2026-12-02/C06-11.png"
+      ]
+    }
   }
 }
