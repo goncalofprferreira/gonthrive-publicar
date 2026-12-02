@@ -12,10 +12,10 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-02T07:50:36.090Z",
+      "ts": "2026-12-02T09:00:22.182Z",
       "ig": {
-        "views": 1677,
-        "reach": 375,
+        "views": 1697,
+        "reach": 380,
         "saved": 0,
         "shares": 15,
         "comments": 0,
@@ -25,9 +25,9 @@
         "profile_visits": 104
       },
       "fb": {
-        "post_media_view": 361,
-        "post_total_media_view_unique": 140,
-        "post_clicks": 47,
+        "post_media_view": 368,
+        "post_total_media_view_unique": 145,
+        "post_clicks": 48,
         "post_reactions_by_type_total": {
           "like": 6,
           "love": 9
@@ -49,10 +49,10 @@
     "nota": "IG publicado à mão pelo Gonçalo; FB pela API.",
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-02T07:50:39.171Z",
+      "ts": "2026-12-02T09:00:26.920Z",
       "ig": {
-        "views": 733,
-        "reach": 314,
+        "views": 742,
+        "reach": 319,
         "saved": 0,
         "shares": 2,
         "comments": 0,
@@ -91,22 +91,22 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-02T07:50:42.216Z",
+      "ts": "2026-12-02T09:00:32.538Z",
       "ig": {
-        "views": 532,
-        "reach": 296,
+        "views": 543,
+        "reach": 305,
         "saved": 0,
         "shares": 3,
         "comments": 2,
         "likes": 11,
         "total_interactions": 18,
-        "ig_reels_avg_watch_time": 8304,
-        "ig_reels_video_view_total_time": 3072809
+        "ig_reels_avg_watch_time": 8450,
+        "ig_reels_video_view_total_time": 3202788
       },
       "fb": {
-        "blue_reels_play_count": 228,
-        "fb_reels_total_plays": 252,
-        "post_video_avg_time_watched": 6243,
+        "blue_reels_play_count": 230,
+        "fb_reels_total_plays": 254,
+        "post_video_avg_time_watched": 6348,
         "post_video_followers": 0
       }
     }
@@ -149,9 +149,9 @@
     },
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-02T07:50:45.074Z",
+      "ts": "2026-12-02T09:00:36.987Z",
       "ig": {
-        "views": 110,
+        "views": 112,
         "reach": 33,
         "saved": 0,
         "shares": 0,
@@ -162,8 +162,8 @@
         "profile_visits": 3
       },
       "fb": {
-        "post_media_view": 75,
-        "post_total_media_view_unique": 32,
+        "post_media_view": 76,
+        "post_total_media_view_unique": 33,
         "post_clicks": 3,
         "post_reactions_by_type_total": {}
       }
@@ -188,17 +188,17 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-02T07:50:48.270Z",
+      "ts": "2026-12-02T09:00:43.724Z",
       "ig": {
         "views": 49,
-        "reach": 24,
+        "reach": 25,
         "saved": 0,
         "shares": 0,
         "comments": 0,
         "likes": 4,
         "total_interactions": 6,
-        "ig_reels_avg_watch_time": 15124,
-        "ig_reels_video_view_total_time": 378108
+        "ig_reels_avg_watch_time": 14596,
+        "ig_reels_video_view_total_time": 379517
       },
       "fb": {
         "blue_reels_play_count": 282,
@@ -209,12 +209,42 @@
     }
   },
   "R11": {
-    "estado": "agendado",
+    "estado": "publicado",
     "quando": "2026-12-02T09:00:00.000Z",
     "peca": {
       "legenda": "Anatomia de um site que vende, parte 1: a primeira impressão.\n\nEm 50 milésimos de segundo, o hóspede já julgou o seu site. No primeiro ecrã: uma fotografia real, o nome inteiro e o botão de reserva, grande e sempre à vista.\n\nNo telemóvel, onde está o botão de reserva do seu site? Em cima, em baixo, ou não sabe?\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #reservasdiretas #turismoportugal #design",
       "video": "/ficheiros/producao/videos/c005/c005.mp4",
       "duracao": 34.8
+    },
+    "ig": {
+      "id": "18394996705233907",
+      "permalink": "https://www.instagram.com/reel/DgcKl7wpWF8/"
+    },
+    "fb": {
+      "id": "41269633285961338"
+    },
+    "publicado": "2026-12-02T09:00:22.182Z",
+    "metricas": [],
+    "atual": {
+      "tipo": "agora",
+      "ts": "2026-12-02T09:00:50.010Z",
+      "ig": {
+        "views": 0,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 0,
+        "ig_reels_video_view_total_time": 0
+      },
+      "fb": {
+        "blue_reels_play_count": 0,
+        "fb_reels_total_plays": 0,
+        "post_video_avg_time_watched": 0,
+        "post_video_followers": 0
+      }
     }
   }
 }
