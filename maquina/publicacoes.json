@@ -266,5 +266,15 @@
         "/ficheiros/publicar/2026-12-02/C06-11.png"
       ]
     }
+  },
+  "R08": {
+    "estado": "agendado",
+    "quando": "2026-12-02T18:00:00.000Z",
+    "peca": {
+      "legenda": "Um destes sites foi feito com inteligência artificial. Qual acha que foi: esquerda ou direita? A resposta está no fim do vídeo.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #reservasdiretas #turismoportugal #design",
+      "video": "/ficheiros/producao/videos/c006/c006.mp4",
+      "video_fb": "/ficheiros/producao/videos/c006/c006-fb.mp4",
+      "duracao": 47.5
+    }
   }
 }
