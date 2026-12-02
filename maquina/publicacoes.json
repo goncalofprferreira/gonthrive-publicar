@@ -12,10 +12,10 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-02T16:45:27.196Z",
+      "ts": "2026-12-02T20:33:51.017Z",
       "ig": {
-        "views": 1759,
-        "reach": 397,
+        "views": 1763,
+        "reach": 398,
         "saved": 0,
         "shares": 15,
         "comments": 0,
@@ -25,9 +25,9 @@
         "profile_visits": 106
       },
       "fb": {
-        "post_media_view": 437,
-        "post_total_media_view_unique": 171,
-        "post_clicks": 56,
+        "post_media_view": 445,
+        "post_total_media_view_unique": 175,
+        "post_clicks": 58,
         "post_reactions_by_type_total": {
           "like": 6,
           "love": 11
@@ -49,10 +49,10 @@
     "nota": "IG publicado à mão pelo Gonçalo; FB pela API.",
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-02T16:45:30.724Z",
+      "ts": "2026-12-02T20:33:54.748Z",
       "ig": {
-        "views": 773,
-        "reach": 331,
+        "views": 777,
+        "reach": 334,
         "saved": 0,
         "shares": 2,
         "comments": 0,
@@ -91,7 +91,7 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-02T16:45:33.604Z",
+      "ts": "2026-12-02T20:33:58.476Z",
       "ig": {
         "views": 589,
         "reach": 326,
@@ -104,9 +104,9 @@
         "ig_reels_video_view_total_time": 3389804
       },
       "fb": {
-        "blue_reels_play_count": 238,
-        "fb_reels_total_plays": 264,
-        "post_video_avg_time_watched": 6230,
+        "blue_reels_play_count": 239,
+        "fb_reels_total_plays": 266,
+        "post_video_avg_time_watched": 6211,
         "post_video_followers": 0
       }
     }
@@ -149,7 +149,7 @@
     },
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-02T16:45:36.340Z",
+      "ts": "2026-12-02T20:34:01.353Z",
       "ig": {
         "views": 119,
         "reach": 36,
@@ -162,8 +162,8 @@
         "profile_visits": 3
       },
       "fb": {
-        "post_media_view": 91,
-        "post_total_media_view_unique": 40,
+        "post_media_view": 94,
+        "post_total_media_view_unique": 41,
         "post_clicks": 3,
         "post_reactions_by_type_total": {}
       }
@@ -188,17 +188,17 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-02T16:45:39.511Z",
+      "ts": "2026-12-02T20:34:04.893Z",
       "ig": {
-        "views": 123,
-        "reach": 74,
+        "views": 164,
+        "reach": 105,
         "saved": 0,
         "shares": 1,
         "comments": 0,
         "likes": 5,
         "total_interactions": 8,
-        "ig_reels_avg_watch_time": 6563,
-        "ig_reels_video_view_total_time": 603816
+        "ig_reels_avg_watch_time": 5045,
+        "ig_reels_video_view_total_time": 666047
       },
       "fb": {
         "blue_reels_play_count": 291,
@@ -227,17 +227,17 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-02T16:45:42.446Z",
+      "ts": "2026-12-02T20:34:07.665Z",
       "ig": {
-        "views": 54,
-        "reach": 27,
+        "views": 65,
+        "reach": 36,
         "saved": 0,
         "shares": 0,
         "comments": 0,
         "likes": 5,
         "total_interactions": 7,
-        "ig_reels_avg_watch_time": 9264,
-        "ig_reels_video_view_total_time": 305736
+        "ig_reels_avg_watch_time": 8074,
+        "ig_reels_video_view_total_time": 339136
       },
       "fb": {
         "blue_reels_play_count": 225,
@@ -277,21 +277,21 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-02T16:45:45.865Z",
+      "ts": "2026-12-02T20:34:10.415Z",
       "ig": {
-        "views": 213,
-        "reach": 109,
+        "views": 308,
+        "reach": 181,
         "saved": 0,
         "shares": 2,
         "comments": 0,
-        "likes": 7,
-        "total_interactions": 11,
+        "likes": 8,
+        "total_interactions": 12,
         "follows": 0,
-        "profile_visits": 9
+        "profile_visits": 12
       },
       "fb": {
-        "post_media_view": 11,
-        "post_total_media_view_unique": 4,
+        "post_media_view": 25,
+        "post_total_media_view_unique": 14,
         "post_clicks": 3,
         "post_reactions_by_type_total": {
           "like": 1
@@ -300,13 +300,14 @@
     }
   },
   "R08": {
-    "estado": "agendado",
+    "estado": "falhou",
     "quando": "2026-12-02T18:00:00.000Z",
     "peca": {
       "legenda": "Um destes sites foi feito com inteligência artificial. Qual acha que foi: esquerda ou direita? A resposta está no fim do vídeo.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #reservasdiretas #turismoportugal #design",
       "video": "/ficheiros/producao/videos/c006/c006.mp4",
       "video_fb": "/ficheiros/producao/videos/c006/c006-fb.mp4",
       "duracao": 47.5
-    }
+    },
+    "erro": "envio do ficheiro falhou: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   }
 }
