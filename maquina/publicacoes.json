@@ -339,5 +339,15 @@
         "post_video_followers": 0
       }
     }
+  },
+  "R13": {
+    "estado": "agendado",
+    "quando": "2026-12-03T09:00:00.000Z",
+    "peca": {
+      "legenda": "Esta reserva chegou sem comissão. Quatro noites em agosto; um ano depois, a hóspede quer voltar: escreve o nome da casa no telemóvel e reserva pelo site.\n\nSem comissão de plataforma, e o valor da reserva fica todo para o dono.\n\nSe um hóspede do ano passado escrever hoje o nome da sua casa, o que aparece primeiro?\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #reservasdiretas #turismoportugal",
+      "video": "/ficheiros/producao/videos/c007/c007.mp4",
+      "video_fb": "/ficheiros/producao/videos/c007/c007-fb.mp4",
+      "duracao": 39.8
+    }
   }
 }
