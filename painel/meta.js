@@ -151,7 +151,7 @@ function aprovadoParaPublicar(item) {   // vídeo aprovado (e corrigido, se foi 
   let v = null;
   for (const d of decisoes) if (d.item === item && d.fase === 'video' && ['aprovar', 'aprovar-notas', 'alterar', 'chumbar', 'desfazer'].includes(d.acao)) v = d;
   if (!v || !['aprovar', 'aprovar-notas'].includes(v.acao)) return null;
-  const peca = painel.itens.find(i => i.tipo === 'peca' && i.ideia === item);
+  const peca = painel.itens.findLast(i => i.tipo === 'peca' && i.ideia === item);
   if (!peca) return null;
   if (v.acao === 'aprovar-notas' && !(peca.revisto && peca.revisto > v.ts)) return null;
   return peca;
@@ -266,7 +266,7 @@ async function ciclo() {
       if (p.estado === 'publicado') {
         for (const [tipo, h] of [['48h', 48], ['7d', 168]]) {
           if (agora - Date.parse(p.publicado) >= h * HORA && !(p.metricas || []).some(m => m.tipo === tipo)) {
-            const peca = painelAPI().painel.itens.find(i => i.tipo === 'peca' && i.ideia === item);
+            const peca = painelAPI().painel.itens.findLast(i => i.tipo === 'peca' && i.ideia === item);
             const m = { tipo, ts: new Date().toISOString(), ig: p.ig ? await metricasIG(p.ig.id, !!peca?.video) : {}, fb: p.fb && peca?.video ? await metricasFB(p.fb.id) : {} };
             (p.metricas ||= []).push(m); gravar(e);
           }

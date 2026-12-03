@@ -548,5 +548,15 @@
         "post_reactions_by_type_total": {}
       }
     }
+  },
+  "R18": {
+    "estado": "agendado",
+    "quando": "2026-12-03T22:35:00.000Z",
+    "peca": {
+      "legenda": "«A minha casa é pequena. Não precisa de site.» Pequena? Então o site também é.\n\nUm hotel precisa de muitas páginas. Uma casa pequena precisa de uma: as fotografias, onde fica e um botão para reservar. Quem reserva ali, reserva consigo, sem comissão pelo meio.\n\nCasa pequena. Site pequeno. Reserva inteira.\n\nMito 2 de 5. Qual é o que mais ouve?\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #reservasdiretas #turismoportugal",
+      "video": "/ficheiros/producao/videos/c009/c009.mp4",
+      "video_fb": "/ficheiros/producao/videos/c009/c009-fb.mp4",
+      "duracao": 40.9
+    }
   }
 }
