@@ -548,15 +548,5 @@
         "post_reactions_by_type_total": {}
       }
     }
-  },
-  "R18": {
-    "estado": "agendado",
-    "quando": "2026-12-03T22:25:00.000Z",
-    "peca": {
-      "legenda": "«A minha casa é pequena. Não precisa de site.» É ao contrário: num hotel, um hóspede é mais um entre muitos; numa casa pequena, cada hóspede conta. O que volta, e o que fala dela a um amigo.\n\nQuanto mais pequena a casa, mais ela vive do nome. E o nome precisa de uma morada.\n\nMito 2 de 5. Qual é o que mais ouve?\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #reservasdiretas #turismoportugal",
-      "video": "/ficheiros/producao/videos/c008/c008.mp4",
-      "video_fb": "/ficheiros/producao/videos/c008/c008-fb.mp4",
-      "duracao": 45
-    }
   }
 }
