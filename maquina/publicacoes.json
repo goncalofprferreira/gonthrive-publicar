@@ -453,5 +453,24 @@
         "post_video_followers": 0
       }
     }
+  },
+  "C08": {
+    "estado": "agendado",
+    "quando": "2026-12-03T12:58:00.000Z",
+    "peca": {
+      "legenda": "Antes de reservar, o hóspede procura estas 8 fotografias. Aqui estão, pela ordem de uma visita: da porta à rua.\n\nQual falta nas fotografias da sua casa? Responda só com o número.\n\nGuarde para a próxima sessão de fotografias.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #fotografia #turismoportugal #reservasdiretas",
+      "imagens": [
+        "/ficheiros/publicar/2026-12-03/C08-01.png",
+        "/ficheiros/publicar/2026-12-03/C08-02.png",
+        "/ficheiros/publicar/2026-12-03/C08-03.png",
+        "/ficheiros/publicar/2026-12-03/C08-04.png",
+        "/ficheiros/publicar/2026-12-03/C08-05.png",
+        "/ficheiros/publicar/2026-12-03/C08-06.png",
+        "/ficheiros/publicar/2026-12-03/C08-07.png",
+        "/ficheiros/publicar/2026-12-03/C08-08.png",
+        "/ficheiros/publicar/2026-12-03/C08-09.png",
+        "/ficheiros/publicar/2026-12-03/C08-10.png"
+      ]
+    }
   }
 }
