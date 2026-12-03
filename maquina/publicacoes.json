@@ -483,17 +483,17 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-03T12:57:49.706Z",
+      "ts": "2026-12-03T13:50:43.539Z",
       "ig": {
-        "views": 0,
-        "reach": 0,
+        "views": 76,
+        "reach": 37,
         "saved": 0,
-        "shares": 0,
+        "shares": 1,
         "comments": 0,
-        "likes": 0,
-        "total_interactions": 0,
+        "likes": 4,
+        "total_interactions": 7,
         "follows": 0,
-        "profile_visits": 0
+        "profile_visits": 2
       },
       "fb": {
         "post_media_view": 0,
