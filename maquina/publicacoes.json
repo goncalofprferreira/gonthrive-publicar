@@ -455,7 +455,7 @@
     }
   },
   "C08": {
-    "estado": "agendado",
+    "estado": "publicado",
     "quando": "2026-12-03T12:58:00.000Z",
     "peca": {
       "legenda": "Antes de reservar, o hóspede procura estas 8 fotografias. Aqui estão, pela ordem de uma visita: da porta à rua.\n\nQual falta nas fotografias da sua casa? Responda só com o número.\n\nGuarde para a próxima sessão de fotografias.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #fotografia #turismoportugal #reservasdiretas",
@@ -471,6 +471,36 @@
         "/ficheiros/publicar/2026-12-03/C08-09.png",
         "/ficheiros/publicar/2026-12-03/C08-10.png"
       ]
+    },
+    "ig": {
+      "id": "18457289104125269",
+      "permalink": "https://www.instagram.com/p/DgfLpbcjbUT/"
+    },
+    "fb": {
+      "id": "1507905375729537_122111101047554626"
+    },
+    "publicado": "2026-12-03T12:57:49.705Z",
+    "metricas": [],
+    "atual": {
+      "tipo": "agora",
+      "ts": "2026-12-03T12:57:49.706Z",
+      "ig": {
+        "views": 0,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0,
+        "total_interactions": 0,
+        "follows": 0,
+        "profile_visits": 0
+      },
+      "fb": {
+        "post_media_view": 0,
+        "post_total_media_view_unique": 0,
+        "post_clicks": 0,
+        "post_reactions_by_type_total": {}
+      }
     }
   }
 }
