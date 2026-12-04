@@ -588,5 +588,15 @@
         "post_video_followers": 0
       }
     }
+  },
+  "R22": {
+    "estado": "agendado",
+    "quando": "2026-12-04T09:00:00.000Z",
+    "peca": {
+      "legenda": "Há 120 mil alojamentos locais registados em Portugal. Um deles é o seu.\n\nNuma lista, cabe num cartão: uma fotografia, o nome, uma linha. No site dela, a mesma casa ocupa o ecrã todo: os quartos um a um, onde fica, um botão para reservar. E nenhuma outra ao lado.\n\nNum cartão, a casa resume-se. No site, mostra-se inteira.\n\nQue fotografia da sua casa abria o site? Responda numa palavra.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #reservasdiretas #turismoportugal",
+      "video": "/ficheiros/producao/videos/c013/c013.mp4",
+      "video_fb": "/ficheiros/producao/videos/c013/c013-fb.mp4",
+      "duracao": 42.9
+    }
   }
 }
