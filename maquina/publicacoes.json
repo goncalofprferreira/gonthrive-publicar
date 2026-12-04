@@ -37,7 +37,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-04T07:50:42.080Z",
+      "ts": "2026-12-04T09:00:22.622Z",
       "ig": {
         "views": 2170,
         "reach": 533,
@@ -54,7 +54,7 @@
         "post_total_media_view_unique": 204,
         "post_clicks": 69,
         "post_reactions_by_type_total": {
-          "like": 8,
+          "like": 2,
           "love": 12
         }
       }
@@ -99,7 +99,7 @@
     "nota": "IG publicado à mão pelo Gonçalo; FB pela API.",
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-04T07:50:48.672Z",
+      "ts": "2026-12-04T09:00:26.931Z",
       "ig": {
         "views": 838,
         "reach": 336,
@@ -116,8 +116,7 @@
         "post_total_media_view_unique": 29,
         "post_clicks": 3,
         "post_reactions_by_type_total": {
-          "like": 1,
-          "love": 2
+          "like": 1
         }
       }
     }
@@ -163,23 +162,22 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-04T07:50:53.028Z",
+      "ts": "2026-12-04T09:00:31.509Z",
       "ig": {
-        "views": 615,
+        "views": 616,
         "reach": 329,
         "saved": 0,
         "shares": 3,
         "comments": 2,
         "likes": 13,
         "total_interactions": 20,
-        "ig_reels_avg_watch_time": 8371,
-        "ig_reels_video_view_total_time": 3708551
+        "ig_reels_avg_watch_time": 8356,
+        "ig_reels_video_view_total_time": 3710410
       },
       "fb": {
         "blue_reels_play_count": 241,
         "fb_reels_total_plays": 268,
-        "post_video_avg_time_watched": 6236,
-        "post_video_followers": 0
+        "post_video_avg_time_watched": 6236
       }
     }
   },
@@ -245,7 +243,7 @@
     },
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-04T07:50:56.890Z",
+      "ts": "2026-12-04T09:00:35.362Z",
       "ig": {
         "views": 157,
         "reach": 51,
@@ -308,7 +306,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-04T07:51:00.791Z",
+      "ts": "2026-12-04T09:00:39.445Z",
       "ig": {
         "views": 249,
         "reach": 159,
@@ -344,10 +342,32 @@
       "id": "41269633285961338"
     },
     "publicado": "2026-12-02T09:00:22.182Z",
-    "metricas": [],
+    "metricas": [
+      {
+        "tipo": "48h",
+        "ts": "2026-12-04T09:00:47.427Z",
+        "ig": {
+          "views": 139,
+          "reach": 74,
+          "saved": 0,
+          "shares": 0,
+          "comments": 0,
+          "likes": 8,
+          "total_interactions": 10,
+          "ig_reels_avg_watch_time": 6126,
+          "ig_reels_video_view_total_time": 612625
+        },
+        "fb": {
+          "blue_reels_play_count": 233,
+          "fb_reels_total_plays": 254,
+          "post_video_avg_time_watched": 2538,
+          "post_video_followers": 0
+        }
+      }
+    ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-04T07:51:04.092Z",
+      "ts": "2026-12-04T09:00:44.052Z",
       "ig": {
         "views": 139,
         "reach": 74,
@@ -362,8 +382,7 @@
       "fb": {
         "blue_reels_play_count": 233,
         "fb_reels_total_plays": 254,
-        "post_video_avg_time_watched": 2538,
-        "post_video_followers": 0
+        "post_video_avg_time_watched": 2538
       }
     }
   },
@@ -397,7 +416,7 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-04T07:51:07.406Z",
+      "ts": "2026-12-04T09:00:50.656Z",
       "ig": {
         "views": 494,
         "reach": 264,
@@ -411,7 +430,6 @@
       },
       "fb": {
         "post_media_view": 54,
-        "post_total_media_view_unique": 25,
         "post_clicks": 3,
         "post_reactions_by_type_total": {
           "like": 2
@@ -440,7 +458,7 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-04T07:51:11.978Z",
+      "ts": "2026-12-04T09:00:54.997Z",
       "ig": {
         "views": 635,
         "reach": 428,
@@ -480,17 +498,17 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-04T07:51:15.560Z",
+      "ts": "2026-12-04T09:00:58.110Z",
       "ig": {
-        "views": 228,
-        "reach": 176,
+        "views": 230,
+        "reach": 178,
         "saved": 0,
         "shares": 1,
         "comments": 0,
         "likes": 2,
         "total_interactions": 4,
-        "ig_reels_avg_watch_time": 3090,
-        "ig_reels_video_view_total_time": 599546
+        "ig_reels_avg_watch_time": 3188,
+        "ig_reels_video_view_total_time": 624929
       },
       "fb": {
         "blue_reels_play_count": 231,
@@ -529,10 +547,10 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-04T07:51:20.071Z",
+      "ts": "2026-12-04T09:01:01.446Z",
       "ig": {
-        "views": 265,
-        "reach": 150,
+        "views": 266,
+        "reach": 151,
         "saved": 0,
         "shares": 1,
         "comments": 0,
@@ -569,34 +587,63 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-04T07:51:24.090Z",
+      "ts": "2026-12-04T09:01:06.121Z",
       "ig": {
-        "views": 146,
-        "reach": 100,
+        "views": 158,
+        "reach": 104,
         "saved": 0,
         "shares": 1,
         "comments": 0,
         "likes": 1,
         "total_interactions": 3,
-        "ig_reels_avg_watch_time": 3975,
-        "ig_reels_video_view_total_time": 413419
+        "ig_reels_avg_watch_time": 3906,
+        "ig_reels_video_view_total_time": 425850
       },
       "fb": {
-        "blue_reels_play_count": 272,
-        "fb_reels_total_plays": 286,
-        "post_video_avg_time_watched": 2614,
-        "post_video_followers": 0
+        "blue_reels_play_count": 273,
+        "fb_reels_total_plays": 287,
+        "post_video_avg_time_watched": 2608
       }
     }
   },
   "R22": {
-    "estado": "agendado",
+    "estado": "publicado",
     "quando": "2026-12-04T09:00:00.000Z",
     "peca": {
       "legenda": "Há 120 mil alojamentos locais registados em Portugal. Um deles é o seu.\n\nNuma lista, cabe num cartão: uma fotografia, o nome, uma linha. No site dela, a mesma casa ocupa o ecrã todo: os quartos um a um, onde fica, um botão para reservar. E nenhuma outra ao lado.\n\nNum cartão, a casa resume-se. No site, mostra-se inteira.\n\nQue fotografia da sua casa abria o site? Responda numa palavra.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #reservasdiretas #turismoportugal",
       "video": "/ficheiros/producao/videos/c013/c013.mp4",
       "video_fb": "/ficheiros/producao/videos/c013/c013-fb.mp4",
       "duracao": 42.9
+    },
+    "ig": {
+      "id": "17997693729071080",
+      "permalink": "https://www.instagram.com/reel/DghTzGktc2P/"
+    },
+    "fb": {
+      "id": "2031887004172664"
+    },
+    "publicado": "2026-12-04T09:00:22.621Z",
+    "metricas": [],
+    "atual": {
+      "tipo": "agora",
+      "ts": "2026-12-04T09:01:09.803Z",
+      "ig": {
+        "views": 0,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 0,
+        "ig_reels_video_view_total_time": 0
+      },
+      "fb": {
+        "blue_reels_play_count": 0,
+        "fb_reels_total_plays": 0,
+        "post_video_avg_time_watched": 0,
+        "post_video_followers": 0
+      }
     }
   }
 }
