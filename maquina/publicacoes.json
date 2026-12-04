@@ -806,5 +806,15 @@
         "/ficheiros/publicar/2026-12-05/C09-10.png"
       ]
     }
+  },
+  "R25": {
+    "estado": "agendado",
+    "quando": "2026-12-05T09:00:00.000Z",
+    "peca": {
+      "legenda": "Faça isto agora: escreva o nome da sua casa no Google.\n\nDá um de três resultados. 1: nada com o nome da casa. 2: os anúncios onde a casa está, e o hóspede reserva lá. 3: o site da casa, com o nome dela, entre os primeiros. Só o 3 traz a reserva para si.\n\nO seu deu 1, 2 ou 3?\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #turismoportugal #reservasdiretas #sitesparaalojamento",
+      "video": "/ficheiros/producao/videos/c015/c015.mp4",
+      "video_fb": "/ficheiros/producao/videos/c015/c015-fb.mp4",
+      "duracao": 43.2
+    }
   }
 }
