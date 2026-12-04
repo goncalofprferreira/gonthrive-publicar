@@ -723,5 +723,15 @@
         "post_reactions_by_type_total": {}
       }
     }
+  },
+  "R24": {
+    "estado": "agendado",
+    "quando": "2026-12-04T19:00:00.000Z",
+    "peca": {
+      "legenda": "Quando falarmos pela primeira vez, o site da sua casa já está feito.\n\nNão lhe peço fotografias nem textos: o que já está público sobre a casa chega para a versão base. Numa conversa de 20 minutos, mostro-lha no ecrã. Se não gostar, fica por aqui. Se gostar, uma semana depois está no ar.\n\nA sua casa já tem site? Responda sim ou não.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #turismoportugal #reservasdiretas #sitesparaalojamento",
+      "video": "/ficheiros/producao/videos/c014/c014.mp4",
+      "video_fb": "/ficheiros/producao/videos/c014/c014-fb.mp4",
+      "duracao": 34.2
+    }
   }
 }
