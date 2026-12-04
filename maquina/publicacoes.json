@@ -650,5 +650,24 @@
         "post_video_followers": 0
       }
     }
+  },
+  "C10": {
+    "estado": "agendado",
+    "quando": "2026-12-04T12:00:00.000Z",
+    "peca": {
+      "legenda": "4 em cada 10 estrangeiros não compram num site que não está na língua deles.\n\nUm hóspede de Lyon encontra a casa no Google e abre o site. Se não percebe as condições, reserva na mesma, mas noutro sítio. Com o site em francês, o pedido pode chegar a quem é dono da casa.\n\nSeis coisas que o site acerta para falar a língua de quem o procura. Deslize até ao fim.\n\nQue língua falam mais os seus hóspedes? Responda numa palavra.\n\nGuarde para quando traduzir o site.\n\nComente QUERO e veja o site da sua casa.\n\nFonte: CSA Research, «Can't Read, Won't Buy», 2020.\n\n#alojamentolocal #turismoportugal #reservasdiretas #hospitalidade",
+      "imagens": [
+        "/ficheiros/publicar/2026-12-04/C10-01.png",
+        "/ficheiros/publicar/2026-12-04/C10-02.png",
+        "/ficheiros/publicar/2026-12-04/C10-03.png",
+        "/ficheiros/publicar/2026-12-04/C10-04.png",
+        "/ficheiros/publicar/2026-12-04/C10-05.png",
+        "/ficheiros/publicar/2026-12-04/C10-06.png",
+        "/ficheiros/publicar/2026-12-04/C10-07.png",
+        "/ficheiros/publicar/2026-12-04/C10-08.png",
+        "/ficheiros/publicar/2026-12-04/C10-09.png",
+        "/ficheiros/publicar/2026-12-04/C10-10.png"
+      ]
+    }
   }
 }
