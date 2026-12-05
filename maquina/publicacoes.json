@@ -920,5 +920,15 @@
         "post_video_followers": 0
       }
     }
+  },
+  "R26": {
+    "estado": "agendado",
+    "quando": "2026-12-05T19:00:00.000Z",
+    "peca": {
+      "legenda": "Se a sua casa tem site próprio, está em minoria: um em cada três.\n\nLevantamento Gonthrive, out.-dez. 2026 (Aveiro, Braga, Coimbra, Viana do Castelo): dos 1 489 alojamentos verificados à mão, 515 têm site próprio. A maioria ainda não tem. E é na maioria que há mais espaço para se destacar.\n\nDe que lado está a sua casa? Com site, 1. Sem site, 2.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #turismoportugal #reservasdiretas #sitesparaalojamento",
+      "video": "/ficheiros/producao/videos/c016/c016.mp4",
+      "video_fb": "/ficheiros/producao/videos/c016/c016-fb.mp4",
+      "duracao": 42.4
+    }
   }
 }
