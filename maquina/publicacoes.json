@@ -1063,5 +1063,22 @@
       "capa": "/ficheiros/posts/capas-reels/R27.jpg",
       "duracao": 43.9
     }
+  },
+  "C13": {
+    "estado": "agendado",
+    "quando": "2026-12-07T12:00:00.000Z",
+    "peca": {
+      "legenda": "A mesma casa, as mesmas fotografias, três sites. Um claro e calmo, um escuro e editorial, um com movimento.\n\nNa conversa, a versão base do site já está feita; escolhe-se a de que gosta mais e uma semana depois está no ar.\n\n1, 2 ou 3? Responda só com o número.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #turismoportugal #reservasdiretas #sitesparaalojamento",
+      "imagens": [
+        "/ficheiros/publicar/2026-12-06/C13-01.png",
+        "/ficheiros/publicar/2026-12-06/C13-02.png",
+        "/ficheiros/publicar/2026-12-06/C13-03.png",
+        "/ficheiros/publicar/2026-12-06/C13-04.png",
+        "/ficheiros/publicar/2026-12-06/C13-05.png",
+        "/ficheiros/publicar/2026-12-06/C13-06.png",
+        "/ficheiros/publicar/2026-12-06/C13-07.png",
+        "/ficheiros/publicar/2026-12-06/C13-08.png"
+      ]
+    }
   }
 }
