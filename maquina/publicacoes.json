@@ -1052,5 +1052,16 @@
         "post_video_followers": 0
       }
     }
+  },
+  "R27": {
+    "estado": "agendado",
+    "quando": "2026-12-07T09:00:00.000Z",
+    "peca": {
+      "legenda": "Segunda-feira, a casa não tem site. Na segunda seguinte, tem.\n\nA semana faz-se por mensagens: a versão que escolheu começa a andar, pede o que quer mudar e fica feito. Pelo meio, as línguas, a parte legal de base, o domínio e o Google. Na segunda seguinte, o nome da casa abre o site dela.\n\nQuanto tempo esperou pelo último site que pediu? Responda com um número.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #turismoportugal #reservasdiretas #sitesparaalojamento",
+      "video": "/ficheiros/producao/videos/c018/c018.mp4",
+      "video_fb": "/ficheiros/producao/videos/c018/c018-fb.mp4",
+      "capa": "/ficheiros/posts/capas-reels/R27.jpg",
+      "duracao": 43.9
+    }
   }
 }
