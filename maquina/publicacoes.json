@@ -1076,7 +1076,29 @@
       "id": "1159762650377215"
     },
     "publicado": "2026-12-05T19:00:21.456Z",
-    "metricas": [],
+    "metricas": [
+      {
+        "tipo": "48h",
+        "ts": "2026-12-07T19:18:20.027Z",
+        "ig": {
+          "views": 302,
+          "reach": 226,
+          "saved": 0,
+          "shares": 1,
+          "comments": 0,
+          "likes": 6,
+          "total_interactions": 9,
+          "ig_reels_avg_watch_time": 3698,
+          "ig_reels_video_view_total_time": 924731
+        },
+        "fb": {
+          "blue_reels_play_count": 353,
+          "fb_reels_total_plays": 376,
+          "post_video_avg_time_watched": 2899,
+          "post_video_followers": 0
+        }
+      }
+    ],
     "atual": {
       "tipo": "agora",
       "ts": "2026-12-07T18:46:20.806Z",
@@ -1203,7 +1225,7 @@
     }
   },
   "R28": {
-    "estado": "agendado",
+    "estado": "publicado",
     "quando": "2026-12-07T19:14:00.000Z",
     "peca": {
       "legenda": "21:47. Um casal de Madrid quer a casa para a Páscoa.\n\nEncontram a casa, o site abre em espanhol, escolhem as datas e carregam em reservar. A mensagem sai já escrita, na língua deles, com as datas e as pessoas, para o telemóvel do dono. Ele responde e combinam.\n\nA que horas chegam os seus pedidos de reserva? Responda com a hora.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #turismoportugal #reservasdiretas #sitesparaalojamento",
@@ -1211,6 +1233,36 @@
       "video_fb": "/ficheiros/producao/videos/c019/c019-fb.mp4",
       "capa": "/ficheiros/posts/capas-reels/R28.jpg",
       "duracao": 40.5
+    },
+    "ig": {
+      "id": "18086567234713474",
+      "permalink": "https://www.instagram.com/reel/DgqKVGdusc1/"
+    },
+    "fb": {
+      "id": "1865818711402392"
+    },
+    "publicado": "2026-12-07T19:18:20.017Z",
+    "metricas": [],
+    "atual": {
+      "tipo": "agora",
+      "ts": "2026-12-07T19:18:24.844Z",
+      "ig": {
+        "views": 0,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 0,
+        "ig_reels_video_view_total_time": 0
+      },
+      "fb": {
+        "blue_reels_play_count": 0,
+        "fb_reels_total_plays": 0,
+        "post_video_avg_time_watched": 0,
+        "post_video_followers": 0
+      }
     }
   }
 }
