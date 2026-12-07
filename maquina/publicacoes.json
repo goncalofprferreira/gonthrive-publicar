@@ -1264,5 +1264,18 @@
         "post_video_followers": 0
       }
     }
+  },
+  "P-CARA": {
+    "estado": "publicado",
+    "publicado": "2026-12-06T14:00:04.210Z",
+    "ig": {
+      "id": "17990912574091741",
+      "permalink": "https://www.instagram.com/p/Dgm7LPZFdJ_/"
+    },
+    "fb": {
+      "id": "1507905375729537_122112350613554626"
+    },
+    "metricas": [],
+    "nota": "post da cara, publicado à mão por posts/00-apresentacao/fonte/publicar-cara.js (fora do painel); entrada posta à mão a 07/12"
   }
 }
