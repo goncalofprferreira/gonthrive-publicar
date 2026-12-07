@@ -1276,6 +1276,30 @@
       "id": "1507905375729537_122112350613554626"
     },
     "metricas": [],
-    "nota": "post da cara, publicado à mão por posts/00-apresentacao/fonte/publicar-cara.js (fora do painel); entrada posta à mão a 07/12"
+    "nota": "post da cara, publicado à mão por posts/00-apresentacao/fonte/publicar-cara.js (fora do painel); entrada posta à mão a 07/12",
+    "atual": {
+      "tipo": "agora",
+      "ts": "2026-12-07T19:34:58.722Z",
+      "ig": {
+        "views": 1031,
+        "reach": 450,
+        "saved": 0,
+        "shares": 5,
+        "comments": 4,
+        "likes": 19,
+        "total_interactions": 32,
+        "follows": 1,
+        "profile_visits": 52
+      },
+      "fb": {
+        "post_media_view": 3428,
+        "post_total_media_view_unique": 1526,
+        "post_clicks": 246,
+        "post_reactions_by_type_total": {
+          "like": 66,
+          "love": 33
+        }
+      }
+    }
   }
 }
