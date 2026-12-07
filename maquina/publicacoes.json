@@ -1201,5 +1201,16 @@
       ],
       "duracao": 47.6
     }
+  },
+  "R28": {
+    "estado": "agendado",
+    "quando": "2026-12-07T19:14:00.000Z",
+    "peca": {
+      "legenda": "21:47. Um casal de Madrid quer a casa para a Páscoa.\n\nEncontram a casa, o site abre em espanhol, escolhem as datas e carregam em reservar. A mensagem sai já escrita, na língua deles, com as datas e as pessoas, para o telemóvel do dono. Ele responde e combinam.\n\nA que horas chegam os seus pedidos de reserva? Responda com a hora.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #turismoportugal #reservasdiretas #sitesparaalojamento",
+      "video": "/ficheiros/producao/videos/c019/c019.mp4",
+      "video_fb": "/ficheiros/producao/videos/c019/c019-fb.mp4",
+      "capa": "/ficheiros/posts/capas-reels/R28.jpg",
+      "duracao": 40.5
+    }
   }
 }
