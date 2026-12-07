@@ -37,10 +37,10 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-07T07:50:38.108Z",
+      "ts": "2026-12-07T09:00:17.973Z",
       "ig": {
-        "views": 2232,
-        "reach": 546,
+        "views": 2233,
+        "reach": 547,
         "saved": 0,
         "shares": 19,
         "comments": 0,
@@ -99,10 +99,10 @@
     "nota": "IG publicado à mão pelo Gonçalo; FB pela API.",
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-07T07:50:41.681Z",
+      "ts": "2026-12-07T09:00:20.567Z",
       "ig": {
-        "views": 876,
-        "reach": 346,
+        "views": 877,
+        "reach": 347,
         "saved": 0,
         "shares": 2,
         "comments": 0,
@@ -163,7 +163,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-07T07:50:45.862Z",
+      "ts": "2026-12-07T09:00:23.003Z",
       "ig": {
         "views": 628,
         "reach": 336,
@@ -245,7 +245,7 @@
     },
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-07T07:50:48.887Z",
+      "ts": "2026-12-07T09:00:25.706Z",
       "ig": {
         "views": 174,
         "reach": 62,
@@ -308,7 +308,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-07T07:50:52.279Z",
+      "ts": "2026-12-07T09:00:28.527Z",
       "ig": {
         "views": 257,
         "reach": 163,
@@ -369,7 +369,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-07T07:50:55.368Z",
+      "ts": "2026-12-07T09:00:30.663Z",
       "ig": {
         "views": 143,
         "reach": 77,
@@ -443,7 +443,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-07T07:50:58.163Z",
+      "ts": "2026-12-07T09:00:32.984Z",
       "ig": {
         "views": 507,
         "reach": 267,
@@ -508,17 +508,17 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-07T07:51:01.841Z",
+      "ts": "2026-12-07T09:00:35.524Z",
       "ig": {
-        "views": 639,
-        "reach": 431,
+        "views": 640,
+        "reach": 433,
         "saved": 0,
         "shares": 3,
         "comments": 0,
         "likes": 8,
         "total_interactions": 14,
-        "ig_reels_avg_watch_time": 6527,
-        "ig_reels_video_view_total_time": 3348789
+        "ig_reels_avg_watch_time": 6562,
+        "ig_reels_video_view_total_time": 3373324
       },
       "fb": {
         "blue_reels_play_count": 151,
@@ -570,7 +570,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-07T07:51:04.858Z",
+      "ts": "2026-12-07T09:00:37.990Z",
       "ig": {
         "views": 234,
         "reach": 180,
@@ -641,7 +641,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-07T07:51:08.312Z",
+      "ts": "2026-12-07T09:00:40.558Z",
       "ig": {
         "views": 303,
         "reach": 172,
@@ -703,7 +703,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-07T07:51:11.869Z",
+      "ts": "2026-12-07T09:00:44.249Z",
       "ig": {
         "views": 243,
         "reach": 172,
@@ -765,7 +765,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-07T07:51:14.670Z",
+      "ts": "2026-12-07T09:00:46.504Z",
       "ig": {
         "views": 114,
         "reach": 73,
@@ -838,7 +838,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-07T07:51:17.655Z",
+      "ts": "2026-12-07T09:00:48.907Z",
       "ig": {
         "views": 306,
         "reach": 170,
@@ -902,7 +902,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-07T07:51:20.923Z",
+      "ts": "2026-12-07T09:00:51.492Z",
       "ig": {
         "views": 258,
         "reach": 184,
@@ -951,7 +951,7 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-07T07:51:25.084Z",
+      "ts": "2026-12-07T09:00:54.057Z",
       "ig": {
         "views": 275,
         "reach": 155,
@@ -990,10 +990,32 @@
       "id": "1137610449171638"
     },
     "publicado": "2026-12-05T09:00:18.805Z",
-    "metricas": [],
+    "metricas": [
+      {
+        "tipo": "48h",
+        "ts": "2026-12-07T09:00:59.112Z",
+        "ig": {
+          "views": 227,
+          "reach": 180,
+          "saved": 0,
+          "shares": 1,
+          "comments": 0,
+          "likes": 5,
+          "total_interactions": 8,
+          "ig_reels_avg_watch_time": 2197,
+          "ig_reels_video_view_total_time": 446098
+        },
+        "fb": {
+          "blue_reels_play_count": 166,
+          "fb_reels_total_plays": 174,
+          "post_video_avg_time_watched": 1971,
+          "post_video_followers": 0
+        }
+      }
+    ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-07T07:51:30.029Z",
+      "ts": "2026-12-07T09:00:56.514Z",
       "ig": {
         "views": 227,
         "reach": 180,
@@ -1033,7 +1055,7 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-07T07:51:33.134Z",
+      "ts": "2026-12-07T09:01:01.516Z",
       "ig": {
         "views": 300,
         "reach": 226,
@@ -1054,7 +1076,7 @@
     }
   },
   "R27": {
-    "estado": "agendado",
+    "estado": "publicado",
     "quando": "2026-12-07T09:00:00.000Z",
     "peca": {
       "legenda": "Segunda-feira, a casa não tem site. Na segunda seguinte, tem.\n\nA semana faz-se por mensagens: a versão que escolheu começa a andar, pede o que quer mudar e fica feito. Pelo meio, as línguas, a parte legal de base, o domínio e o Google. Na segunda seguinte, o nome da casa abre o site dela.\n\nQuanto tempo esperou pelo último site que pediu? Responda com um número.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #turismoportugal #reservasdiretas #sitesparaalojamento",
@@ -1062,6 +1084,36 @@
       "video_fb": "/ficheiros/producao/videos/c018/c018-fb.mp4",
       "capa": "/ficheiros/posts/capas-reels/R27.jpg",
       "duracao": 43.9
+    },
+    "ig": {
+      "id": "18156314482548367",
+      "permalink": "https://www.instagram.com/reel/DgpClNjBw3X/"
+    },
+    "fb": {
+      "id": "1188501696957645"
+    },
+    "publicado": "2026-12-07T09:00:17.971Z",
+    "metricas": [],
+    "atual": {
+      "tipo": "agora",
+      "ts": "2026-12-07T09:01:04.027Z",
+      "ig": {
+        "views": 0,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 0,
+        "ig_reels_video_view_total_time": 0
+      },
+      "fb": {
+        "blue_reels_play_count": 0,
+        "fb_reels_total_plays": 0,
+        "post_video_avg_time_watched": 0,
+        "post_video_followers": 0
+      }
     }
   },
   "C13": {
