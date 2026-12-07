@@ -1188,5 +1188,18 @@
         }
       }
     }
+  },
+  "T01": {
+    "estado": "agendado",
+    "quando": "2026-12-08T12:00:00.000Z",
+    "peca": {
+      "legenda": "«Trabalhar com o Gonçalo foi super fácil.»\n\nQuem o diz é o Sérgio Pires, da Encosta do Gerês Village. Fiz o site da casa e, um ou dois dias depois de começarmos, ele pediu-me um segundo, para outro projeto.\n\nNo vídeo, o site verdadeiro a passar no ecrã enquanto ele fala: encostadogeres.com\n\nObrigado, Sérgio.\n\n#alojamentolocal #geres #reservadireta #gonthrive",
+      "video": "/ficheiros/producao/videos/c017/c017-janela-inteira.mp4",
+      "capa": "/ficheiros/posts/capas-reels/T01.jpg",
+      "colaboradores": [
+        "encostageresvillage"
+      ],
+      "duracao": 47.6
+    }
   }
 }

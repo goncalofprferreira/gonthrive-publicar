@@ -16,9 +16,14 @@ async function reel(p) {   // prepara o vídeo antes da hora e publica-o à hora
   // 02/12: capa própria (sem ela, a grelha do perfil mostra o 1.º fotograma); endereço público via foto não publicada na página
   const capa = p.peca.capa ? { cover_url: (await meta.fotoNaPagina(ficheiro(p.peca.capa), await meta.tokenPagina())).url } : {};
   // 02/12: rede de segurança; a causa (vídeo num só pedido) está corrigida em enviarFicheiro, que agora envia aos bocados
+  // 07/12: post em colaboração (peca.colaboradores: até 3 nomes de conta; cada uma recebe o convite e tem de o aceitar).
+  // Se a Meta recusar o parâmetro, o reel sai na mesma, sem convite, e fica a nota: convida-se à mão na aplicação.
+  let colab = p.peca.colaboradores?.length ? { collaborators: JSON.stringify(p.peca.colaboradores) } : {};
+  const contentor = extra => meta.graph('POST', `/${meta.IG}/media`, { media_type: 'REELS', upload_type: 'resumable', caption: legenda, share_to_feed: 'true', ...capa, ...extra });
   let c;
   for (let tentativa = 1; ; tentativa++) {
-    c = await meta.graph('POST', `/${meta.IG}/media`, { media_type: 'REELS', upload_type: 'resumable', caption: legenda, share_to_feed: 'true', ...capa });
+    try { c = await contentor(colab); }
+    catch (err) { if (!colab.collaborators) throw err; p.nota = 'saiu sem convite de colaboração: ' + (err.message || err); colab = {}; c = await contentor(colab); }
     try { await meta.enviarFicheiro(c.uri, f, meta.token()); break; }
     catch (err) { if (tentativa >= 6) throw err; console.log('envio falhou, tentativa', tentativa); await espera(15000); }
   }
