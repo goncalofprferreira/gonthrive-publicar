@@ -1472,5 +1472,23 @@
         }
       }
     }
+  },
+  "C15": {
+    "estado": "agendado",
+    "quando": "2026-12-09T12:00:00.000Z",
+    "peca": {
+      "legenda": "«Casa acolhedora, com todas as comodidades.» Serve para qualquer casa.\n\nUma frase que só serve para a sua diz o ano, quem recebe, o sítio preferido, o quarto, o que está perto. Nos sites que entregamos, os textos começam pela casa.\n\nA primeira frase do site ou do anúncio da sua casa servia para a casa do vizinho? Responda só sim ou não.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #turismoportugal #reservasdiretas #sitesparaalojamento",
+      "imagens": [
+        "/ficheiros/publicar/2026-12-09/C15-01.png",
+        "/ficheiros/publicar/2026-12-09/C15-02.png",
+        "/ficheiros/publicar/2026-12-09/C15-03.png",
+        "/ficheiros/publicar/2026-12-09/C15-04.png",
+        "/ficheiros/publicar/2026-12-09/C15-05.png",
+        "/ficheiros/publicar/2026-12-09/C15-06.png",
+        "/ficheiros/publicar/2026-12-09/C15-07.png",
+        "/ficheiros/publicar/2026-12-09/C15-08.png",
+        "/ficheiros/publicar/2026-12-09/C15-09.png"
+      ]
+    }
   }
 }
