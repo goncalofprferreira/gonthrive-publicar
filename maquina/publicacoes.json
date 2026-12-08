@@ -61,9 +61,9 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-08T12:00:32.815Z",
+      "ts": "2026-12-08T12:50:47.439Z",
       "ig": {
-        "views": 2243,
+        "views": 2244,
         "reach": 550,
         "saved": 0,
         "shares": 19,
@@ -147,9 +147,9 @@
     "nota": "IG publicado à mão pelo Gonçalo; FB pela API.",
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-08T12:00:38.842Z",
+      "ts": "2026-12-08T12:50:53.124Z",
       "ig": {
-        "views": 881,
+        "views": 886,
         "reach": 348,
         "saved": 0,
         "shares": 2,
@@ -232,7 +232,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-08T12:00:45.480Z",
+      "ts": "2026-12-08T12:50:57.408Z",
       "ig": {
         "views": 629,
         "reach": 338,
@@ -314,7 +314,7 @@
     },
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-08T12:00:50.903Z",
+      "ts": "2026-12-08T12:51:00.959Z",
       "ig": {
         "views": 176,
         "reach": 64,
@@ -377,7 +377,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-08T12:00:56.835Z",
+      "ts": "2026-12-08T12:51:04.723Z",
       "ig": {
         "views": 257,
         "reach": 163,
@@ -438,7 +438,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-08T12:01:02.067Z",
+      "ts": "2026-12-08T12:51:08.253Z",
       "ig": {
         "views": 143,
         "reach": 77,
@@ -512,7 +512,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-08T12:01:09.444Z",
+      "ts": "2026-12-08T12:51:11.876Z",
       "ig": {
         "views": 507,
         "reach": 267,
@@ -525,8 +525,8 @@
         "profile_visits": 15
       },
       "fb": {
-        "post_media_view": 94,
-        "post_total_media_view_unique": 51,
+        "post_media_view": 95,
+        "post_total_media_view_unique": 52,
         "post_clicks": 8,
         "post_reactions_by_type_total": {
           "like": 2
@@ -577,7 +577,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-08T12:01:15.229Z",
+      "ts": "2026-12-08T12:51:15.501Z",
       "ig": {
         "views": 640,
         "reach": 433,
