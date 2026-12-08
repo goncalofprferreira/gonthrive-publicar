@@ -207,6 +207,27 @@
           "post_video_avg_time_watched": 6236,
           "post_video_followers": 0
         }
+      },
+      {
+        "tipo": "7d",
+        "ts": "2026-12-08T12:45:52.821Z",
+        "ig": {
+          "views": 629,
+          "reach": 338,
+          "saved": 0,
+          "shares": 3,
+          "comments": 2,
+          "likes": 13,
+          "total_interactions": 20,
+          "ig_reels_avg_watch_time": 8419,
+          "ig_reels_video_view_total_time": 3847627
+        },
+        "fb": {
+          "blue_reels_play_count": 249,
+          "fb_reels_total_plays": 277,
+          "post_video_avg_time_watched": 6320,
+          "post_video_followers": 0
+        }
       }
     ],
     "atual": {
