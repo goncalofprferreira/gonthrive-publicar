@@ -1756,5 +1756,16 @@
         "/ficheiros/publicar/2026-12-10/C16-10.png"
       ]
     }
+  },
+  "R29": {
+    "estado": "agendado",
+    "quando": "2026-12-10T09:00:00.000Z",
+    "peca": {
+      "legenda": "«O Instagram da casa já faz de site.» Faz? Abra-o como um hóspede: a primeira coisa que vê é a última que publicou. Quantos cabem, onde fica, como se reserva: tem de perguntar.\n\nNo site, a casa vem pela ordem das perguntas. O Instagram traz o hóspede; o site recebe-o.\n\nQual é o mito que mais ouve?\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #mitos #reservadireta #gonthrive",
+      "video": "/ficheiros/producao/videos/c022/c022.mp4",
+      "video_fb": "/ficheiros/producao/videos/c022/c022-fb.mp4",
+      "capa": "/ficheiros/posts/capas-reels/R29.jpg",
+      "duracao": 39.6
+    }
   }
 }
