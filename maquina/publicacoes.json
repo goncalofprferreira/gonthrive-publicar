@@ -1480,7 +1480,29 @@
       "id": "1865818711402392"
     },
     "publicado": "2026-12-07T19:18:20.017Z",
-    "metricas": [],
+    "metricas": [
+      {
+        "tipo": "48h",
+        "ts": "2026-12-09T19:46:23.799Z",
+        "ig": {
+          "views": 114,
+          "reach": 68,
+          "saved": 0,
+          "shares": 0,
+          "comments": 0,
+          "likes": 3,
+          "total_interactions": 4,
+          "ig_reels_avg_watch_time": 6425,
+          "ig_reels_video_view_total_time": 571840
+        },
+        "fb": {
+          "blue_reels_play_count": 54,
+          "fb_reels_total_plays": 57,
+          "post_video_avg_time_watched": 3790,
+          "post_video_followers": 0
+        }
+      }
+    ],
     "atual": {
       "tipo": "agora",
       "ts": "2026-12-09T19:01:11.875Z",
