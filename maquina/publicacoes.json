@@ -1490,5 +1490,16 @@
         "/ficheiros/publicar/2026-12-09/C15-09.png"
       ]
     }
+  },
+  "R17": {
+    "estado": "agendado",
+    "quando": "2026-12-09T09:00:00.000Z",
+    "peca": {
+      "legenda": "Até mais 26 % de reservas fora da plataforma, só por estar nela. Num estudo da Cornell com quatro hotéis, quem os via na lista escrevia o nome no Google e reservava por outros caminhos.\n\nA plataforma é a montra. O site é a porta. Não tem de aparecer à frente: tem de estar lá quando o procuram.\n\nPesquisou o nome da sua casa? O que apareceu primeiro? Responda com uma palavra.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #turismoportugal #reservasdiretas #sitesparaalojamento",
+      "video": "/ficheiros/producao/videos/c020/c020.mp4",
+      "video_fb": "/ficheiros/producao/videos/c020/c020-fb.mp4",
+      "capa": "/ficheiros/posts/capas-reels/R17.jpg",
+      "duracao": 38.3
+    }
   }
 }
