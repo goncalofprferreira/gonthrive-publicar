@@ -1737,5 +1737,24 @@
         "post_video_followers": 0
       }
     }
+  },
+  "C16": {
+    "estado": "agendado",
+    "quando": "2026-12-10T12:00:00.000Z",
+    "peca": {
+      "legenda": "Um fim de semana de hóspedes, de sexta a domingo. A morada, o estacionamento, o wi-fi, onde comer, a hora de saída: perguntas que deixam de chegar, porque o guia da casa já respondeu.\n\nA única mensagem do fim de semana: «Obrigado por tudo. Voltamos!»\n\nQual destas perguntas mais lhe fazem? Uma palavra.\n\nComente QUERO e veja o guia da sua casa.\n\n#alojamentolocal #guiadohospede #anfitriao #gonthrive",
+      "imagens": [
+        "/ficheiros/publicar/2026-12-10/C16-01.png",
+        "/ficheiros/publicar/2026-12-10/C16-02.png",
+        "/ficheiros/publicar/2026-12-10/C16-03.png",
+        "/ficheiros/publicar/2026-12-10/C16-04.png",
+        "/ficheiros/publicar/2026-12-10/C16-05.png",
+        "/ficheiros/publicar/2026-12-10/C16-06.png",
+        "/ficheiros/publicar/2026-12-10/C16-07.png",
+        "/ficheiros/publicar/2026-12-10/C16-08.png",
+        "/ficheiros/publicar/2026-12-10/C16-09.png",
+        "/ficheiros/publicar/2026-12-10/C16-10.png"
+      ]
+    }
   }
 }
