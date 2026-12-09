@@ -1653,5 +1653,16 @@
         "post_video_followers": 0
       }
     }
+  },
+  "R06": {
+    "estado": "agendado",
+    "quando": "2026-12-09T19:00:00.000Z",
+    "peca": {
+      "legenda": "Há hóspedes que já não pesquisam: perguntam. «Que sítios me recomendas em Guimarães, perto do castelo?»\n\nPara responder, o ChatGPT lê páginas da internet. Se a casa só existe nas plataformas, é para lá que a resposta aponta. Com um site, há uma página só da casa, e a resposta pode apontar para si.\n\nJá perguntou ao ChatGPT onde ficar na sua terra? Responda com sim ou não.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #turismoportugal #reservasdiretas #sitesparaalojamento #chatgpt",
+      "video": "/ficheiros/producao/videos/c021/c021.mp4",
+      "video_fb": "/ficheiros/producao/videos/c021/c021-fb.mp4",
+      "capa": "/ficheiros/posts/capas-reels/R06.jpg",
+      "duracao": 32.9
+    }
   }
 }
