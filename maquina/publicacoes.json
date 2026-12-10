@@ -769,7 +769,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-10T19:51:24.313Z",
+      "ts": "2026-12-10T20:51:02.579Z",
       "ig": {
         "views": 237,
         "reach": 180,
@@ -864,7 +864,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-10T19:51:28.872Z",
+      "ts": "2026-12-10T20:51:06.513Z",
       "ig": {
         "views": 308,
         "reach": 172,
@@ -929,7 +929,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-10T19:51:33.534Z",
+      "ts": "2026-12-10T20:51:10.452Z",
       "ig": {
         "views": 246,
         "reach": 173,
@@ -991,7 +991,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-10T19:51:37.731Z",
+      "ts": "2026-12-10T20:51:14.576Z",
       "ig": {
         "views": 116,
         "reach": 74,
@@ -1064,7 +1064,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-10T19:51:42.945Z",
+      "ts": "2026-12-10T20:51:17.907Z",
       "ig": {
         "views": 311,
         "reach": 172,
@@ -1128,7 +1128,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-10T19:51:48.250Z",
+      "ts": "2026-12-10T20:51:21.585Z",
       "ig": {
         "views": 260,
         "reach": 185,
@@ -1201,7 +1201,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-10T19:51:54.514Z",
+      "ts": "2026-12-10T20:51:25.109Z",
       "ig": {
         "views": 280,
         "reach": 156,
@@ -1265,7 +1265,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-10T19:51:59.455Z",
+      "ts": "2026-12-10T20:51:28.955Z",
       "ig": {
         "views": 231,
         "reach": 180,
@@ -1327,7 +1327,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-10T19:52:04.768Z",
+      "ts": "2026-12-10T20:51:32.458Z",
       "ig": {
         "views": 304,
         "reach": 226,
@@ -1390,7 +1390,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-10T19:52:10.258Z",
+      "ts": "2026-12-10T20:51:36.317Z",
       "ig": {
         "views": 95,
         "reach": 61,
@@ -1462,7 +1462,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-10T19:52:16.277Z",
+      "ts": "2026-12-10T20:51:39.871Z",
       "ig": {
         "views": 98,
         "reach": 26,
@@ -1530,22 +1530,22 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-10T19:52:20.920Z",
+      "ts": "2026-12-10T20:51:43.777Z",
       "ig": {
-        "views": 1004,
+        "views": 1007,
         "reach": 714,
         "saved": 0,
         "shares": 5,
         "comments": 1,
         "likes": 10,
         "total_interactions": 18,
-        "ig_reels_avg_watch_time": 5741,
-        "ig_reels_video_view_total_time": 4777220
+        "ig_reels_avg_watch_time": 5754,
+        "ig_reels_video_view_total_time": 4804688
       },
       "fb": {
-        "blue_reels_play_count": 171,
-        "fb_reels_total_plays": 177,
-        "post_video_avg_time_watched": 2873,
+        "blue_reels_play_count": 172,
+        "fb_reels_total_plays": 178,
+        "post_video_avg_time_watched": 2864,
         "post_video_followers": 0
       }
     }
@@ -1593,7 +1593,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-10T19:52:26.098Z",
+      "ts": "2026-12-10T20:51:47.512Z",
       "ig": {
         "views": 120,
         "reach": 69,
@@ -1652,7 +1652,7 @@
     "nota": "post da cara, publicado à mão por posts/00-apresentacao/fonte/publicar-cara.js (fora do painel); entrada posta à mão a 07/12",
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-10T19:52:30.984Z",
+      "ts": "2026-12-10T20:51:51.433Z",
       "ig": {
         "views": 1074,
         "reach": 469,
@@ -1665,9 +1665,9 @@
         "profile_visits": 52
       },
       "fb": {
-        "post_media_view": 4863,
-        "post_total_media_view_unique": 2210,
-        "post_clicks": 329,
+        "post_media_view": 4868,
+        "post_total_media_view_unique": 2217,
+        "post_clicks": 331,
         "post_reactions_by_type_total": {
           "like": 80,
           "love": 37
@@ -1703,10 +1703,10 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-10T19:52:35.496Z",
+      "ts": "2026-12-10T20:51:55.067Z",
       "ig": {
-        "views": 107,
-        "reach": 30,
+        "views": 109,
+        "reach": 31,
         "saved": 0,
         "shares": 0,
         "comments": 0,
@@ -1744,7 +1744,7 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-10T19:52:39.752Z",
+      "ts": "2026-12-10T20:51:58.789Z",
       "ig": {
         "views": 65,
         "reach": 36,
@@ -1785,7 +1785,7 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-10T19:52:44.301Z",
+      "ts": "2026-12-10T20:52:02.249Z",
       "ig": {
         "views": 56,
         "reach": 28,
@@ -1834,9 +1834,9 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-10T19:52:48.603Z",
+      "ts": "2026-12-10T20:52:06.017Z",
       "ig": {
-        "views": 75,
+        "views": 79,
         "reach": 17,
         "saved": 0,
         "shares": 0,
@@ -1875,7 +1875,7 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-10T19:52:53.199Z",
+      "ts": "2026-12-10T20:52:10.535Z",
       "ig": {
         "views": 34,
         "reach": 18,
@@ -1916,22 +1916,22 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-10T19:52:57.790Z",
+      "ts": "2026-12-10T20:52:14.041Z",
       "ig": {
-        "views": 15,
-        "reach": 6,
+        "views": 23,
+        "reach": 10,
         "saved": 0,
         "shares": 0,
         "comments": 0,
         "likes": 1,
-        "total_interactions": 2,
-        "ig_reels_avg_watch_time": 5556,
-        "ig_reels_video_view_total_time": 33336
+        "total_interactions": 3,
+        "ig_reels_avg_watch_time": 4997,
+        "ig_reels_video_view_total_time": 49973
       },
       "fb": {
-        "blue_reels_play_count": 0,
-        "fb_reels_total_plays": 0,
-        "post_video_avg_time_watched": 0,
+        "blue_reels_play_count": 3,
+        "fb_reels_total_plays": 3,
+        "post_video_avg_time_watched": 2233,
         "post_video_followers": 0
       }
     }
