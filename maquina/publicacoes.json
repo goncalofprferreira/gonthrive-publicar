@@ -686,7 +686,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-10T17:51:10.574Z",
+      "ts": "2026-12-10T19:00:22.300Z",
       "ig": {
         "views": 643,
         "reach": 433,
@@ -769,7 +769,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-10T17:51:16.052Z",
+      "ts": "2026-12-10T19:00:26.254Z",
       "ig": {
         "views": 237,
         "reach": 180,
@@ -864,7 +864,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-10T17:51:20.243Z",
+      "ts": "2026-12-10T19:00:29.387Z",
       "ig": {
         "views": 308,
         "reach": 172,
@@ -929,7 +929,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-10T17:51:25.894Z",
+      "ts": "2026-12-10T19:00:33.485Z",
       "ig": {
         "views": 246,
         "reach": 173,
@@ -991,7 +991,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-10T17:51:30.315Z",
+      "ts": "2026-12-10T19:00:37.259Z",
       "ig": {
         "views": 116,
         "reach": 74,
@@ -1064,7 +1064,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-10T17:51:35.060Z",
+      "ts": "2026-12-10T19:00:40.439Z",
       "ig": {
         "views": 311,
         "reach": 172,
@@ -1128,7 +1128,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-10T17:51:42.806Z",
+      "ts": "2026-12-10T19:00:44.893Z",
       "ig": {
         "views": 260,
         "reach": 185,
@@ -1201,7 +1201,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-10T17:51:47.680Z",
+      "ts": "2026-12-10T19:00:48.422Z",
       "ig": {
         "views": 280,
         "reach": 156,
@@ -1265,7 +1265,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-10T17:51:53.642Z",
+      "ts": "2026-12-10T19:00:52.584Z",
       "ig": {
         "views": 231,
         "reach": 180,
@@ -1327,7 +1327,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-10T17:51:58.381Z",
+      "ts": "2026-12-10T19:00:56.260Z",
       "ig": {
         "views": 304,
         "reach": 226,
@@ -1390,7 +1390,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-10T17:52:03.569Z",
+      "ts": "2026-12-10T19:00:59.998Z",
       "ig": {
         "views": 95,
         "reach": 61,
@@ -1462,7 +1462,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-10T17:52:08.284Z",
+      "ts": "2026-12-10T19:01:03.410Z",
       "ig": {
         "views": 98,
         "reach": 26,
@@ -1530,7 +1530,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-10T17:52:13.672Z",
+      "ts": "2026-12-10T19:01:07.837Z",
       "ig": {
         "views": 1002,
         "reach": 714,
@@ -1593,7 +1593,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-10T17:52:18.313Z",
+      "ts": "2026-12-10T19:01:11.363Z",
       "ig": {
         "views": 120,
         "reach": 69,
@@ -1652,10 +1652,10 @@
     "nota": "post da cara, publicado à mão por posts/00-apresentacao/fonte/publicar-cara.js (fora do painel); entrada posta à mão a 07/12",
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-10T17:52:23.068Z",
+      "ts": "2026-12-10T19:01:14.897Z",
       "ig": {
-        "views": 1070,
-        "reach": 468,
+        "views": 1072,
+        "reach": 469,
         "saved": 0,
         "shares": 5,
         "comments": 6,
@@ -1665,8 +1665,8 @@
         "profile_visits": 52
       },
       "fb": {
-        "post_media_view": 4844,
-        "post_total_media_view_unique": 2200,
+        "post_media_view": 4858,
+        "post_total_media_view_unique": 2209,
         "post_clicks": 329,
         "post_reactions_by_type_total": {
           "like": 80,
@@ -1703,7 +1703,7 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-10T17:52:28.153Z",
+      "ts": "2026-12-10T19:01:18.869Z",
       "ig": {
         "views": 107,
         "reach": 30,
@@ -1744,7 +1744,7 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-10T17:52:33.265Z",
+      "ts": "2026-12-10T19:01:23.085Z",
       "ig": {
         "views": 65,
         "reach": 36,
@@ -1785,17 +1785,17 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-10T17:52:38.298Z",
+      "ts": "2026-12-10T19:01:26.742Z",
       "ig": {
-        "views": 54,
-        "reach": 26,
+        "views": 56,
+        "reach": 28,
         "saved": 0,
         "shares": 0,
         "comments": 0,
         "likes": 1,
         "total_interactions": 3,
-        "ig_reels_avg_watch_time": 5851,
-        "ig_reels_video_view_total_time": 187244
+        "ig_reels_avg_watch_time": 6215,
+        "ig_reels_video_view_total_time": 211328
       },
       "fb": {
         "blue_reels_play_count": 239,
@@ -1834,9 +1834,9 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-10T17:52:42.652Z",
+      "ts": "2026-12-10T19:01:30.058Z",
       "ig": {
-        "views": 68,
+        "views": 73,
         "reach": 17,
         "saved": 0,
         "shares": 0,
@@ -1875,17 +1875,17 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-10T17:52:47.496Z",
+      "ts": "2026-12-10T19:01:33.963Z",
       "ig": {
-        "views": 33,
-        "reach": 17,
+        "views": 34,
+        "reach": 18,
         "saved": 0,
         "shares": 0,
         "comments": 0,
         "likes": 1,
         "total_interactions": 2,
-        "ig_reels_avg_watch_time": 5585,
-        "ig_reels_video_view_total_time": 100531
+        "ig_reels_avg_watch_time": 5394,
+        "ig_reels_video_view_total_time": 102501
       },
       "fb": {
         "blue_reels_play_count": 171,
@@ -1896,7 +1896,7 @@
     }
   },
   "R30": {
-    "estado": "agendado",
+    "estado": "publicado",
     "quando": "2026-12-10T19:00:00.000Z",
     "peca": {
       "legenda": "Comente QUERO e veja o site da sua casa.\n\nQuinze segundos no site de uma casa no Gerês: a piscina sobre o vale, três casas iguais com cinco adultos em cada, dois quartos com o vale nas janelas, onde fica e como reservar.\n\nSite da Encosta do Gerês Village, feito por nós.\n\nQuanto tempo leva um hóspede a perceber a sua casa? Diga um número.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #geres #reservadireta #gonthrive",
@@ -1904,6 +1904,36 @@
       "video_fb": "/ficheiros/producao/videos/c023/c023-fb.mp4",
       "capa": "/ficheiros/posts/capas-reels/R30.jpg",
       "duracao": 25
+    },
+    "ig": {
+      "id": "18137658091667042",
+      "permalink": "https://www.instagram.com/reel/Dgx1rBJNt68/"
+    },
+    "fb": {
+      "id": "1913858086268550"
+    },
+    "publicado": "2026-12-10T19:00:22.298Z",
+    "metricas": [],
+    "atual": {
+      "tipo": "agora",
+      "ts": "2026-12-10T19:01:37.456Z",
+      "ig": {
+        "views": 1,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 0,
+        "ig_reels_video_view_total_time": 0
+      },
+      "fb": {
+        "blue_reels_play_count": 0,
+        "fb_reels_total_plays": 0,
+        "post_video_avg_time_watched": 0,
+        "post_video_followers": 0
+      }
     }
   }
 }
