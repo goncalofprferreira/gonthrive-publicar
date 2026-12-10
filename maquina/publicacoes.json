@@ -1894,5 +1894,16 @@
         "post_video_followers": 0
       }
     }
+  },
+  "R30": {
+    "estado": "agendado",
+    "quando": "2026-12-10T19:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\nQuinze segundos no site de uma casa no Gerês: a piscina sobre o vale, três casas iguais com cinco adultos em cada, dois quartos com o vale nas janelas, onde fica e como reservar.\n\nSite da Encosta do Gerês Village, feito por nós.\n\nQuanto tempo leva um hóspede a perceber a sua casa? Diga um número.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #geres #reservadireta #gonthrive",
+      "video": "/ficheiros/producao/videos/c023/c023.mp4",
+      "video_fb": "/ficheiros/producao/videos/c023/c023-fb.mp4",
+      "capa": "/ficheiros/posts/capas-reels/R30.jpg",
+      "duracao": 25
+    }
   }
 }
