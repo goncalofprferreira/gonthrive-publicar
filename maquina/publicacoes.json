@@ -2143,5 +2143,16 @@
         "post_reactions_by_type_total": {}
       }
     }
+  },
+  "R19": {
+    "estado": "agendado",
+    "quando": "2026-12-12T09:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\nAnatomia de um site que vende, parte 2: os quartos.\n\nUm casal com dois filhos abre o site da casa. Qual é o quarto deles? Um: o mais bonito vem primeiro. Dois: cada quarto tem a sua ficha (para quantas pessoas, que camas, o que tem). Três: as fotografias são desse quarto.\n\nQuando escrevem à casa, já sabem o quarto que querem. (Site da Casa Memórias da Lucinda, em Fafe, mostrado com autorização.)\n\nNo site da sua casa, cada quarto tem a sua ficha? Sim ou não.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #reservasdiretas #turismoportugal #gonthrive",
+      "video": "/ficheiros/producao/videos/c026/c026.mp4",
+      "video_fb": "/ficheiros/producao/videos/c026/c026-fb.mp4",
+      "capa": "/ficheiros/posts/capas-reels/R19.jpg",
+      "duracao": 27.4
+    }
   }
 }
