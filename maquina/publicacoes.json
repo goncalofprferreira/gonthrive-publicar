@@ -1978,5 +1978,22 @@
       "capa": "/ficheiros/posts/capas-reels/R35.jpg",
       "duracao": 23.4
     }
+  },
+  "C17": {
+    "estado": "agendado",
+    "quando": "2026-12-11T12:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\nQuem lê a opinião também lê a resposta. Aqui ficam quatro opiniões de exemplo, de 5 a 1 estrela, e como responder a cada uma.\n\nGuarde para a próxima vez que receber uma opinião.\n\nResponde a todas as opiniões? Sim ou não.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #opinioes #hospedes #gonthrive",
+      "imagens": [
+        "/ficheiros/publicar/2026-12-11/C17-01.png",
+        "/ficheiros/publicar/2026-12-11/C17-02.png",
+        "/ficheiros/publicar/2026-12-11/C17-03.png",
+        "/ficheiros/publicar/2026-12-11/C17-04.png",
+        "/ficheiros/publicar/2026-12-11/C17-05.png",
+        "/ficheiros/publicar/2026-12-11/C17-06.png",
+        "/ficheiros/publicar/2026-12-11/C17-07.png",
+        "/ficheiros/publicar/2026-12-11/C17-08.png"
+      ]
+    }
   }
 }
