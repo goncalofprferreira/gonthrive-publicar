@@ -1956,5 +1956,16 @@
         "post_video_followers": 0
       }
     }
+  },
+  "R31": {
+    "estado": "agendado",
+    "quando": "2026-12-11T19:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\nMudou o sofá? Mude a fotografia do site, no telemóvel: abre o painel de edição, toca em Substituir, escolhe a fotografia nova, guarda. E o site muda, sem pedir a ninguém.\n\nO site é da casa. Quem lhe mexe é o dono. (Site de demonstração.)\n\nO que mudava primeiro no site da sua casa?\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #reservadireta #paineldeedicao #gonthrive",
+      "video": "/ficheiros/producao/videos/c025/c025.mp4",
+      "video_fb": "/ficheiros/producao/videos/c025/c025-fb.mp4",
+      "capa": "/ficheiros/posts/capas-reels/R31.jpg",
+      "duracao": 21.6
+    }
   }
 }
