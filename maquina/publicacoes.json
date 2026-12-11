@@ -1970,11 +1970,12 @@
   },
   "R35": {
     "estado": "agendado",
-    "quando": "2026-12-11T19:00:00.000Z",
+    "quando": "2026-12-11T09:00:00.000Z",
     "peca": {
       "legenda": "Comente QUERO e veja o site da sua casa.\n\nPorque é que alguém reserva diretamente com o dono? Três razões, do lado do hóspede: fala com quem conhece a casa (pede um berço, avisa que chega às onze da noite); sabe com quem fica; vê a casa inteira, num sítio só.\n\nQuem reserva direto reserva com alguém. (Casa e conversa de exemplo.)\n\nQual destas três a sua casa já dá ao hóspede?\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #reservadireta #hospedes #gonthrive",
       "video": "/ficheiros/producao/videos/c024/c024.mp4",
       "video_fb": "/ficheiros/producao/videos/c024/c024-fb.mp4",
+      "capa": "/ficheiros/posts/capas-reels/R35.jpg",
       "duracao": 23.4
     }
   }
