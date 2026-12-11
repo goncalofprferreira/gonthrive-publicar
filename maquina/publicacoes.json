@@ -2154,5 +2154,23 @@
       "capa": "/ficheiros/posts/capas-reels/R19.jpg",
       "duracao": 27.4
     }
+  },
+  "C04": {
+    "estado": "agendado",
+    "quando": "2026-12-12T12:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\nPerguntam ao ChatGPT onde ficar na sua terra. A sua casa aparece?\n\nNinguém garante que apareça, mas há cinco coisas que ajudam: uma página só da casa, com o nome e a terra no título; as distâncias, medidas no mapa; uma ficha por trás da página, que o Google lê; o perfil no Google, se a casa tiver direito; e o mesmo nome em todo o lado.\n\nGuarde para quando for mexer no site.\n\nA sua casa tem uma página só dela? Sim ou não.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #chatgpt #turismoportugal #gonthrive",
+      "imagens": [
+        "/ficheiros/publicar/2026-12-12/C04-01.png",
+        "/ficheiros/publicar/2026-12-12/C04-02.png",
+        "/ficheiros/publicar/2026-12-12/C04-03.png",
+        "/ficheiros/publicar/2026-12-12/C04-04.png",
+        "/ficheiros/publicar/2026-12-12/C04-05.png",
+        "/ficheiros/publicar/2026-12-12/C04-06.png",
+        "/ficheiros/publicar/2026-12-12/C04-07.png",
+        "/ficheiros/publicar/2026-12-12/C04-08.png",
+        "/ficheiros/publicar/2026-12-12/C04-09.png"
+      ]
+    }
   }
 }
