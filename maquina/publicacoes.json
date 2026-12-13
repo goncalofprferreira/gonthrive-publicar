@@ -2531,5 +2531,16 @@
         "post_reactions_by_type_total": {}
       }
     }
+  },
+  "R04": {
+    "estado": "agendado",
+    "quando": "2026-12-14T09:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\nUm alojamento médio em Portugal fatura cerca de 28 000 € por ano. Com 15 % de comissão, são 4 200 €.\n\nE se uma reserva em cada cinco viesse pelo site da casa? Essas reservas não pagavam comissão. São 840 € por ano.\n\nFaça a conta com as reservas da sua casa: faturação × 15 % ÷ 5.\n\n(Estimativa. Fontes: PriceLabs 2025, 27 375 € por ano; Airbtics 2025, 31 575 € por ano; comissão média de 15 %.)\n\nNa sua casa, quantas reservas em cada cinco já vêm diretas?\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #reservasdiretas #turismoportugal #gonthrive",
+      "video": "/ficheiros/producao/videos/c027/c027.mp4",
+      "video_fb": "/ficheiros/producao/videos/c027/c027-fb.mp4",
+      "capa": "/ficheiros/posts/capas-reels/R04.jpg",
+      "duracao": 24.6
+    }
   }
 }
