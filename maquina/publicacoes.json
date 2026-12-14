@@ -2799,5 +2799,16 @@
         "/ficheiros/publicar/2026-12-15/C21-08.png"
       ]
     }
+  },
+  "R23": {
+    "estado": "agendado",
+    "quando": "2026-12-15T19:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\nEsta noite, o telemóvel do dono não tocou.\n\nNo dia da reserva, o hóspede recebeu o guia da casa. Leu-o no sofá, ainda em casa dele: o caminho, onde estacionar, o Wi-Fi a um toque.\n\nPor isso, esta noite, o dono dorme. (Casa de exemplo.)\n\nO seu telemóvel tocou depois das onze esta semana? Sim ou não.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #guiadohospede #turismoportugal #reservasdiretas",
+      "video": "/ficheiros/producao/videos/c029/c029.mp4",
+      "video_fb": "/ficheiros/producao/videos/c029/c029-fb.mp4",
+      "capa": "/ficheiros/posts/capas-reels/R23.jpg",
+      "duracao": 30.4
+    }
   }
 }
