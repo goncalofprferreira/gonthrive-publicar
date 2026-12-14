@@ -2673,5 +2673,22 @@
       "capa": "/ficheiros/posts/capas-reels/R05.jpg",
       "duracao": 25
     }
+  },
+  "C19": {
+    "estado": "agendado",
+    "quando": "2026-12-14T20:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\n«Fica perto de tudo.» Perto de quê? E a quantos minutos?\n\nA página «Onde fica» de um site responde antes de o hóspede perguntar, em seis linhas: os sítios que trazem gente, a pé ou de carro; onde estacionar; como chegar sem carro; o que há perto para o dia a dia; como reconhecer a casa ao chegar; e o mapa, com tudo marcado.\n\nOs minutos medem-se no mapa, um a um. Guarde para quando for mexer no site.\n\nNa página da sua casa, os minutos até ao centro estão escritos? Sim ou não.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #turismoportugal #reservasdiretas #gonthrive",
+      "imagens": [
+        "/ficheiros/publicar/2026-12-14/C19-01.png",
+        "/ficheiros/publicar/2026-12-14/C19-02.png",
+        "/ficheiros/publicar/2026-12-14/C19-03.png",
+        "/ficheiros/publicar/2026-12-14/C19-04.png",
+        "/ficheiros/publicar/2026-12-14/C19-05.png",
+        "/ficheiros/publicar/2026-12-14/C19-06.png",
+        "/ficheiros/publicar/2026-12-14/C19-07.png",
+        "/ficheiros/publicar/2026-12-14/C19-08.png"
+      ]
+    }
   }
 }

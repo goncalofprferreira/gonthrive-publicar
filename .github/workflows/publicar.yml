@@ -4,6 +4,7 @@ on:
   schedule:
     - cron: '41 7-21 * * *'
     - cron: '59 18 14 12 *'
+    - cron: '50 19 14 12 *'
 concurrency: { group: publicar, cancel-in-progress: false }
 permissions: { contents: write }
 jobs:
