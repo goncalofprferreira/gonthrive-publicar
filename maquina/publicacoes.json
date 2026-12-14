@@ -2662,5 +2662,16 @@
         "post_video_followers": 0
       }
     }
+  },
+  "R05": {
+    "estado": "agendado",
+    "quando": "2026-12-14T19:09:43.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\nEm Braga, pesquisámos um a um 83 alojamentos locais: os maiores que estão nas plataformas de reservas.\n\n29 têm site próprio. Nos outros 54, não encontrámos nenhum: nem na pesquisa, nem no mapa, nem pelo nome da casa.\n\n(Levantamento Gonthrive, outubro de 2026. Critério: estão no Booking, com lugar para 10 ou mais pessoas, vários tipos de quarto ou várias casas do mesmo dono; ficaram de fora três com nota abaixo de 7. As casas fora deste critério não foram pesquisadas e não entram na conta.)\n\nQue concelho quer ver a seguir?\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #braga #turismoportugal #gonthrive",
+      "video": "/ficheiros/producao/videos/c028/c028.mp4",
+      "video_fb": "/ficheiros/producao/videos/c028/c028-fb.mp4",
+      "capa": "/ficheiros/posts/capas-reels/R05.jpg",
+      "duracao": 25
+    }
   }
 }
