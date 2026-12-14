@@ -2664,7 +2664,7 @@
     }
   },
   "R05": {
-    "estado": "agendado",
+    "estado": "publicado",
     "quando": "2026-12-14T19:09:43.000Z",
     "peca": {
       "legenda": "Comente QUERO e veja o site da sua casa.\n\nEm Braga, pesquisámos um a um 83 alojamentos locais: os maiores que estão nas plataformas de reservas.\n\n29 têm site próprio. Nos outros 54, não encontrámos nenhum: nem na pesquisa, nem no mapa, nem pelo nome da casa.\n\n(Levantamento Gonthrive, outubro de 2026. Critério: estão no Booking, com lugar para 10 ou mais pessoas, vários tipos de quarto ou várias casas do mesmo dono; ficaram de fora três com nota abaixo de 7. As casas fora deste critério não foram pesquisadas e não entram na conta.)\n\nQue concelho quer ver a seguir?\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #braga #turismoportugal #gonthrive",
@@ -2672,6 +2672,36 @@
       "video_fb": "/ficheiros/producao/videos/c028/c028-fb.mp4",
       "capa": "/ficheiros/posts/capas-reels/R05.jpg",
       "duracao": 25
+    },
+    "ig": {
+      "id": "18110580560145541",
+      "permalink": "https://www.instagram.com/reel/Dg8K0SDB_Il/"
+    },
+    "fb": {
+      "id": "1180829351088738"
+    },
+    "publicado": "2026-12-14T19:10:05.279Z",
+    "metricas": [],
+    "atual": {
+      "tipo": "agora",
+      "ts": "2026-12-14T19:10:05.280Z",
+      "ig": {
+        "views": 0,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 0,
+        "ig_reels_video_view_total_time": 0
+      },
+      "fb": {
+        "blue_reels_play_count": 0,
+        "fb_reels_total_plays": 0,
+        "post_video_avg_time_watched": 0,
+        "post_video_followers": 0
+      }
     }
   },
   "C19": {
