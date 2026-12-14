@@ -2771,5 +2771,16 @@
         "post_reactions_by_type_total": {}
       }
     }
+  },
+  "R15": {
+    "estado": "agendado",
+    "quando": "2026-12-15T09:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\nSábado, 9:10. Entra um pedido de reserva pelo site da casa: três noites em julho, duas pessoas, as contas já feitas. A dona confirma que há lugar e o hóspede recebe logo os dados do sinal.\n\n9:22. Sinal recebido, reserva confirmada, sem comissão pelo meio. E o café ainda está quente. (Cena de exemplo.)\n\nAs reservas diretas da sua casa chegam por onde? Email, telefone ou WhatsApp.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #reservasdiretas #turismoportugal #gonthrive",
+      "video": "/ficheiros/producao/videos/c030/c030.mp4",
+      "video_fb": "/ficheiros/producao/videos/c030/c030-fb.mp4",
+      "capa": "/ficheiros/posts/capas-reels/R15.jpg",
+      "duracao": 29.9
+    }
   }
 }
