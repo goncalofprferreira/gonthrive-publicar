@@ -2782,5 +2782,22 @@
       "capa": "/ficheiros/posts/capas-reels/R15.jpg",
       "duracao": 29.9
     }
+  },
+  "C21": {
+    "estado": "agendado",
+    "quando": "2026-12-15T12:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\nViajar com crianças pequenas: cinco perguntas que os pais fazem antes de reservar.\n\nHá berço? A piscina tem vedação? Onde dorme cada um? E se chover? Há um parque perto?\n\nCada uma responde-se no site com uma linha, e só com o que a casa tem. Guarde para quando for mexer no site.\n\nDas cinco, quantas estão no site da sua casa? Responda com um número.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #feriasemfamilia #turismoportugal #gonthrive",
+      "imagens": [
+        "/ficheiros/publicar/2026-12-15/C21-01.png",
+        "/ficheiros/publicar/2026-12-15/C21-02.png",
+        "/ficheiros/publicar/2026-12-15/C21-03.png",
+        "/ficheiros/publicar/2026-12-15/C21-04.png",
+        "/ficheiros/publicar/2026-12-15/C21-05.png",
+        "/ficheiros/publicar/2026-12-15/C21-06.png",
+        "/ficheiros/publicar/2026-12-15/C21-07.png",
+        "/ficheiros/publicar/2026-12-15/C21-08.png"
+      ]
+    }
   }
 }
