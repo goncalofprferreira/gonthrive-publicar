@@ -2921,5 +2921,16 @@
         "post_video_followers": 0
       }
     }
+  },
+  "R36": {
+    "estado": "agendado",
+    "quando": "2026-12-16T09:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\nArraste o dedo e está dentro da sala. Escolha a cozinha: abre para a piscina. Do quarto vê-se o rio, lá em baixo.\n\nÉ o site da Encosta do Gerês Village, feito pela Gonthrive e no ar em encostadogeres.com. Quem chega já conhece a casa.\n\nQue divisão da sua casa devia o hóspede ver primeiro?\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #geres #turismoportugal #gonthrive",
+      "video": "/ficheiros/producao/videos/c031/c031.mp4",
+      "video_fb": "/ficheiros/producao/videos/c031/c031-fb.mp4",
+      "capa": "/ficheiros/posts/capas-reels/R36.jpg",
+      "duracao": 21
+    }
   }
 }
