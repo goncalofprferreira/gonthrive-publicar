@@ -2932,5 +2932,23 @@
       "capa": "/ficheiros/posts/capas-reels/R36.jpg",
       "duracao": 21
     }
+  },
+  "C20": {
+    "estado": "agendado",
+    "quando": "2026-12-16T12:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\r\n\r\n«É proibido fumar.» Há outra maneira de dizer o mesmo.\r\n\r\nCinco regras da casa escritas de duas maneiras: a que soa a proibição e a que recebe bem. A regra fica tão clara como antes.\r\n\r\nEm cada uma, três coisas: o limite, o porquê numa linha e o que o hóspede pode fazer em vez disso.\r\n\r\nQuantas regras da sua casa começam por «É proibido»? Responda com um número.\r\n\r\nComente QUERO e veja o site da sua casa.\r\n\r\n#alojamentolocal #regrasdacasa #turismoportugal #gonthrive",
+      "imagens": [
+        "/ficheiros/publicar/2026-12-16/C20-01.png",
+        "/ficheiros/publicar/2026-12-16/C20-02.png",
+        "/ficheiros/publicar/2026-12-16/C20-03.png",
+        "/ficheiros/publicar/2026-12-16/C20-04.png",
+        "/ficheiros/publicar/2026-12-16/C20-05.png",
+        "/ficheiros/publicar/2026-12-16/C20-06.png",
+        "/ficheiros/publicar/2026-12-16/C20-07.png",
+        "/ficheiros/publicar/2026-12-16/C20-08.png",
+        "/ficheiros/publicar/2026-12-16/C20-09.png"
+      ]
+    }
   }
 }
