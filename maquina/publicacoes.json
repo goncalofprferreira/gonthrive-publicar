@@ -2008,7 +2008,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-16T17:46:17.807Z",
+      "ts": "2026-12-16T19:00:20.992Z",
       "ig": {
         "views": 110,
         "reach": 31,
@@ -2092,7 +2092,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-16T17:46:21.299Z",
+      "ts": "2026-12-16T19:00:25.658Z",
       "ig": {
         "views": 66,
         "reach": 36,
@@ -2151,11 +2151,32 @@
           "post_video_avg_time_watched": 1631,
           "post_video_followers": 0
         }
+      },
+      {
+        "tipo": "7d",
+        "ts": "2026-12-16T19:00:33.364Z",
+        "ig": {
+          "views": 58,
+          "reach": 29,
+          "saved": 0,
+          "shares": 0,
+          "comments": 0,
+          "likes": 1,
+          "total_interactions": 3,
+          "ig_reels_avg_watch_time": 5937,
+          "ig_reels_video_view_total_time": 213754
+        },
+        "fb": {
+          "blue_reels_play_count": 241,
+          "fb_reels_total_plays": 249,
+          "post_video_avg_time_watched": 1627,
+          "post_video_followers": 0
+        }
       }
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-16T17:46:24.560Z",
+      "ts": "2026-12-16T19:00:29.658Z",
       "ig": {
         "views": 58,
         "reach": 29,
@@ -2228,7 +2249,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-16T17:46:27.197Z",
+      "ts": "2026-12-16T19:00:36.706Z",
       "ig": {
         "views": 102,
         "reach": 26,
@@ -2293,7 +2314,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-16T17:46:30.359Z",
+      "ts": "2026-12-16T19:00:42.232Z",
       "ig": {
         "views": 39,
         "reach": 22,
@@ -2356,7 +2377,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-16T17:46:32.892Z",
+      "ts": "2026-12-16T19:00:45.944Z",
       "ig": {
         "views": 42,
         "reach": 27,
@@ -2419,7 +2440,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-16T17:46:36.038Z",
+      "ts": "2026-12-16T19:00:49.252Z",
       "ig": {
         "views": 65,
         "reach": 44,
@@ -2482,7 +2503,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-16T17:46:38.890Z",
+      "ts": "2026-12-16T19:00:53.074Z",
       "ig": {
         "views": 40,
         "reach": 29,
@@ -2551,7 +2572,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-16T17:46:41.519Z",
+      "ts": "2026-12-16T19:00:56.620Z",
       "ig": {
         "views": 77,
         "reach": 30,
@@ -2616,7 +2637,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-16T17:46:44.411Z",
+      "ts": "2026-12-16T19:01:00.781Z",
       "ig": {
         "views": 112,
         "reach": 65,
@@ -2686,7 +2707,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-16T17:46:47.018Z",
+      "ts": "2026-12-16T19:01:04.457Z",
       "ig": {
         "views": 95,
         "reach": 30,
@@ -2749,7 +2770,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-16T17:46:50.404Z",
+      "ts": "2026-12-16T19:01:08.524Z",
       "ig": {
         "views": 79,
         "reach": 57,
@@ -2790,7 +2811,7 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-16T17:46:52.961Z",
+      "ts": "2026-12-16T19:01:12.189Z",
       "ig": {
         "views": 501,
         "reach": 362,
@@ -2837,7 +2858,7 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-16T17:46:55.850Z",
+      "ts": "2026-12-16T19:01:16.967Z",
       "ig": {
         "views": 59,
         "reach": 20,
@@ -2878,7 +2899,7 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-16T17:46:59.159Z",
+      "ts": "2026-12-16T19:01:21.190Z",
       "ig": {
         "views": 239,
         "reach": 183,
@@ -2925,7 +2946,7 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-16T17:47:01.841Z",
+      "ts": "2026-12-16T19:01:24.664Z",
       "ig": {
         "views": 72,
         "reach": 20,
@@ -2966,7 +2987,7 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-16T17:47:05.776Z",
+      "ts": "2026-12-16T19:01:28.439Z",
       "ig": {
         "views": 54,
         "reach": 38,
@@ -2979,9 +3000,9 @@
         "ig_reels_video_view_total_time": 126938
       },
       "fb": {
-        "blue_reels_play_count": 209,
-        "fb_reels_total_plays": 231,
-        "post_video_avg_time_watched": 2551,
+        "blue_reels_play_count": 210,
+        "fb_reels_total_plays": 232,
+        "post_video_avg_time_watched": 2544,
         "post_video_followers": 0
       }
     }
@@ -3007,7 +3028,7 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-16T17:47:08.569Z",
+      "ts": "2026-12-16T19:01:32.104Z",
       "ig": {
         "views": 31,
         "reach": 21,
@@ -3020,8 +3041,8 @@
         "ig_reels_video_view_total_time": 70596
       },
       "fb": {
-        "blue_reels_play_count": 209,
-        "fb_reels_total_plays": 224,
+        "blue_reels_play_count": 210,
+        "fb_reels_total_plays": 225,
         "post_video_avg_time_watched": 3081,
         "post_video_followers": 0
       }
@@ -3055,7 +3076,7 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-16T17:47:11.454Z",
+      "ts": "2026-12-16T19:01:35.495Z",
       "ig": {
         "views": 60,
         "reach": 19,
@@ -3076,7 +3097,7 @@
     }
   },
   "R12": {
-    "estado": "agendado",
+    "estado": "publicado",
     "quando": "2026-12-16T19:00:00.000Z",
     "peca": {
       "legenda": "Comente QUERO e veja o site da sua casa.\n\nAntes, o site da Oryza Guest House & Suites, em Coimbra, tinha uma página só. Sem quartos, sem história.\n\nHoje, conta a história da casa logo à entrada e mostra os oito quartos, um a um. A mesma casa, agora contada por inteiro. Está no ar em oryzaguesthouse.com, mostrado com autorização da casa.\n\nSe um hóspede abrir o site da sua casa, o que fica a saber?\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #coimbra #turismoportugal #gonthrive",
@@ -3084,6 +3105,36 @@
       "video_fb": "/ficheiros/producao/videos/c033/c033-fb.mp4",
       "capa": "/ficheiros/posts/capas-reels/R12.jpg",
       "duracao": 21.8
+    },
+    "ig": {
+      "id": "18102949967465500",
+      "permalink": "https://www.instagram.com/reel/DhBR5mquK72/"
+    },
+    "fb": {
+      "id": "1160936920140378"
+    },
+    "publicado": "2026-12-16T19:00:20.990Z",
+    "metricas": [],
+    "atual": {
+      "tipo": "agora",
+      "ts": "2026-12-16T19:01:40.024Z",
+      "ig": {
+        "views": 0,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 0,
+        "ig_reels_video_view_total_time": 0
+      },
+      "fb": {
+        "blue_reels_play_count": 0,
+        "fb_reels_total_plays": 0,
+        "post_video_avg_time_watched": 0,
+        "post_video_followers": 0
+      }
     }
   }
 }
