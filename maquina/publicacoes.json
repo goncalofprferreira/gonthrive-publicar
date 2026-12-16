@@ -2950,5 +2950,16 @@
         "/ficheiros/publicar/2026-12-16/C20-09.png"
       ]
     }
+  },
+  "R12": {
+    "estado": "agendado",
+    "quando": "2026-12-16T19:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\nAntes, o site da Oryza Guest House & Suites, em Coimbra, tinha uma página só. Sem quartos, sem história.\n\nHoje, conta a história da casa logo à entrada e mostra os oito quartos, um a um. A mesma casa, agora contada por inteiro. Está no ar em oryzaguesthouse.com, mostrado com autorização da casa.\n\nSe um hóspede abrir o site da sua casa, o que fica a saber?\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #coimbra #turismoportugal #gonthrive",
+      "video": "/ficheiros/producao/videos/c033/c033.mp4",
+      "video_fb": "/ficheiros/producao/videos/c033/c033-fb.mp4",
+      "capa": "/ficheiros/posts/capas-reels/R12.jpg",
+      "duracao": 21.8
+    }
   }
 }
