@@ -2877,7 +2877,29 @@
       "id": "1507905375729537_122115784149554626"
     },
     "publicado": "2026-12-14T19:59:34.585Z",
-    "metricas": [],
+    "metricas": [
+      {
+        "tipo": "48h",
+        "ts": "2026-12-16T20:26:39.922Z",
+        "ig": {
+          "views": 59,
+          "reach": 20,
+          "saved": 0,
+          "shares": 0,
+          "comments": 0,
+          "likes": 3,
+          "total_interactions": 5,
+          "follows": 0,
+          "profile_visits": 0
+        },
+        "fb": {
+          "post_media_view": 3,
+          "post_total_media_view_unique": 2,
+          "post_clicks": 0,
+          "post_reactions_by_type_total": {}
+        }
+      }
+    ],
     "atual": {
       "tipo": "agora",
       "ts": "2026-12-16T19:51:41.332Z",
