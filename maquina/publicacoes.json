@@ -3451,5 +3451,23 @@
       "video_fb": "/ficheiros/producao/videos/c036/c036-fb.mp4",
       "duracao": 23.8
     }
+  },
+  "C23": {
+    "estado": "agendado",
+    "quando": "2026-12-18T12:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\n«Quarto acolhedor e confortável.» Diz alguma coisa a quem está a escolher?\n\nO mesmo quarto, escrito de outra maneira: a cama, os metros, o andar, a vista e o que se ouve de manhã. Cinco perguntas do hóspede, respondidas antes de ele as fazer.\n\nQuantas destas cinco estão no site da sua casa? Responda com um número, de 0 a 5.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #turismoportugal #reservasdiretas #gonthrive",
+      "imagens": [
+        "/ficheiros/publicar/2026-12-18/C23-01.png",
+        "/ficheiros/publicar/2026-12-18/C23-02.png",
+        "/ficheiros/publicar/2026-12-18/C23-03.png",
+        "/ficheiros/publicar/2026-12-18/C23-04.png",
+        "/ficheiros/publicar/2026-12-18/C23-05.png",
+        "/ficheiros/publicar/2026-12-18/C23-06.png",
+        "/ficheiros/publicar/2026-12-18/C23-07.png",
+        "/ficheiros/publicar/2026-12-18/C23-08.png",
+        "/ficheiros/publicar/2026-12-18/C23-09.png"
+      ]
+    }
   }
 }
