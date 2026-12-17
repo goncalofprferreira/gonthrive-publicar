@@ -3469,5 +3469,15 @@
         "/ficheiros/publicar/2026-12-18/C23-09.png"
       ]
     }
+  },
+  "R41": {
+    "estado": "agendado",
+    "quando": "2026-12-18T19:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\nOnde fica a casa? A resposta não é a morada. É a distância até ao que o hóspede vem ver.\n\nNo site da Oryza Guest House & Suites, em Coimbra: a Mata Nacional do Choupal e a Universidade, a menos de quatro quilómetros. Uma linha por sítio, os quilómetros à direita, por estrada. A morada fica para depois de escolher.\n\nAnatomia de um site que vende, parte 3. Site no ar em oryzaguesthouse.com, mostrado com autorização da casa.\n\nO que traz os hóspedes até à sua casa?\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #coimbra #turismoportugal #gonthrive",
+      "video": "/ficheiros/producao/videos/c037/c037.mp4",
+      "video_fb": "/ficheiros/producao/videos/c037/c037-fb.mp4",
+      "duracao": 24.9
+    }
   }
 }
