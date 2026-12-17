@@ -3209,5 +3209,16 @@
         "/ficheiros/publicar/2026-12-17/C22-09.png"
       ]
     }
+  },
+  "R38": {
+    "estado": "agendado",
+    "quando": "2026-12-17T19:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\nNove e meia da noite. A Ana tem cinco casas abertas no telemóvel e três perguntas: há estacionamento? Pode levar o cão? A que horas pode chegar?\n\nEm quatro, não encontra resposta. Fecha-as. Na Casa do Vale, as três respostas estão no site, uma linha cada. É essa que fica aberta.\n\nA Ana e a Casa do Vale são uma cena de exemplo.\n\nQue pergunta lhe fazem os hóspedes que o site da sua casa ainda não responde?\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #reservasdiretas #turismoportugal #gonthrive",
+      "video": "/ficheiros/producao/videos/c035/c035.mp4",
+      "video_fb": "/ficheiros/producao/videos/c035/c035-fb.mp4",
+      "capa": "/ficheiros/posts/capas-reels/R38.jpg",
+      "duracao": 24.2
+    }
   }
 }
