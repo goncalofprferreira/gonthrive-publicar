@@ -3,9 +3,7 @@ on:
   workflow_dispatch:
   schedule:
     - cron: '41 7-21 * * *'
-    - cron: '50 8 16 12 *'
-    - cron: '50 11 16 12 *'
-    - cron: '50 18 16 12 *'
+    - cron: '50 8 17 12 *'
 concurrency: { group: publicar, cancel-in-progress: false }
 permissions: { contents: write }
 jobs:

@@ -3180,5 +3180,16 @@
         "post_video_followers": 0
       }
     }
+  },
+  "R37": {
+    "estado": "agendado",
+    "quando": "2026-12-17T09:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\nDez e dez da noite. Um casal de Lyon procura onde ficar em Coimbra, encontra o site da Oryza Guest House & Suites e escolhe francês.\n\nA história, os quartos, o caminho até lá: tudo na língua deles. E também em inglês e espanhol. O casal é uma cena de exemplo; o site está no ar em oryzaguesthouse.com, mostrado com autorização da casa.\n\nEm que línguas fala o site da sua casa?\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #coimbra #turismoportugal #gonthrive",
+      "video": "/ficheiros/producao/videos/c034/c034.mp4",
+      "video_fb": "/ficheiros/producao/videos/c034/c034-fb.mp4",
+      "capa": "/ficheiros/posts/capas-reels/R37.jpg",
+      "duracao": 24.8
+    }
   }
 }
