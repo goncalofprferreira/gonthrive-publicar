@@ -3441,5 +3441,15 @@
         "post_video_followers": 0
       }
     }
+  },
+  "R39": {
+    "estado": "agendado",
+    "quando": "2026-12-18T09:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\nQuantas vezes já escreveu «Sim, há estacionamento»? Na segunda, às nove da manhã. Na quarta, às onze da noite. No sábado, outra vez.\n\nEscreva a resposta uma vez, no site da casa, com o lugar no mapa. Quem lê o site já não precisa de perguntar.\n\nAs mensagens e a Casa do Vale são uma cena de exemplo.\n\nQue resposta já escreveu mais vezes aos hóspedes?\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #reservasdiretas #turismoportugal #gonthrive",
+      "video": "/ficheiros/producao/videos/c036/c036.mp4",
+      "video_fb": "/ficheiros/producao/videos/c036/c036-fb.mp4",
+      "duracao": 23.8
+    }
   }
 }
