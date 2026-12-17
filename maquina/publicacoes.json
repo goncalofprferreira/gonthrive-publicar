@@ -3191,5 +3191,23 @@
       "capa": "/ficheiros/posts/capas-reels/R37.jpg",
       "duracao": 24.8
     }
+  },
+  "C22": {
+    "estado": "agendado",
+    "quando": "2026-12-17T12:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\nSão 23h. O hóspede está na última curva. O que lhe diz o site?\n\nCinco coisas para escrever no caminho até à casa, para quem chega de noite: um ponto que se vê no escuro, a última curva, onde deixar o carro, o caminho do carro à porta e o que se vê à porta.\n\nO código da porta e o sítio das chaves ficam fora do site. Vão na mensagem antes da chegada, só para quem reservou.\n\nÀs 23h, só com o site, um hóspede encontra a sua casa? Responda com uma palavra.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #checkin #turismoportugal #gonthrive",
+      "imagens": [
+        "/ficheiros/publicar/2026-12-17/C22-01.png",
+        "/ficheiros/publicar/2026-12-17/C22-02.png",
+        "/ficheiros/publicar/2026-12-17/C22-03.png",
+        "/ficheiros/publicar/2026-12-17/C22-04.png",
+        "/ficheiros/publicar/2026-12-17/C22-05.png",
+        "/ficheiros/publicar/2026-12-17/C22-06.png",
+        "/ficheiros/publicar/2026-12-17/C22-07.png",
+        "/ficheiros/publicar/2026-12-17/C22-08.png",
+        "/ficheiros/publicar/2026-12-17/C22-09.png"
+      ]
+    }
   }
 }
