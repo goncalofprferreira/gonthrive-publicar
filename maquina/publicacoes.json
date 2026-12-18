@@ -3563,5 +3563,22 @@
       "capa": "/ficheiros/posts/capas-reels/R42.jpg",
       "duracao": 25.2
     }
+  },
+  "C25": {
+    "estado": "agendado",
+    "quando": "2026-12-19T12:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\nAntes de pôr uma fotografia no site, cinco perguntas: há luz do dia? A cama está feita e lisa? Vê-se o que o quarto tem de único? Está direita? É a mais bonita primeiro?\n\nCada página mostra o mesmo quarto antes e depois, com uma dica para a próxima fotografia.\n\nQual destas é a mais difícil na sua casa? Responda com o número, de 1 a 5.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #turismoportugal #reservasdiretas #gonthrive",
+      "imagens": [
+        "/ficheiros/publicar/2026-12-19/C25-01.png",
+        "/ficheiros/publicar/2026-12-19/C25-02.png",
+        "/ficheiros/publicar/2026-12-19/C25-03.png",
+        "/ficheiros/publicar/2026-12-19/C25-04.png",
+        "/ficheiros/publicar/2026-12-19/C25-05.png",
+        "/ficheiros/publicar/2026-12-19/C25-06.png",
+        "/ficheiros/publicar/2026-12-19/C25-07.png",
+        "/ficheiros/publicar/2026-12-19/C25-08.png"
+      ]
+    }
   }
 }
