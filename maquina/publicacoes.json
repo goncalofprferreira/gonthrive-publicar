@@ -2501,11 +2501,32 @@
           "post_video_avg_time_watched": 1448,
           "post_video_followers": 0
         }
+      },
+      {
+        "tipo": "7d",
+        "ts": "2026-12-18T19:00:29.186Z",
+        "ig": {
+          "views": 66,
+          "reach": 44,
+          "saved": 0,
+          "shares": 0,
+          "comments": 0,
+          "likes": 5,
+          "total_interactions": 7,
+          "ig_reels_avg_watch_time": 4212,
+          "ig_reels_video_view_total_time": 206403
+        },
+        "fb": {
+          "blue_reels_play_count": 244,
+          "fb_reels_total_plays": 258,
+          "post_video_avg_time_watched": 1447,
+          "post_video_followers": 0
+        }
       }
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-18T17:51:25.843Z",
+      "ts": "2026-12-18T19:00:22.415Z",
       "ig": {
         "views": 66,
         "reach": 44,
@@ -2589,7 +2610,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-18T17:51:28.720Z",
+      "ts": "2026-12-18T19:00:34.918Z",
       "ig": {
         "views": 41,
         "reach": 29,
@@ -2681,7 +2702,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-18T17:51:31.255Z",
+      "ts": "2026-12-18T19:00:40.626Z",
       "ig": {
         "views": 78,
         "reach": 31,
@@ -2746,7 +2767,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-18T17:51:34.479Z",
+      "ts": "2026-12-18T19:00:45.493Z",
       "ig": {
         "views": 113,
         "reach": 65,
@@ -2816,7 +2837,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-18T17:51:38.092Z",
+      "ts": "2026-12-18T19:00:50.906Z",
       "ig": {
         "views": 95,
         "reach": 30,
@@ -2829,8 +2850,8 @@
         "profile_visits": 1
       },
       "fb": {
-        "post_media_view": 2,
-        "post_total_media_view_unique": 2,
+        "post_media_view": 3,
+        "post_total_media_view_unique": 3,
         "post_clicks": 0,
         "post_reactions_by_type_total": {}
       }
@@ -2879,7 +2900,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-18T17:51:40.839Z",
+      "ts": "2026-12-18T19:00:56.235Z",
       "ig": {
         "views": 80,
         "reach": 57,
@@ -2942,7 +2963,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-18T17:51:43.927Z",
+      "ts": "2026-12-18T19:01:01.367Z",
       "ig": {
         "views": 502,
         "reach": 362,
@@ -3011,7 +3032,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-18T17:51:46.609Z",
+      "ts": "2026-12-18T19:01:07.401Z",
       "ig": {
         "views": 61,
         "reach": 22,
@@ -3024,8 +3045,8 @@
         "profile_visits": 0
       },
       "fb": {
-        "post_media_view": 3,
-        "post_total_media_view_unique": 2,
+        "post_media_view": 4,
+        "post_total_media_view_unique": 3,
         "post_clicks": 0,
         "post_reactions_by_type_total": {}
       }
@@ -3074,7 +3095,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-18T17:51:49.555Z",
+      "ts": "2026-12-18T19:01:12.638Z",
       "ig": {
         "views": 241,
         "reach": 183,
@@ -3143,7 +3164,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-18T17:51:52.654Z",
+      "ts": "2026-12-18T19:01:18.673Z",
       "ig": {
         "views": 74,
         "reach": 21,
@@ -3206,7 +3227,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-18T17:51:56.305Z",
+      "ts": "2026-12-18T19:01:24.246Z",
       "ig": {
         "views": 58,
         "reach": 41,
@@ -3269,7 +3290,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-18T17:51:59.489Z",
+      "ts": "2026-12-18T19:01:29.635Z",
       "ig": {
         "views": 43,
         "reach": 28,
@@ -3278,8 +3299,8 @@
         "comments": 0,
         "likes": 3,
         "total_interactions": 5,
-        "ig_reels_avg_watch_time": 3350,
-        "ig_reels_video_view_total_time": 103875
+        "ig_reels_avg_watch_time": 3266,
+        "ig_reels_video_view_total_time": 104542
       },
       "fb": {
         "blue_reels_play_count": 212,
@@ -3339,7 +3360,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-18T17:52:02.430Z",
+      "ts": "2026-12-18T19:01:35.972Z",
       "ig": {
         "views": 79,
         "reach": 25,
@@ -3377,20 +3398,42 @@
       "id": "1160936920140378"
     },
     "publicado": "2026-12-16T19:00:20.990Z",
-    "metricas": [],
+    "metricas": [
+      {
+        "tipo": "48h",
+        "ts": "2026-12-18T19:01:46.998Z",
+        "ig": {
+          "views": 41,
+          "reach": 30,
+          "saved": 0,
+          "shares": 0,
+          "comments": 0,
+          "likes": 5,
+          "total_interactions": 8,
+          "ig_reels_avg_watch_time": 3604,
+          "ig_reels_video_view_total_time": 115330
+        },
+        "fb": {
+          "blue_reels_play_count": 263,
+          "fb_reels_total_plays": 279,
+          "post_video_avg_time_watched": 1791,
+          "post_video_followers": 0
+        }
+      }
+    ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-18T17:52:05.307Z",
+      "ts": "2026-12-18T19:01:41.307Z",
       "ig": {
         "views": 41,
         "reach": 30,
         "saved": 0,
         "shares": 0,
         "comments": 0,
-        "likes": 4,
-        "total_interactions": 6,
-        "ig_reels_avg_watch_time": 3568,
-        "ig_reels_video_view_total_time": 110628
+        "likes": 5,
+        "total_interactions": 8,
+        "ig_reels_avg_watch_time": 3604,
+        "ig_reels_video_view_total_time": 115330
       },
       "fb": {
         "blue_reels_play_count": 263,
@@ -3421,17 +3464,17 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-18T17:52:09.088Z",
+      "ts": "2026-12-18T19:01:50.713Z",
       "ig": {
-        "views": 42,
-        "reach": 32,
+        "views": 43,
+        "reach": 33,
         "saved": 0,
         "shares": 0,
         "comments": 0,
         "likes": 3,
         "total_interactions": 5,
-        "ig_reels_avg_watch_time": 3498,
-        "ig_reels_video_view_total_time": 108447
+        "ig_reels_avg_watch_time": 3995,
+        "ig_reels_video_view_total_time": 127858
       },
       "fb": {
         "blue_reels_play_count": 150,
@@ -3469,7 +3512,7 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-18T17:52:12.134Z",
+      "ts": "2026-12-18T19:01:56.004Z",
       "ig": {
         "views": 66,
         "reach": 20,
@@ -3482,8 +3525,8 @@
         "profile_visits": 0
       },
       "fb": {
-        "post_media_view": 1,
-        "post_total_media_view_unique": 1,
+        "post_media_view": 2,
+        "post_total_media_view_unique": 2,
         "post_clicks": 0,
         "post_reactions_by_type_total": {}
       }
@@ -3510,7 +3553,7 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-18T17:52:14.929Z",
+      "ts": "2026-12-18T19:02:01.372Z",
       "ig": {
         "views": 42,
         "reach": 29,
@@ -3550,7 +3593,7 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-18T17:52:17.689Z",
+      "ts": "2026-12-18T19:02:07.001Z",
       "ig": {
         "views": 37,
         "reach": 24,
@@ -3598,9 +3641,9 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-18T17:52:20.533Z",
+      "ts": "2026-12-18T19:02:12.852Z",
       "ig": {
-        "views": 33,
+        "views": 34,
         "reach": 12,
         "saved": 0,
         "shares": 0,
@@ -3619,13 +3662,43 @@
     }
   },
   "R41": {
-    "estado": "agendado",
+    "estado": "publicado",
     "quando": "2026-12-18T19:00:00.000Z",
     "peca": {
       "legenda": "Comente QUERO e veja o site da sua casa.\n\nOnde fica a casa? A resposta não é a morada. É a distância até ao que o hóspede vem ver.\n\nNo site da Oryza Guest House & Suites, em Coimbra: a Mata Nacional do Choupal e a Universidade, a menos de quatro quilómetros. Uma linha por sítio, os quilómetros à direita, por estrada. A morada fica para depois de escolher.\n\nAnatomia de um site que vende, parte 3. Site no ar em oryzaguesthouse.com, mostrado com autorização da casa.\n\nO que traz os hóspedes até à sua casa?\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #coimbra #turismoportugal #gonthrive",
       "video": "/ficheiros/producao/videos/c037/c037.mp4",
       "video_fb": "/ficheiros/producao/videos/c037/c037-fb.mp4",
       "duracao": 24.9
+    },
+    "ig": {
+      "id": "18088737011378129",
+      "permalink": "https://www.instagram.com/reel/DhGcE7pMkzx/"
+    },
+    "fb": {
+      "id": "2249216299326516"
+    },
+    "publicado": "2026-12-18T19:00:22.413Z",
+    "metricas": [],
+    "atual": {
+      "tipo": "agora",
+      "ts": "2026-12-18T19:02:17.771Z",
+      "ig": {
+        "views": 0,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 0,
+        "ig_reels_video_view_total_time": 0
+      },
+      "fb": {
+        "blue_reels_play_count": 0,
+        "fb_reels_total_plays": 0,
+        "post_video_avg_time_watched": 0,
+        "post_video_followers": 0
+      }
     }
   },
   "R42": {
