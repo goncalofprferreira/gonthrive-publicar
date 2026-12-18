@@ -3552,5 +3552,16 @@
       "video_fb": "/ficheiros/producao/videos/c037/c037-fb.mp4",
       "duracao": 24.9
     }
+  },
+  "R42": {
+    "estado": "agendado",
+    "quando": "2026-12-19T09:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\nFaltam doze dias para a passagem de ano. No grupo, as perguntas de sempre: cabemos todos? Está quente lá dentro? Dá para estar lá fora?\n\nNo site da Encosta do Gerês, as três respostas estão à vista: cinco adultos por villa, aquecimento em cada divisão e o jacuzzi ao ar livre.\n\nO grupo é uma cena de exemplo. Site no ar em encostadogeres.com, mostrado com autorização da casa.\n\nQue pergunta fazem sempre os hóspedes da sua casa?\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #passagemdeano #geres #gonthrive",
+      "video": "/ficheiros/producao/videos/c038/c038.mp4",
+      "video_fb": "/ficheiros/producao/videos/c038/c038-fb.mp4",
+      "capa": "/ficheiros/posts/capas-reels/R42.jpg",
+      "duracao": 25.2
+    }
   }
 }
