@@ -3580,5 +3580,16 @@
         "/ficheiros/publicar/2026-12-19/C25-08.png"
       ]
     }
+  },
+  "R44": {
+    "estado": "agendado",
+    "quando": "2026-12-19T19:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\n«Ter site dá trabalho. Está sempre a precisar de ser atualizado.» Será?\n\nO que está no site quase não muda: onde fica a casa, os quartos, as perguntas de sempre. Escreve-se uma vez. Uma fotografia nova troca-se no telemóvel.\n\nO trabalho está em escrevê-lo bem, uma vez.\n\nMito 4 de 5. A Casa do Vale é um site de exemplo.\n\nQual foi a última coisa que mudou no site da sua casa?\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #reservasdiretas #turismoportugal #gonthrive",
+      "video": "/ficheiros/producao/videos/c039/c039.mp4",
+      "video_fb": "/ficheiros/producao/videos/c039/c039-fb.mp4",
+      "capa": "/ficheiros/posts/capas-reels/R44.jpg",
+      "duracao": 24.9
+    }
   }
 }
