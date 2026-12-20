@@ -3992,5 +3992,23 @@
       "capa": "/ficheiros/posts/capas-reels/R47.jpg",
       "duracao": 24.5
     }
+  },
+  "C26": {
+    "estado": "agendado",
+    "quando": "2026-12-21T12:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\nChove três dias seguidos. O que é que o hóspede faz perto da sua casa?\n\nUma página curta no site, com cinco ideias: um museu ou um monumento coberto, um restaurante com lareira, umas termas ou uma piscina interior, uma loja da terra e o que há dentro de casa. Em cada linha, os minutos de carro, medidos no mapa.\n\nA Casa do Vale é uma casa de exemplo.\n\nLareira ou museu? Responda com uma palavra.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #turismoportugal #reservasdiretas #gonthrive",
+      "imagens": [
+        "/ficheiros/publicar/2026-12-21/C26-01.png",
+        "/ficheiros/publicar/2026-12-21/C26-02.png",
+        "/ficheiros/publicar/2026-12-21/C26-03.png",
+        "/ficheiros/publicar/2026-12-21/C26-04.png",
+        "/ficheiros/publicar/2026-12-21/C26-05.png",
+        "/ficheiros/publicar/2026-12-21/C26-06.png",
+        "/ficheiros/publicar/2026-12-21/C26-07.png",
+        "/ficheiros/publicar/2026-12-21/C26-08.png",
+        "/ficheiros/publicar/2026-12-21/C26-09.png"
+      ]
+    }
   }
 }
