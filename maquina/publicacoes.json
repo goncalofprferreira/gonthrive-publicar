@@ -4134,5 +4134,16 @@
         "/ficheiros/publicar/2026-12-24/C29-08.png"
       ]
     }
+  },
+  "R51": {
+    "estado": "agendado",
+    "quando": "2026-12-24T19:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\nEsta noite, há casas com a luz acesa à espera de quem não é da família.\n\nQuem chega escolheu aquela casa entre muitas. Por uma fotografia e umas linhas. A primeira porta que se abriu foi a do site.\n\nBoa consoada.\n\nA Casa do Vale é uma casa de exemplo.\n\nEste ano, há hóspedes na sua casa na consoada?\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #reservasdiretas #turismoportugal #gonthrive",
+      "video": "/ficheiros/producao/videos/c047/c047.mp4",
+      "video_fb": "/ficheiros/producao/videos/c047/c047-fb.mp4",
+      "capa": "/ficheiros/posts/capas-reels/R51.jpg",
+      "duracao": 22.9
+    }
   }
 }
