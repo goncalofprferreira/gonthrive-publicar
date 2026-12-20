@@ -25,9 +25,12 @@ function proxima() {   // a próxima hora em que há trabalho: uma publicação 
     .map(p => p.estado === 'falhou' ? Date.parse(p.falhou_em || 0) + 11 * MIN : Date.parse(p.quando));
   return t.length ? Math.min(...t) : Infinity;
 }
-function seguinte() {
-  try { sh(`gh workflow run publicar.yml --ref main --repo ${process.env.REPO}`); console.log('corrida seguinte lançada') }
-  catch (e) { console.log('não lancei a seguinte:', e.message); process.exitCode = 1 }   // o passo «if: failure()» tenta de novo
+function seguinte() {   // 3 tentativas; se falharem todas, o passo «if: failure()» tenta outra vez 10 min depois
+  for (let i = 1; i <= 3; i++) {
+    try { sh(`gh workflow run publicar.yml --ref main --repo ${process.env.REPO}`); console.log('corrida seguinte lançada'); return }
+    catch (e) { console.log('não lancei a seguinte, tentativa', i, e.message); execSync('sleep 30') }
+  }
+  process.exitCode = 1;
 }
 
 (async () => {
