@@ -4386,5 +4386,15 @@
       "capa": "/ficheiros/posts/capas-reels/R57.jpg",
       "duracao": 24.9
     }
+  },
+  "R79": {
+    "estado": "agendado",
+    "quando": "2026-12-25T00:00:00.000Z",
+    "peca": {
+      "legenda": "A Gonthrive deseja a todos um feliz Natal.\n\nEste ano, abriu a porta da sua casa a quem vinha de longe. E deixou sempre uma luz acesa para quem chegava.\n\n#feliznatal #alojamentolocal #gonthrive",
+      "video": "/ficheiros/producao/videos/c068/c068.mp4",
+      "capa": "/ficheiros/posts/capas-reels/R79.jpg",
+      "duracao": 14.7
+    }
   }
 }
