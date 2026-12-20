@@ -4226,5 +4226,16 @@
       "capa": "/ficheiros/posts/capas-reels/R59.jpg",
       "duracao": 25.3
     }
+  },
+  "R60": {
+    "estado": "agendado",
+    "quando": "2026-12-29T09:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\n«Três degraus à entrada. Sem elevador.» No site, esta frase evita uma má opinião.\n\nUm casal chega com uma mala grande e o site só dizia «acolhedora e central». Com a frase no site, o casal já sabia, e reservou na mesma.\n\nDizer o que a casa não tem faz confiar no resto.\n\nA Casa da Ribeira é um site de exemplo.\n\nO que é que a sua casa não tem e ainda não está escrito no site?\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #reservasdiretas #turismoportugal #gonthrive",
+      "video": "/ficheiros/producao/videos/c056/c056.mp4",
+      "video_fb": "/ficheiros/producao/videos/c056/c056-fb.mp4",
+      "capa": "/ficheiros/posts/capas-reels/R60.jpg",
+      "duracao": 25
+    }
   }
 }
