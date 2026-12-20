@@ -4145,5 +4145,16 @@
       "capa": "/ficheiros/posts/capas-reels/R51.jpg",
       "duracao": 22.9
     }
+  },
+  "R54": {
+    "estado": "agendado",
+    "quando": "2026-12-26T09:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\n«Para valer a pena, um site tem de ter tudo.» Será?\n\nO hóspede procura quatro coisas: ver a casa como ela é, saber onde fica, quem cabe em cada quarto e o botão de reservar. Uma página cheia esconde estas quatro.\n\nMenos coisas, ditas bem.\n\nMito 5. A Casa do Vale é um site de exemplo.\n\nQual destas quatro falta no site da sua casa?\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #reservasdiretas #turismoportugal #gonthrive",
+      "video": "/ficheiros/producao/videos/c050/c050.mp4",
+      "video_fb": "/ficheiros/producao/videos/c050/c050-fb.mp4",
+      "capa": "/ficheiros/posts/capas-reels/R54.jpg",
+      "duracao": 24.5
+    }
   }
 }
