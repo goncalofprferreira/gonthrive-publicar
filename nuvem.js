@@ -46,8 +46,12 @@ async function carrossel(p) {   // leva cerca de 1,5 min a montar: começa antes
     return console.log('ligação à Meta OK:', c.username, c.media_count, 'publicações');
   }
   const e = ler();
+  // 20/12: uma falha repete-se até 3 tentativas (11 min entre elas, até 6 h depois da hora), sem ninguém a olhar.
+  // Não publica a dobrar: a verificação da legenda igual nas últimas 6 h corre antes de cada tentativa.
+  const repete = p => p.estado === 'falhou' && (p.tentativas || 1) < 3 && Date.now() - Date.parse(p.quando) < 6 * HORA
+    && Date.now() - Date.parse(p.falhou_em || 0) > 10 * 60 * 1000;
   const prontos = Object.entries(e)
-    .filter(([, p]) => p.estado === 'agendado' && p.peca && Date.parse(p.quando) - Date.now() <= JANELA)
+    .filter(([, p]) => p.peca && ((p.estado === 'agendado' && Date.parse(p.quando) - Date.now() <= JANELA) || repete(p)))
     .sort((a, b) => Date.parse(a[1].quando) - Date.parse(b[1].quando));
   // 01/12: uma corrida em espera publicou o C02 uma 2.ª vez (o checkout era o da hora do disparo). Agora o checkout é o
   // main mais recente e, por cima, nada sai se já houver no Instagram um post com a mesma legenda nas últimas 6 h.
@@ -56,7 +60,7 @@ async function carrossel(p) {   // leva cerca de 1,5 min a montar: começa antes
     const igual = recentes.find(m => (m.caption || '') === (p.peca.legenda || '') && Date.now() - Date.parse(m.timestamp) < 6 * HORA);
     if (igual) { p.estado = 'publicado'; p.publicado = igual.timestamp; p.ig = { id: igual.id, permalink: igual.permalink }; p.metricas = []; p.nota = 'já estava publicado: não saiu outra vez'; gravar(e); console.log(item, 'já publicado, ignorado'); continue; }
     try { await (p.peca.video ? reel(p) : carrossel(p)); p.estado = 'publicado'; p.publicado = new Date().toISOString(); p.metricas = []; }
-    catch (err) { p.estado = 'falhou'; p.erro = String(err.message || err); }
+    catch (err) { p.estado = 'falhou'; p.erro = String(err.message || err); p.tentativas = (p.tentativas || 0) + 1; p.falhou_em = new Date().toISOString(); }
     gravar(e);
     console.log(item, p.estado, p.ig?.permalink || p.erro || '');
   }
