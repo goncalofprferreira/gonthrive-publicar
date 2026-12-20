@@ -4293,5 +4293,16 @@
         "/ficheiros/publicar/2026-12-30/C35-08.png"
       ]
     }
+  },
+  "R67": {
+    "estado": "agendado",
+    "quando": "2026-12-30T19:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\nDezassete e quarenta. Dois estudantes de Madrid saem do comboio, sem carro. A casa fica a oito quilómetros.\n\nNo site, há uma linha: Sem carro. O autocarro, de meia em meia hora, a paragem mais perto e o táxi. Chegam sem ligar a ninguém.\n\nPara quem chega de comboio, esta linha é o caminho.\n\nCena de exemplo: a casa, a estação e os horários são inventados.\n\nNo site da sua casa, está escrito como lá chegar sem carro?\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #reservasdiretas #turismoportugal #gonthrive",
+      "video": "/ficheiros/producao/videos/c059/c059.mp4",
+      "video_fb": "/ficheiros/producao/videos/c059/c059-fb.mp4",
+      "capa": "/ficheiros/posts/capas-reels/R67.jpg",
+      "duracao": 24.9
+    }
   }
 }
