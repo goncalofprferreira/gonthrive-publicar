@@ -4304,5 +4304,19 @@
       "capa": "/ficheiros/posts/capas-reels/R67.jpg",
       "duracao": 24.9
     }
+  },
+  "R65": {
+    "estado": "agendado",
+    "quando": "2027-01-02T09:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\nHá uma parte do site que quase ninguém desenha, o fundo da página. E é lá que o hóspede vê se a casa é a sério.\n\nNo fundo da página da Oryza está a morada inteira, o telefone e o email, e o registo do alojamento local. Quem desce até aqui encontra quem está por trás da casa.\n\nO que está hoje no fundo da página do seu site?\n\nSite no ar em oryzaguesthouse.com, mostrado com autorização da casa.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #reservasdiretas #turismoportugal #gonthrive",
+      "video": "/ficheiros/producao/videos/c062/c062.mp4",
+      "video_fb": "/ficheiros/producao/videos/c062/c062-fb.mp4",
+      "capa": "/ficheiros/posts/capas-reels/R65.jpg",
+      "duracao": 24.5,
+      "colaboradores": [
+        "oryzaguesthouse"
+      ]
+    }
   }
 }
