@@ -4066,5 +4066,16 @@
         "oryzaguesthouse"
       ]
     }
+  },
+  "R49": {
+    "estado": "agendado",
+    "quando": "2026-12-23T09:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\nVéspera de Natal, seis e meia. A família chegou. «Amanhã há pão?»\n\nA mãe abre o guia da casa. A padaria fecha no dia 25. O café tem pão até ao meio-dia.\n\nO dono respondeu uma vez, em novembro, e passa a consoada com os dele.\n\nCena de exemplo: a casa, a aldeia e os horários são inventados.\n\nO que é que os hóspedes lhe perguntam mais no Natal?\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #reservasdiretas #turismoportugal #gonthrive",
+      "video": "/ficheiros/producao/videos/c044/c044.mp4",
+      "video_fb": "/ficheiros/producao/videos/c044/c044-fb.mp4",
+      "capa": "/ficheiros/posts/capas-reels/R49.jpg",
+      "duracao": 23.4
+    }
   }
 }
