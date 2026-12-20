@@ -4184,5 +4184,19 @@
       "capa": "/ficheiros/posts/capas-reels/R55.jpg",
       "duracao": 24.5
     }
+  },
+  "R58": {
+    "estado": "agendado",
+    "quando": "2026-12-28T09:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\nQuatro fotografias de uma casa no Gerês. Só uma abre o site. Qual escolhia?\n\nA sala, um quarto, o terraço ou a piscina. O Sérgio, o dono, escolheu a que melhor mostra esta casa. A piscina, com o vale ao fundo.\n\nA Encosta do Gerês Village está no ar em encostadogeres.com.\n\nQual é a primeira fotografia do site da sua casa?\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #reservasdiretas #turismoportugal #geres #gonthrive",
+      "video": "/ficheiros/producao/videos/c054/c054.mp4",
+      "video_fb": "/ficheiros/producao/videos/c054/c054-fb.mp4",
+      "capa": "/ficheiros/posts/capas-reels/R58.jpg",
+      "duracao": 24.4,
+      "colaboradores": [
+        "encostageresvillage"
+      ]
+    }
   }
 }
