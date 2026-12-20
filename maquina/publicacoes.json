@@ -4035,5 +4035,22 @@
       "capa": "/ficheiros/posts/capas-reels/R43.jpg",
       "duracao": 24.1
     }
+  },
+  "C27": {
+    "estado": "agendado",
+    "quando": "2026-12-22T12:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\nChegam a 24 de dezembro, já de noite. Cinco pormenores que fazem o hóspede lembrar-se da casa: a luz da entrada acesa, a casa já quente, mantas a mais à vista, um bilhete com o nome deles e uma coisa da terra na mesa.\n\nQual destes já faz? Responda com os números.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #turismoportugal #natal #reservasdiretas #gonthrive",
+      "imagens": [
+        "/ficheiros/publicar/2026-12-22/C27-01.png",
+        "/ficheiros/publicar/2026-12-22/C27-02.png",
+        "/ficheiros/publicar/2026-12-22/C27-03.png",
+        "/ficheiros/publicar/2026-12-22/C27-04.png",
+        "/ficheiros/publicar/2026-12-22/C27-05.png",
+        "/ficheiros/publicar/2026-12-22/C27-06.png",
+        "/ficheiros/publicar/2026-12-22/C27-07.png",
+        "/ficheiros/publicar/2026-12-22/C27-08.png"
+      ]
+    }
   }
 }
