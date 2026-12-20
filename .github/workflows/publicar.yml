@@ -31,6 +31,7 @@ on:
     - cron: '50 18 30 12 *'
     - cron: '50 8 2 1 *'
     - cron: '50 11 2 1 *'
+    - cron: '50 18 2 1 *'
 concurrency: { group: publicar, cancel-in-progress: false }
 permissions: { contents: write, actions: write }
 jobs:

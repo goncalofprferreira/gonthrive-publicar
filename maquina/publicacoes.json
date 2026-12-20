@@ -4335,5 +4335,16 @@
         "/ficheiros/publicar/2027-01-02/C37-08.png"
       ]
     }
+  },
+  "R66": {
+    "estado": "agendado",
+    "quando": "2027-01-02T19:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\nCasal, família ou amigos? A primeira fotografia do site muda com a resposta.\n\nPara um casal, o pôr do sol na piscina. Para uma família, o jardim. Para amigos, a mesa grande.\n\nA primeira fotografia escolhe-se por quem vem.\n\nA Casa das Amoras é um site de exemplo.\n\nQuem vem mais à sua casa: casais, famílias ou amigos? Uma palavra chega.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #reservasdiretas #turismoportugal #gonthrive",
+      "video": "/ficheiros/producao/videos/c063/c063.mp4",
+      "video_fb": "/ficheiros/producao/videos/c063/c063-fb.mp4",
+      "capa": "/ficheiros/posts/capas-reels/R66.jpg",
+      "duracao": 25
+    }
   }
 }
