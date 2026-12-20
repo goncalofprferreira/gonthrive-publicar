@@ -4357,5 +4357,23 @@
       "capa": "/ficheiros/posts/capas-reels/R68.jpg",
       "duracao": 23.8
     }
+  },
+  "C38": {
+    "estado": "agendado",
+    "quando": "2027-01-04T12:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\n«Posso levar o cão?» Quatro linhas no site respondem antes de o hóspede perguntar: se aceita animais (sim, não ou a pedido); que animais e de que tamanho; se há custo; e as regras, como os sofás, o jardim e onde passear.\n\nNa Encosta do Gerês está numa linha só: «Animais: a pedido, sem custos.»\n\nA sua casa aceita animais? Responda sim ou não.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #turismoportugal #petfriendly #reservasdiretas #gonthrive",
+      "imagens": [
+        "/ficheiros/publicar/2027-01-04/C38-01.png",
+        "/ficheiros/publicar/2027-01-04/C38-02.png",
+        "/ficheiros/publicar/2027-01-04/C38-03.png",
+        "/ficheiros/publicar/2027-01-04/C38-04.png",
+        "/ficheiros/publicar/2027-01-04/C38-05.png",
+        "/ficheiros/publicar/2027-01-04/C38-06.png",
+        "/ficheiros/publicar/2027-01-04/C38-07.png",
+        "/ficheiros/publicar/2027-01-04/C38-08.png",
+        "/ficheiros/publicar/2027-01-04/C38-09.png"
+      ]
+    }
   }
 }
