@@ -4010,5 +4010,19 @@
         "/ficheiros/publicar/2026-12-21/C26-09.png"
       ]
     }
+  },
+  "R45": {
+    "estado": "agendado",
+    "quando": "2026-12-21T19:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\nEsta casa no Gerês dá dez por cento de desconto a quem reserva direto. Onde é que isso está escrito no site?\n\nNas fotografias? Nos quartos? Está logo por baixo do botão Reservar. O que o hóspede ganha fica junto ao botão, no momento em que ele decide.\n\nNo seu site, o que o hóspede ganha está perto do botão de reservar?\n\nSite no ar em encostadogeres.com, mostrado com autorização da casa.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #reservasdiretas #turismoportugal #gonthrive",
+      "video": "/ficheiros/producao/videos/c041/c041.mp4",
+      "video_fb": "/ficheiros/producao/videos/c041/c041-fb.mp4",
+      "capa": "/ficheiros/posts/capas-reels/R45.jpg",
+      "duracao": 24,
+      "colaboradores": [
+        "encostageresvillage"
+      ]
+    }
   }
 }
