@@ -4215,5 +4215,16 @@
         "/ficheiros/publicar/2026-12-28/C33-08.png"
       ]
     }
+  },
+  "R59": {
+    "estado": "agendado",
+    "quando": "2026-12-28T19:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\n«Bem-vindo ao nosso site.» «Uma casa acolhedora.» «Não hesite em contactar-nos.» Servem para qualquer casa.\n\nEm vez de acolhedora, a lareira, com a lenha do pinhal ao lado. Em vez de não hesite, o telefone, e a que horas atende. E o hóspede lê o que só a sua casa tem.\n\nA Casa do Pinhal é um site de exemplo.\n\nQue frase do seu site podia estar no site de qualquer outra casa?\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #reservasdiretas #turismoportugal #gonthrive",
+      "video": "/ficheiros/producao/videos/c055/c055.mp4",
+      "video_fb": "/ficheiros/producao/videos/c055/c055-fb.mp4",
+      "capa": "/ficheiros/posts/capas-reels/R59.jpg",
+      "duracao": 25.3
+    }
   }
 }
