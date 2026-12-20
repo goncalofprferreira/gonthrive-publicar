@@ -4265,5 +4265,16 @@
       "capa": "/ficheiros/posts/capas-reels/R72.jpg",
       "duracao": 24.5
     }
+  },
+  "R76": {
+    "estado": "agendado",
+    "quando": "2026-12-30T09:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\nTrinta de dezembro, nove da noite. «Ainda tem vaga para amanhã?»\n\nUm casal decidiu à última hora passar o fim de ano fora. No site da casa, o telefone e a mensagem estão à vista. Ligam. A resposta chega em minutos.\n\nÀ última hora, decide quem responde mais depressa.\n\nCena de exemplo: o casal e a Casa do Vale são inventados.\n\nQuanto tempo leva a responder a uma mensagem à noite?\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #reservasdiretas #turismoportugal #gonthrive",
+      "video": "/ficheiros/producao/videos/c058/c058.mp4",
+      "video_fb": "/ficheiros/producao/videos/c058/c058-fb.mp4",
+      "capa": "/ficheiros/posts/capas-reels/R76.jpg",
+      "duracao": 23.8
+    }
   }
 }
