@@ -4052,5 +4052,19 @@
         "/ficheiros/publicar/2026-12-22/C27-08.png"
       ]
     }
+  },
+  "R48": {
+    "estado": "agendado",
+    "quando": "2026-12-22T19:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\nEsta casa em Coimbra tem nome de planta. A explicação está no site.\n\nOryza é o nome botânico do arroz. O bisavô da família produzia arroz no Mondego. Tudo numa página própria, com fotografias da época. E dois bisnetos recuperaram a casa.\n\nSe a casa tem história, dê-lhe uma página.\n\nAnatomia de um site que vende, parte 4. Página «História» no ar em oryzaguesthouse.com, mostrada com autorização da casa.\n\nA sua casa tem uma história por contar?\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #coimbra #turismoportugal #gonthrive",
+      "video": "/ficheiros/producao/videos/c043/c043.mp4",
+      "video_fb": "/ficheiros/producao/videos/c043/c043-fb.mp4",
+      "capa": "/ficheiros/posts/capas-reels/R48.jpg",
+      "duracao": 24.9,
+      "colaboradores": [
+        "oryzaguesthouse"
+      ]
+    }
   }
 }
