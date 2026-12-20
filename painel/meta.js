@@ -166,31 +166,37 @@ function workflow(e) {
     const d = new Date(Date.parse(p.quando) - 10 * 60 * 1000);
     return `    - cron: '${d.getUTCMinutes()} ${d.getUTCHours()} ${d.getUTCDate()} ${d.getUTCMonth() + 1} *'`;
   });
+  // 20/12: o repositório passou a público (minutos grátis) e cada corrida é um relógio (relogio.js): fica de vigia até
+  // ~5 h, publica à hora exata e lança a seguinte. Os crons ficam só de reserva: o GitHub atrasa-os horas.
   return `name: publicar
 on:
   workflow_dispatch:
+    inputs:
+      limite: { description: 'minutos de vigia (teste)', required: false, default: '' }
   schedule:
-    - cron: '41 7-21 * * *'
+    - cron: '41 * * * *'
 ${crons.join('\n')}
 concurrency: { group: publicar, cancel-in-progress: false }
-permissions: { contents: write }
+permissions: { contents: write, actions: write }
 jobs:
   publicar:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
-      - run: node nuvem.js teste && node nuvem.js
+      - run: git config user.name painel && git config user.email painel@users.noreply.github.com && node relogio.js
         env:
           META_TOKEN: \${{ secrets.META_TOKEN }}
-      - if: always()
-        run: |
-          git config user.name painel && git config user.email painel@users.noreply.github.com
-          git add maquina/publicacoes.json
-          git diff --cached --quiet || (git commit -q -m "estado das publicações" && git pull -q --rebase && git push -q)
+          GH_TOKEN: \${{ github.token }}
+          REPO: \${{ github.repository }}
+          LIMITE_MIN: \${{ inputs.limite }}
+      - if: failure()
+        run: sleep 600 && gh workflow run publicar.yml --ref main --repo \${{ github.repository }}
+        env:
+          GH_TOKEN: \${{ github.token }}
 `;
 }
 // ponytail: um commit por agendamento e pull --rebase antes do push; se a nuvem e o painel gravarem ao mesmo segundo
@@ -287,7 +293,7 @@ function agendar(item, quando) {
   const alterar = e => {
     if (e[item]?.estado === 'publicado' || e[item]?.estado === 'a-publicar') throw new Error('Já foi publicado.');
     // a nuvem não tem o painel.json: leva a peça tal como está agora (legenda e ficheiros)
-    e[item] = { estado: 'agendado', quando: new Date(t).toISOString(), peca: { legenda: peca.legenda || '', video: peca.video, video_fb: peca.video_fb, capa, imagens: peca.imagens, duracao } };
+    e[item] = { estado: 'agendado', quando: new Date(t).toISOString(), peca: { legenda: peca.legenda || '', video: peca.video, video_fb: peca.video_fb, capa, imagens: peca.imagens, duracao, ...(peca.colaboradores?.length ? { colaboradores: peca.colaboradores } : {}) } };
   };
   if (NA_NUVEM) return naNuvem(alterar, `agendar ${item} ${new Date(t).toISOString()}`, peca.video ? [peca.video, ...(peca.video_fb ? [peca.video_fb] : []), ...(capa ? [capa] : [])] : peca.imagens || []);
   const e = ler(); alterar(e); gravar(e);

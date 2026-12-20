@@ -3981,5 +3981,16 @@
         "post_video_followers": 0
       }
     }
+  },
+  "R47": {
+    "estado": "agendado",
+    "quando": "2026-12-21T09:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\nHoje é o dia mais curto do ano. E as fotografias da casa ainda são todas de agosto.\n\nEm dezembro, quem procura casa quer saber outra coisa. Se é quente. Se há lareira. Basta uma fotografia de inverno no início da galeria.\n\nA casa é a mesma. Só a estação mudou.\n\nA Casa do Vale é um site de exemplo.\n\nA primeira fotografia do site da sua casa é de verão ou de inverno?\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #reservasdiretas #turismoportugal #gonthrive",
+      "video": "/ficheiros/producao/videos/c040/c040.mp4",
+      "video_fb": "/ficheiros/producao/videos/c040/c040-fb.mp4",
+      "capa": "/ficheiros/posts/capas-reels/R47.jpg",
+      "duracao": 24.5
+    }
   }
 }
