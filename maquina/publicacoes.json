@@ -4117,5 +4117,22 @@
       "capa": "/ficheiros/posts/capas-reels/R73.jpg",
       "duracao": 24.9
     }
+  },
+  "C29": {
+    "estado": "agendado",
+    "quando": "2026-12-24T12:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\nO último papel que o hóspede lê antes de fechar a porta. Um bilhete de despedida em cinco partes: obrigado, pelo nome; uma lembrança da estadia; onde deixar as coisas, em duas linhas; uma opinião, sem insistir; e o endereço do site da casa, para a próxima vez.\n\nNa penúltima página está o bilhete inteiro, para copiar.\n\nJá deixa um bilhete à saída? Responda sim ou não.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #turismoportugal #hospitalidade #reservasdiretas #gonthrive",
+      "imagens": [
+        "/ficheiros/publicar/2026-12-24/C29-01.png",
+        "/ficheiros/publicar/2026-12-24/C29-02.png",
+        "/ficheiros/publicar/2026-12-24/C29-03.png",
+        "/ficheiros/publicar/2026-12-24/C29-04.png",
+        "/ficheiros/publicar/2026-12-24/C29-05.png",
+        "/ficheiros/publicar/2026-12-24/C29-06.png",
+        "/ficheiros/publicar/2026-12-24/C29-07.png",
+        "/ficheiros/publicar/2026-12-24/C29-08.png"
+      ]
+    }
   }
 }
