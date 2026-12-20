@@ -4375,5 +4375,16 @@
         "/ficheiros/publicar/2027-01-04/C38-09.png"
       ]
     }
+  },
+  "R78": {
+    "estado": "agendado",
+    "quando": "2027-01-04T19:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\nSábado, nove da manhã. Quatro ciclistas, bicicletas no tejadilho. A primeira pergunta: onde ficam as bicicletas?\n\nNo site, havia uma linha só para isso. Garagem fechada. E os trilhos começam à porta.\n\nSe há uma razão para ir à sua casa, escreva-a.\n\nCena de exemplo. A Casa da Serra é um site de exemplo.\n\nQuem vem à sua casa por uma razão: caminhar, pedalar, a praia?\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #reservasdiretas #turismoportugal #cicloturismo #gonthrive",
+      "video": "/ficheiros/producao/videos/c067/c067.mp4",
+      "video_fb": "/ficheiros/producao/videos/c067/c067-fb.mp4",
+      "capa": "/ficheiros/posts/capas-reels/R78.jpg",
+      "duracao": 24.5
+    }
   }
 }
