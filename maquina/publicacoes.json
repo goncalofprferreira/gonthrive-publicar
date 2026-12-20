@@ -4198,5 +4198,22 @@
         "encostageresvillage"
       ]
     }
+  },
+  "C33": {
+    "estado": "agendado",
+    "quando": "2026-12-28T12:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\nA fotografia da casa à noite, com as luzes acesas, tira-se com o telemóvel. Cinco regras: a hora certa, uns vinte minutos depois do pôr do sol; todas as luzes acesas, por dentro e por fora; o telemóvel apoiado, sem flash; a casa direita, sem inclinar o telemóvel para cima; e uma de dentro, com a lareira ou a mesa posta.\n\nJá tem uma destas no site? Responda sim ou não.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #turismoportugal #fotografia #reservasdiretas #gonthrive",
+      "imagens": [
+        "/ficheiros/publicar/2026-12-28/C33-01.png",
+        "/ficheiros/publicar/2026-12-28/C33-02.png",
+        "/ficheiros/publicar/2026-12-28/C33-03.png",
+        "/ficheiros/publicar/2026-12-28/C33-04.png",
+        "/ficheiros/publicar/2026-12-28/C33-05.png",
+        "/ficheiros/publicar/2026-12-28/C33-06.png",
+        "/ficheiros/publicar/2026-12-28/C33-07.png",
+        "/ficheiros/publicar/2026-12-28/C33-08.png"
+      ]
+    }
   }
 }
