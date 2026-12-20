@@ -4318,5 +4318,22 @@
         "oryzaguesthouse"
       ]
     }
+  },
+  "C37": {
+    "estado": "agendado",
+    "quando": "2027-01-02T12:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\nAs palavras para o site da sua casa já foram escritas, pelos hóspedes. Leia as opiniões do ano, sublinhe as palavras que se repetem, escolha as três que mais aparecem e ponha-as no primeiro ecrã e na página dos quartos, com as suas palavras. Uma opinião inteira, tal como está, só com autorização de quem a escreveu.\n\nQual é a palavra que mais lhe escrevem? Responda com uma palavra.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #turismoportugal #hospitalidade #reservasdiretas #gonthrive",
+      "imagens": [
+        "/ficheiros/publicar/2027-01-02/C37-01.png",
+        "/ficheiros/publicar/2027-01-02/C37-02.png",
+        "/ficheiros/publicar/2027-01-02/C37-03.png",
+        "/ficheiros/publicar/2027-01-02/C37-04.png",
+        "/ficheiros/publicar/2027-01-02/C37-05.png",
+        "/ficheiros/publicar/2027-01-02/C37-06.png",
+        "/ficheiros/publicar/2027-01-02/C37-07.png",
+        "/ficheiros/publicar/2027-01-02/C37-08.png"
+      ]
+    }
   }
 }
