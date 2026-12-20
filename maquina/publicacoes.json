@@ -4173,5 +4173,16 @@
         "/ficheiros/publicar/2026-12-26/C31-08.png"
       ]
     }
+  },
+  "R55": {
+    "estado": "agendado",
+    "quando": "2026-12-26T19:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\nQuatro da tarde. A Dona Rosa, 71 anos, quer levar os netos à praia.\n\nNo site da casa, a letra lê-se sem óculos. O telefone está à vista. E diz quantos degraus tem a entrada. Liga e reserva.\n\nSe a Dona Rosa o lê, todos o leem.\n\nCena de exemplo: a Dona Rosa e a Casa do Vale são inventadas.\n\nO site da sua casa lê-se sem óculos?\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #reservasdiretas #turismoportugal #gonthrive",
+      "video": "/ficheiros/producao/videos/c051/c051.mp4",
+      "video_fb": "/ficheiros/producao/videos/c051/c051-fb.mp4",
+      "capa": "/ficheiros/posts/capas-reels/R55.jpg",
+      "duracao": 24.5
+    }
   }
 }
