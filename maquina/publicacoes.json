@@ -4396,5 +4396,15 @@
       "capa": "/ficheiros/posts/capas-reels/R79.jpg",
       "duracao": 14.7
     }
+  },
+  "R80": {
+    "estado": "agendado",
+    "quando": "2027-01-01T00:00:00.000Z",
+    "peca": {
+      "legenda": "Feliz Ano Novo!\n\nA Gonthrive deseja a todos um bom 2027, com a casa cheia e hóspedes que queiram voltar.\n\n#anonovo #alojamentolocal #gonthrive",
+      "video": "/ficheiros/producao/videos/c069/c069.mp4",
+      "capa": "/ficheiros/posts/capas-reels/R80.jpg",
+      "duracao": 15.5
+    }
   }
 }
