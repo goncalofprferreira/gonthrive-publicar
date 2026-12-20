@@ -4375,5 +4375,16 @@
       "capa": "/ficheiros/posts/capas-reels/R78.jpg",
       "duracao": 24.5
     }
+  },
+  "R57": {
+    "estado": "agendado",
+    "quando": "2026-12-23T19:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\nTrês segundos no telemóvel. Num estudo da Google, mais de metade das visitas desistiu quando o site demorou mais do que isso a abrir.\n\nO que pesa quase sempre são as fotografias enormes. Com as fotografias leves, a mesma casa abre antes dos três segundos, e quem entrou já está a ver os quartos.\n\nFonte: Google, «The Need for Mobile Speed», 2016 (53 % das visitas no telemóvel). A Casa do Rio é um site de exemplo.\n\nQuanto tempo demora a abrir o site da sua casa?\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #reservasdiretas #turismoportugal #gonthrive",
+      "video": "/ficheiros/producao/videos/c053/c053.mp4",
+      "video_fb": "/ficheiros/producao/videos/c053/c053-fb.mp4",
+      "capa": "/ficheiros/posts/capas-reels/R57.jpg",
+      "duracao": 24.9
+    }
   }
 }
