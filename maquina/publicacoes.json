@@ -4237,5 +4237,22 @@
       "capa": "/ficheiros/posts/capas-reels/R60.jpg",
       "duracao": 25
     }
+  },
+  "C34": {
+    "estado": "agendado",
+    "quando": "2026-12-29T12:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\nAntes de fechar 2026, cinco números da sua casa que vale a pena saber de cor:\n\n1. Quantas noites esteve ocupada.\n2. Quantas reservas foram diretas.\n3. De que países vieram os hóspedes.\n4. Quantos dias antes reservaram, em média.\n5. Quantos já tinham ficado antes.\n\nCada um diz alguma coisa sobre o site: a língua que falta, a época que precisa de uma razão para vir, quando mostrar as novidades.\n\nQual destes não sabe? Responda com o número.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #turismoportugal #reservasdiretas #gonthrive",
+      "imagens": [
+        "/ficheiros/publicar/2026-12-29/C34-01.png",
+        "/ficheiros/publicar/2026-12-29/C34-02.png",
+        "/ficheiros/publicar/2026-12-29/C34-03.png",
+        "/ficheiros/publicar/2026-12-29/C34-04.png",
+        "/ficheiros/publicar/2026-12-29/C34-05.png",
+        "/ficheiros/publicar/2026-12-29/C34-06.png",
+        "/ficheiros/publicar/2026-12-29/C34-07.png",
+        "/ficheiros/publicar/2026-12-29/C34-08.png"
+      ]
+    }
   }
 }
