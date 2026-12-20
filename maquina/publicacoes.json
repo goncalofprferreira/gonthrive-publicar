@@ -4077,5 +4077,23 @@
       "capa": "/ficheiros/posts/capas-reels/R49.jpg",
       "duracao": 23.4
     }
+  },
+  "C28": {
+    "estado": "agendado",
+    "quando": "2026-12-23T12:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\nAcabaram de reservar. A primeira mensagem do dono, em seis linhas, para copiar:\n\n1. Olá, [nome]! A sua reserva na [casa] está confirmada, de [datas].\n2. Obrigado por nos escolher.\n3. Tudo sobre a casa está no guia: [link do guia]\n4. Entrada a partir das [hora]. Saída até às [hora].\n5. Para chegar, siga este mapa: [link do mapa]\n6. Qualquer dúvida, escreva-me por aqui. [o seu nome]\n\nA Casa do Vale é uma casa de exemplo.\n\nQual destas seis linhas ainda não manda? Responda com o número.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #turismoportugal #reservasdiretas #gonthrive",
+      "imagens": [
+        "/ficheiros/publicar/2026-12-23/C28-01.png",
+        "/ficheiros/publicar/2026-12-23/C28-02.png",
+        "/ficheiros/publicar/2026-12-23/C28-03.png",
+        "/ficheiros/publicar/2026-12-23/C28-04.png",
+        "/ficheiros/publicar/2026-12-23/C28-05.png",
+        "/ficheiros/publicar/2026-12-23/C28-06.png",
+        "/ficheiros/publicar/2026-12-23/C28-07.png",
+        "/ficheiros/publicar/2026-12-23/C28-08.png",
+        "/ficheiros/publicar/2026-12-23/C28-09.png"
+      ]
+    }
   }
 }
