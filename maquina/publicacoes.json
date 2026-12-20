@@ -4276,5 +4276,22 @@
       "capa": "/ficheiros/posts/capas-reels/R76.jpg",
       "duracao": 23.8
     }
+  },
+  "C35": {
+    "estado": "agendado",
+    "quando": "2026-12-30T12:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\nUm hóspede publicou uma fotografia linda da sua casa. Pode pô-la no site? A regra geral é que a fotografia é de quem a tirou: pede-se autorização, por escrito; diz-se onde vai aparecer; põe-se o nome de quem a tirou, se quiser; e, se aparecem pessoas que se reconhecem, recorta-se a fotografia ou pede-se também a elas.\n\nA mensagem para pedir está na penúltima página, para copiar. (Regra geral, não é aconselhamento jurídico.)\n\nJá tem fotografias de hóspedes guardadas? Responda sim ou não.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #turismoportugal #fotografia #reservasdiretas #gonthrive",
+      "imagens": [
+        "/ficheiros/publicar/2026-12-30/C35-01.png",
+        "/ficheiros/publicar/2026-12-30/C35-02.png",
+        "/ficheiros/publicar/2026-12-30/C35-03.png",
+        "/ficheiros/publicar/2026-12-30/C35-04.png",
+        "/ficheiros/publicar/2026-12-30/C35-05.png",
+        "/ficheiros/publicar/2026-12-30/C35-06.png",
+        "/ficheiros/publicar/2026-12-30/C35-07.png",
+        "/ficheiros/publicar/2026-12-30/C35-08.png"
+      ]
+    }
   }
 }
