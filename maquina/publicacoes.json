@@ -4254,5 +4254,16 @@
         "/ficheiros/publicar/2026-12-29/C34-08.png"
       ]
     }
+  },
+  "R72": {
+    "estado": "agendado",
+    "quando": "2026-12-29T19:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\n«Casa do Vale», «Casa Vale», «C. do Vale». Três nomes, e é a mesma casa.\n\nNa placa, no mapa e no site. Quem procura o nome da placa encontra outro. Será a mesma casa?\n\nO mesmo nome, igual em todo o lado.\n\nCena de exemplo: a Casa do Vale não existe.\n\nO nome da sua casa está escrito igual em todo o lado?\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #reservasdiretas #turismoportugal #gonthrive",
+      "video": "/ficheiros/producao/videos/c057/c057.mp4",
+      "video_fb": "/ficheiros/producao/videos/c057/c057-fb.mp4",
+      "capa": "/ficheiros/posts/capas-reels/R72.jpg",
+      "duracao": 24.5
+    }
   }
 }
