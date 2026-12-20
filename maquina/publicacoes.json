@@ -4346,5 +4346,16 @@
       "capa": "/ficheiros/posts/capas-reels/R66.jpg",
       "duracao": 25
     }
+  },
+  "R68": {
+    "estado": "agendado",
+    "quando": "2027-01-04T09:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\nDomingo, uma da tarde. Chega um pedido de reserva a meio do almoço. Veio do botão do site, já com as datas escritas.\n\nDois toques, e sai uma resposta guardada. O dono volta para a mesa.\n\nO pedido veio com tudo escrito, e a resposta já estava pronta.\n\nCena de exemplo: a Ana e a Casa do Vale são inventadas. As respostas guardadas são uma função das aplicações de mensagens para negócios.\n\nQual é a pergunta a que responde mais vezes?\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #reservasdiretas #turismoportugal #gonthrive",
+      "video": "/ficheiros/producao/videos/c065/c065.mp4",
+      "video_fb": "/ficheiros/producao/videos/c065/c065-fb.mp4",
+      "capa": "/ficheiros/posts/capas-reels/R68.jpg",
+      "duracao": 23.8
+    }
   }
 }
