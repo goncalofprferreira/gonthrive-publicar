@@ -4106,5 +4106,16 @@
       "capa": "/ficheiros/posts/capas-reels/R75.jpg",
       "duracao": 25
     }
+  },
+  "R73": {
+    "estado": "agendado",
+    "quando": "2026-12-24T09:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\n24 de dezembro. Doze pessoas. A primeira pergunta foi: «Cabemos todos à mesa?»\n\nOs quartos e as camas já os tinham visto no site. A mesa posta, com os doze lugares, e por baixo uma linha: mesa para 12.\n\nSe a mesa da sua casa leva doze, mostre-a posta.\n\nCena de exemplo. A Casa do Souto é um site de exemplo.\n\nQuantos cabem à mesa da sua casa?\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #reservasdiretas #turismoportugal #consoada #gonthrive",
+      "video": "/ficheiros/producao/videos/c046/c046.mp4",
+      "video_fb": "/ficheiros/producao/videos/c046/c046-fb.mp4",
+      "capa": "/ficheiros/posts/capas-reels/R73.jpg",
+      "duracao": 24.9
+    }
   }
 }
