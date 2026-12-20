@@ -4156,5 +4156,22 @@
       "capa": "/ficheiros/posts/capas-reels/R54.jpg",
       "duracao": 24.5
     }
+  },
+  "C31": {
+    "estado": "agendado",
+    "quando": "2026-12-26T12:00:00.000Z",
+    "peca": {
+      "legenda": "Comente QUERO e veja o site da sua casa.\n\n«Tem disponibilidade de 14 a 17 de agosto?» E a casa está ocupada. Quatro passos para responder sem perder a pessoa: agradecer e dizer logo que não; propor as datas livres mais perto; perguntar se quer ficar avisada se houver uma desistência; e deixar o endereço do site, com as fotografias, para mostrar à família.\n\nA resposta inteira está na penúltima página, para copiar.\n\nQuando a casa está ocupada, propõe outras datas? Responda sim ou não.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #turismoportugal #hospitalidade #reservasdiretas #gonthrive",
+      "imagens": [
+        "/ficheiros/publicar/2026-12-26/C31-01.png",
+        "/ficheiros/publicar/2026-12-26/C31-02.png",
+        "/ficheiros/publicar/2026-12-26/C31-03.png",
+        "/ficheiros/publicar/2026-12-26/C31-04.png",
+        "/ficheiros/publicar/2026-12-26/C31-05.png",
+        "/ficheiros/publicar/2026-12-26/C31-06.png",
+        "/ficheiros/publicar/2026-12-26/C31-07.png",
+        "/ficheiros/publicar/2026-12-26/C31-08.png"
+      ]
+    }
   }
 }
