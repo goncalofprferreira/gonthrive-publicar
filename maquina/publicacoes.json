@@ -4068,22 +4068,23 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-21T09:00:23.472Z",
+      "ts": "2026-12-21T09:52:25.916Z",
       "ig": {
-        "views": 0,
-        "reach": 0,
+        "views": 15,
+        "reach": 8,
         "saved": 0,
         "shares": 0,
         "comments": 0,
-        "likes": 0,
-        "total_interactions": 0,
-        "ig_reels_avg_watch_time": 0,
-        "ig_reels_video_view_total_time": 0
+        "likes": 1,
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 5686,
+        "ig_reels_video_view_total_time": 45488
       },
       "fb": {
-        "blue_reels_play_count": 0,
-        "fb_reels_total_plays": 0,
-        "post_video_avg_time_watched": 0
+        "blue_reels_play_count": 54,
+        "fb_reels_total_plays": 57,
+        "post_video_avg_time_watched": 3415,
+        "post_video_followers": 0
       }
     }
   },
