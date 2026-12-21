@@ -2938,6 +2938,27 @@
           "post_video_avg_time_watched": 1067,
           "post_video_followers": 0
         }
+      },
+      {
+        "tipo": "7d",
+        "ts": "2026-12-21T09:00:20.342Z",
+        "ig": {
+          "views": 80,
+          "reach": 57,
+          "saved": 0,
+          "shares": 0,
+          "comments": 0,
+          "likes": 3,
+          "total_interactions": 5,
+          "ig_reels_avg_watch_time": 3697,
+          "ig_reels_video_view_total_time": 225559
+        },
+        "fb": {
+          "blue_reels_play_count": 2,
+          "fb_reels_total_plays": 2,
+          "post_video_avg_time_watched": 1067,
+          "post_video_followers": 0
+        }
       }
     ],
     "atual": {
@@ -4005,7 +4026,7 @@
     }
   },
   "R47": {
-    "estado": "agendado",
+    "estado": "publicado",
     "quando": "2026-12-21T09:00:00.000Z",
     "peca": {
       "legenda": "Comente QUERO e veja o site da sua casa.\n\nHoje é o dia mais curto do ano. E as fotografias da casa ainda são todas de agosto.\n\nEm dezembro, quem procura casa quer saber outra coisa. Se é quente. Se há lareira. Basta uma fotografia de inverno no início da galeria.\n\nA casa é a mesma. Só a estação mudou.\n\nA Casa do Vale é um site de exemplo.\n\nA primeira fotografia do site da sua casa é de verão ou de inverno?\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #reservasdiretas #turismoportugal #gonthrive",
@@ -4013,6 +4034,35 @@
       "video_fb": "/ficheiros/producao/videos/c040/c040-fb.mp4",
       "capa": "/ficheiros/posts/capas-reels/R47.jpg",
       "duracao": 24.5
+    },
+    "ig": {
+      "id": "18348493111258515",
+      "permalink": "https://www.instagram.com/reel/DhNFaYhz3VJ/"
+    },
+    "fb": {
+      "id": "3164574747243496"
+    },
+    "publicado": "2026-12-21T09:00:20.339Z",
+    "metricas": [],
+    "atual": {
+      "tipo": "agora",
+      "ts": "2026-12-21T09:00:23.472Z",
+      "ig": {
+        "views": 0,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 0,
+        "ig_reels_video_view_total_time": 0
+      },
+      "fb": {
+        "blue_reels_play_count": 0,
+        "fb_reels_total_plays": 0,
+        "post_video_avg_time_watched": 0
+      }
     }
   },
   "C26": {
