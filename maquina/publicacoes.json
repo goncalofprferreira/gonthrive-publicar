@@ -3983,7 +3983,29 @@
       "id": "1507905375729537_122117448933554626"
     },
     "publicado": "2026-12-19T11:59:37.018Z",
-    "metricas": [],
+    "metricas": [
+      {
+        "tipo": "48h",
+        "ts": "2026-12-21T11:59:43.616Z",
+        "ig": {
+          "views": 63,
+          "reach": 21,
+          "saved": 0,
+          "shares": 0,
+          "comments": 0,
+          "likes": 4,
+          "total_interactions": 7,
+          "follows": 0,
+          "profile_visits": 0
+        },
+        "fb": {
+          "post_media_view": 2,
+          "post_total_media_view_unique": 2,
+          "post_clicks": 0,
+          "post_reactions_by_type_total": {}
+        }
+      }
+    ],
     "atual": {
       "tipo": "agora",
       "ts": "2026-12-21T11:35:07.100Z",
@@ -4089,7 +4111,7 @@
     }
   },
   "C26": {
-    "estado": "agendado",
+    "estado": "publicado",
     "quando": "2026-12-21T12:00:00.000Z",
     "peca": {
       "legenda": "Comente QUERO e veja o site da sua casa.\n\nChove três dias seguidos. O que é que o hóspede faz perto da sua casa?\n\nUma página curta no site, com cinco ideias: um museu ou um monumento coberto, um restaurante com lareira, umas termas ou uma piscina interior, uma loja da terra e o que há dentro de casa. Em cada linha, os minutos de carro, medidos no mapa.\n\nA Casa do Vale é uma casa de exemplo.\n\nLareira ou museu? Responda com uma palavra.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #turismoportugal #reservasdiretas #gonthrive",
@@ -4104,6 +4126,36 @@
         "/ficheiros/publicar/2026-12-21/C26-08.png",
         "/ficheiros/publicar/2026-12-21/C26-09.png"
       ]
+    },
+    "ig": {
+      "id": "18136755076789332",
+      "permalink": "https://www.instagram.com/p/DhNbT5zJWbo/"
+    },
+    "fb": {
+      "id": "1507905375729537_122118118305554626"
+    },
+    "publicado": "2026-12-21T11:59:43.614Z",
+    "metricas": [],
+    "atual": {
+      "tipo": "agora",
+      "ts": "2026-12-21T11:59:48.587Z",
+      "ig": {
+        "views": 0,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0,
+        "total_interactions": 0,
+        "follows": 0,
+        "profile_visits": 0
+      },
+      "fb": {
+        "post_media_view": 0,
+        "post_total_media_view_unique": 0,
+        "post_clicks": 0,
+        "post_reactions_by_type_total": {}
+      }
     }
   },
   "R45": {
