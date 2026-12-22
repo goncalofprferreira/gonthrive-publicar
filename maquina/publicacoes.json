@@ -4269,7 +4269,7 @@
     }
   },
   "R43": {
-    "estado": "agendado",
+    "estado": "publicado",
     "quando": "2026-12-22T09:00:00.000Z",
     "peca": {
       "legenda": "Comente QUERO e veja o site da sua casa.\n\nDez e dez da noite. A Inês manda um link ao grupo da família: «É esta, para a Páscoa?»\n\nA mãe vê os quartos. O irmão, a praia. O pai, onde se estaciona. Quem escolhe uma casa raramente escolhe sozinho. E o site é o que se manda aos outros.\n\nA Inês, a família e a Casa do Vale são uma cena de exemplo.\n\nNa sua família, quem escolhe a casa das férias?\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #reservasdiretas #turismoportugal #gonthrive",
@@ -4277,6 +4277,36 @@
       "video_fb": "/ficheiros/producao/videos/c042/c042-fb.mp4",
       "capa": "/ficheiros/posts/capas-reels/R43.jpg",
       "duracao": 24.1
+    },
+    "ig": {
+      "id": "18120908300023199",
+      "permalink": "https://www.instagram.com/reel/DhPqM5mRpqL/"
+    },
+    "fb": {
+      "id": "1714650636722779"
+    },
+    "publicado": "2026-12-22T09:00:18.700Z",
+    "metricas": [],
+    "atual": {
+      "tipo": "agora",
+      "ts": "2026-12-22T09:00:18.702Z",
+      "ig": {
+        "views": 0,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 0,
+        "ig_reels_video_view_total_time": 0
+      },
+      "fb": {
+        "blue_reels_play_count": 0,
+        "fb_reels_total_plays": 0,
+        "post_video_avg_time_watched": 0,
+        "post_video_followers": 0
+      }
     }
   },
   "C27": {
