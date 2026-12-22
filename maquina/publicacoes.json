@@ -4331,7 +4331,7 @@
     }
   },
   "C27": {
-    "estado": "agendado",
+    "estado": "publicado",
     "quando": "2026-12-22T12:00:00.000Z",
     "peca": {
       "legenda": "Comente QUERO e veja o site da sua casa.\n\nChegam a 24 de dezembro, já de noite. Cinco pormenores que fazem o hóspede lembrar-se da casa: a luz da entrada acesa, a casa já quente, mantas a mais à vista, um bilhete com o nome deles e uma coisa da terra na mesa.\n\nQual destes já faz? Responda com os números.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #turismoportugal #natal #reservasdiretas #gonthrive",
@@ -4345,6 +4345,36 @@
         "/ficheiros/publicar/2026-12-22/C27-07.png",
         "/ficheiros/publicar/2026-12-22/C27-08.png"
       ]
+    },
+    "ig": {
+      "id": "17943631401123620",
+      "permalink": "https://www.instagram.com/p/DhQAEgGHH-8/"
+    },
+    "fb": {
+      "id": "1507905375729537_122118444309554626"
+    },
+    "publicado": "2026-12-22T11:59:22.454Z",
+    "metricas": [],
+    "atual": {
+      "tipo": "agora",
+      "ts": "2026-12-22T11:59:22.457Z",
+      "ig": {
+        "views": 0,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0,
+        "total_interactions": 0,
+        "follows": 0,
+        "profile_visits": 0
+      },
+      "fb": {
+        "post_media_view": 0,
+        "post_total_media_view_unique": 0,
+        "post_clicks": 0,
+        "post_reactions_by_type_total": {}
+      }
     }
   },
   "R48": {
