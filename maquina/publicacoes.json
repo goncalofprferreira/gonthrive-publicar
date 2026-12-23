@@ -4551,7 +4551,7 @@
     }
   },
   "C28": {
-    "estado": "agendado",
+    "estado": "publicado",
     "quando": "2026-12-23T12:00:00.000Z",
     "peca": {
       "legenda": "Comente QUERO e veja o site da sua casa.\n\nAcabaram de reservar. A primeira mensagem do dono, em seis linhas, para copiar:\n\n1. Olá, [nome]! A sua reserva na [casa] está confirmada, de [datas].\n2. Obrigado por nos escolher.\n3. Tudo sobre a casa está no guia: [link do guia]\n4. Entrada a partir das [hora]. Saída até às [hora].\n5. Para chegar, siga este mapa: [link do mapa]\n6. Qualquer dúvida, escreva-me por aqui. [o seu nome]\n\nA Casa do Vale é uma casa de exemplo.\n\nQual destas seis linhas ainda não manda? Responda com o número.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #turismoportugal #reservasdiretas #gonthrive",
@@ -4566,6 +4566,36 @@
         "/ficheiros/publicar/2026-12-23/C28-08.png",
         "/ficheiros/publicar/2026-12-23/C28-09.png"
       ]
+    },
+    "ig": {
+      "id": "18105193328408213",
+      "permalink": "https://www.instagram.com/p/DhSk5OijmSs/"
+    },
+    "fb": {
+      "id": "1507905375729537_122118728115554626"
+    },
+    "publicado": "2026-12-23T11:59:38.015Z",
+    "metricas": [],
+    "atual": {
+      "tipo": "agora",
+      "ts": "2026-12-23T11:59:38.017Z",
+      "ig": {
+        "views": 0,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0,
+        "total_interactions": 0,
+        "follows": 0,
+        "profile_visits": 0
+      },
+      "fb": {
+        "post_media_view": 0,
+        "post_total_media_view_unique": 0,
+        "post_clicks": 0,
+        "post_reactions_by_type_total": {}
+      }
     }
   },
   "R73": {
