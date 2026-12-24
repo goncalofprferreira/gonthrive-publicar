@@ -3804,6 +3804,27 @@
           "post_clicks": 0,
           "post_reactions_by_type_total": {}
         }
+      },
+      {
+        "tipo": "7d",
+        "ts": "2026-12-24T11:59:44.508Z",
+        "ig": {
+          "views": 76,
+          "reach": 25,
+          "saved": 0,
+          "shares": 0,
+          "comments": 0,
+          "likes": 5,
+          "total_interactions": 6,
+          "follows": 0,
+          "profile_visits": 0
+        },
+        "fb": {
+          "post_media_view": 4,
+          "post_total_media_view_unique": 4,
+          "post_clicks": 0,
+          "post_reactions_by_type_total": {}
+        }
       }
     ],
     "atual": {
@@ -4570,7 +4591,32 @@
       "id": "1507905375729537_122118444309554626"
     },
     "publicado": "2026-12-22T11:59:22.454Z",
-    "metricas": [],
+    "metricas": [
+      {
+        "tipo": "48h",
+        "ts": "2026-12-24T11:59:49.168Z",
+        "ig": {
+          "views": 69,
+          "reach": 21,
+          "saved": 0,
+          "shares": 0,
+          "comments": 0,
+          "likes": 4,
+          "total_interactions": 6,
+          "follows": 0,
+          "profile_visits": 0
+        },
+        "fb": {
+          "post_media_view": 30,
+          "post_total_media_view_unique": 18,
+          "post_clicks": 2,
+          "post_reactions_by_type_total": {
+            "like": 3,
+            "love": 1
+          }
+        }
+      }
+    ],
     "atual": {
       "tipo": "agora",
       "ts": "2026-12-24T11:35:09.398Z",
@@ -4771,7 +4817,7 @@
     }
   },
   "C29": {
-    "estado": "agendado",
+    "estado": "publicado",
     "quando": "2026-12-24T12:00:00.000Z",
     "peca": {
       "legenda": "Comente QUERO e veja o site da sua casa.\n\nO último papel que o hóspede lê antes de fechar a porta. Um bilhete de despedida em cinco partes: obrigado, pelo nome; uma lembrança da estadia; onde deixar as coisas, em duas linhas; uma opinião, sem insistir; e o endereço do site da casa, para a próxima vez.\n\nNa penúltima página está o bilhete inteiro, para copiar.\n\nJá deixa um bilhete à saída? Responda sim ou não.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #turismoportugal #hospitalidade #reservasdiretas #gonthrive",
@@ -4785,6 +4831,36 @@
         "/ficheiros/publicar/2026-12-24/C29-07.png",
         "/ficheiros/publicar/2026-12-24/C29-08.png"
       ]
+    },
+    "ig": {
+      "id": "17942919051418163",
+      "permalink": "https://www.instagram.com/p/DhVJsyKn-nJ/"
+    },
+    "fb": {
+      "id": "1507905375729537_122119026405554626"
+    },
+    "publicado": "2026-12-24T11:59:44.505Z",
+    "metricas": [],
+    "atual": {
+      "tipo": "agora",
+      "ts": "2026-12-24T11:59:53.780Z",
+      "ig": {
+        "views": 1,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0,
+        "total_interactions": 0,
+        "follows": 0,
+        "profile_visits": 0
+      },
+      "fb": {
+        "post_media_view": 0,
+        "post_total_media_view_unique": 0,
+        "post_clicks": 0,
+        "post_reactions_by_type_total": {}
+      }
     }
   },
   "R51": {
