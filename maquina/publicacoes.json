@@ -3888,6 +3888,27 @@
           "post_video_avg_time_watched": 2030,
           "post_video_followers": 0
         }
+      },
+      {
+        "tipo": "7d",
+        "ts": "2026-12-24T19:00:24.673Z",
+        "ig": {
+          "views": 50,
+          "reach": 33,
+          "saved": 0,
+          "shares": 0,
+          "comments": 0,
+          "likes": 4,
+          "total_interactions": 6,
+          "ig_reels_avg_watch_time": 3988,
+          "ig_reels_video_view_total_time": 139595
+        },
+        "fb": {
+          "blue_reels_play_count": 136,
+          "fb_reels_total_plays": 149,
+          "post_video_avg_time_watched": 2020,
+          "post_video_followers": 0
+        }
       }
     ],
     "atual": {
@@ -4663,7 +4684,29 @@
       "id": "1640101410768758"
     },
     "publicado": "2026-12-22T19:00:24.478Z",
-    "metricas": [],
+    "metricas": [
+      {
+        "tipo": "48h",
+        "ts": "2026-12-24T19:00:28.606Z",
+        "ig": {
+          "views": 38,
+          "reach": 26,
+          "saved": 0,
+          "shares": 0,
+          "comments": 0,
+          "likes": 0,
+          "total_interactions": 0,
+          "ig_reels_avg_watch_time": 3826,
+          "ig_reels_video_view_total_time": 107140
+        },
+        "fb": {
+          "blue_reels_play_count": 227,
+          "fb_reels_total_plays": 238,
+          "post_video_avg_time_watched": 1712,
+          "post_video_followers": 0
+        }
+      }
+    ],
     "atual": {
       "tipo": "agora",
       "ts": "2026-12-24T18:20:43.758Z",
@@ -4864,7 +4907,7 @@
     }
   },
   "R51": {
-    "estado": "agendado",
+    "estado": "publicado",
     "quando": "2026-12-24T19:00:00.000Z",
     "peca": {
       "legenda": "Comente QUERO e veja o site da sua casa.\n\nEsta noite, há casas com a luz acesa à espera de quem não é da família.\n\nQuem chega escolheu aquela casa entre muitas. Por uma fotografia e umas linhas. A primeira porta que se abriu foi a do site.\n\nBoa consoada.\n\nA Casa do Vale é uma casa de exemplo.\n\nEste ano, há hóspedes na sua casa na consoada?\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #reservasdiretas #turismoportugal #gonthrive",
@@ -4872,6 +4915,36 @@
       "video_fb": "/ficheiros/producao/videos/c047/c047-fb.mp4",
       "capa": "/ficheiros/posts/capas-reels/R51.jpg",
       "duracao": 22.9
+    },
+    "ig": {
+      "id": "18480349828185383",
+      "permalink": "https://www.instagram.com/reel/DhV4dcjye6O/"
+    },
+    "fb": {
+      "id": "1825501508750847"
+    },
+    "publicado": "2026-12-24T19:00:24.671Z",
+    "metricas": [],
+    "atual": {
+      "tipo": "agora",
+      "ts": "2026-12-24T19:00:32.376Z",
+      "ig": {
+        "views": 0,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 0,
+        "ig_reels_video_view_total_time": 0
+      },
+      "fb": {
+        "blue_reels_play_count": 0,
+        "fb_reels_total_plays": 0,
+        "post_video_avg_time_watched": 0,
+        "post_video_followers": 0
+      }
     }
   },
   "R54": {
