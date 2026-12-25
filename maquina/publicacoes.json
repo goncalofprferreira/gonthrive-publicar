@@ -5230,13 +5230,42 @@
     }
   },
   "R79": {
-    "estado": "agendado",
+    "estado": "publicado",
     "quando": "2026-12-25T00:00:00.000Z",
     "peca": {
       "legenda": "A Gonthrive deseja a todos um feliz Natal.\n\nEste ano, abriu a porta da sua casa a quem vinha de longe. E deixou sempre uma luz acesa para quem chegava.\n\n#feliznatal #alojamentolocal #gonthrive",
       "video": "/ficheiros/producao/videos/c068/c068.mp4",
       "capa": "/ficheiros/posts/capas-reels/R79.jpg",
       "duracao": 14.7
+    },
+    "ig": {
+      "id": "18136597921833204",
+      "permalink": "https://www.instagram.com/reel/DhWaytpJptT/"
+    },
+    "fb": {
+      "id": "1210511571476712"
+    },
+    "publicado": "2026-12-25T00:00:20.377Z",
+    "metricas": [],
+    "atual": {
+      "tipo": "agora",
+      "ts": "2026-12-25T00:00:20.379Z",
+      "ig": {
+        "views": 0,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 0,
+        "ig_reels_video_view_total_time": 0
+      },
+      "fb": {
+        "blue_reels_play_count": 0,
+        "fb_reels_total_plays": 0,
+        "post_video_avg_time_watched": 0
+      }
     }
   },
   "R80": {
