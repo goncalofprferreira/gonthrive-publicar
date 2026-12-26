@@ -5138,7 +5138,7 @@
     }
   },
   "C31": {
-    "estado": "agendado",
+    "estado": "publicado",
     "quando": "2026-12-26T12:00:00.000Z",
     "peca": {
       "legenda": "Comente QUERO e veja o site da sua casa.\n\n«Tem disponibilidade de 14 a 17 de agosto?» E a casa está ocupada. Quatro passos para responder sem perder a pessoa: agradecer e dizer logo que não; propor as datas livres mais perto; perguntar se quer ficar avisada se houver uma desistência; e deixar o endereço do site, com as fotografias, para mostrar à família.\n\nA resposta inteira está na penúltima página, para copiar.\n\nQuando a casa está ocupada, propõe outras datas? Responda sim ou não.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #turismoportugal #hospitalidade #reservasdiretas #gonthrive",
@@ -5152,6 +5152,36 @@
         "/ficheiros/publicar/2026-12-26/C31-07.png",
         "/ficheiros/publicar/2026-12-26/C31-08.png"
       ]
+    },
+    "ig": {
+      "id": "18122377085020618",
+      "permalink": "https://www.instagram.com/p/DhaTQdspb0q/"
+    },
+    "fb": {
+      "id": "1507905375729537_122119565709554626"
+    },
+    "publicado": "2026-12-26T11:59:34.445Z",
+    "metricas": [],
+    "atual": {
+      "tipo": "agora",
+      "ts": "2026-12-26T11:59:34.447Z",
+      "ig": {
+        "views": 0,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0,
+        "total_interactions": 0,
+        "follows": 0,
+        "profile_visits": 0
+      },
+      "fb": {
+        "post_media_view": 0,
+        "post_total_media_view_unique": 0,
+        "post_clicks": 0,
+        "post_reactions_by_type_total": {}
+      }
     }
   },
   "R55": {
