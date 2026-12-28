@@ -4487,6 +4487,27 @@
           "post_video_avg_time_watched": 2373,
           "post_video_followers": 0
         }
+      },
+      {
+        "tipo": "7d",
+        "ts": "2026-12-28T09:00:29.202Z",
+        "ig": {
+          "views": 50,
+          "reach": 39,
+          "saved": 0,
+          "shares": 0,
+          "comments": 0,
+          "likes": 3,
+          "total_interactions": 5,
+          "ig_reels_avg_watch_time": 4976,
+          "ig_reels_video_view_total_time": 199063
+        },
+        "fb": {
+          "blue_reels_play_count": 143,
+          "fb_reels_total_plays": 157,
+          "post_video_avg_time_watched": 2369,
+          "post_video_followers": 0
+        }
       }
     ],
     "atual": {
@@ -5200,7 +5221,29 @@
       "id": "4123094601157976"
     },
     "publicado": "2026-12-26T09:00:21.361Z",
-    "metricas": [],
+    "metricas": [
+      {
+        "tipo": "48h",
+        "ts": "2026-12-28T09:00:32.391Z",
+        "ig": {
+          "views": 66,
+          "reach": 45,
+          "saved": 0,
+          "shares": 0,
+          "comments": 0,
+          "likes": 3,
+          "total_interactions": 5,
+          "ig_reels_avg_watch_time": 3567,
+          "ig_reels_video_view_total_time": 160543
+        },
+        "fb": {
+          "blue_reels_play_count": 226,
+          "fb_reels_total_plays": 236,
+          "post_video_avg_time_watched": 1833,
+          "post_video_followers": 0
+        }
+      }
+    ],
     "atual": {
       "tipo": "agora",
       "ts": "2026-12-28T08:28:32.899Z",
@@ -5312,7 +5355,7 @@
     }
   },
   "R58": {
-    "estado": "agendado",
+    "estado": "publicado",
     "quando": "2026-12-28T09:00:00.000Z",
     "peca": {
       "legenda": "Comente QUERO e veja o site da sua casa.\n\nQuatro fotografias de uma casa no Gerês. Só uma abre o site. Qual escolhia?\n\nA sala, um quarto, o terraço ou a piscina. O Sérgio, o dono, escolheu a que melhor mostra esta casa. A piscina, com o vale ao fundo.\n\nA Encosta do Gerês Village está no ar em encostadogeres.com.\n\nQual é a primeira fotografia do site da sua casa?\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #reservasdiretas #turismoportugal #geres #gonthrive",
@@ -5323,6 +5366,36 @@
       "colaboradores": [
         "encostageresvillage"
       ]
+    },
+    "ig": {
+      "id": "18099228902185868",
+      "permalink": "https://www.instagram.com/reel/DhfG-msIaSy/"
+    },
+    "fb": {
+      "id": "1493002118975143"
+    },
+    "publicado": "2026-12-28T09:00:29.200Z",
+    "metricas": [],
+    "atual": {
+      "tipo": "agora",
+      "ts": "2026-12-28T09:00:35.922Z",
+      "ig": {
+        "views": 0,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 0,
+        "ig_reels_video_view_total_time": 0
+      },
+      "fb": {
+        "blue_reels_play_count": 0,
+        "fb_reels_total_plays": 0,
+        "post_video_avg_time_watched": 0,
+        "post_video_followers": 0
+      }
     }
   },
   "C33": {
