@@ -5399,7 +5399,7 @@
     }
   },
   "C33": {
-    "estado": "agendado",
+    "estado": "publicado",
     "quando": "2026-12-28T12:00:00.000Z",
     "peca": {
       "legenda": "Comente QUERO e veja o site da sua casa.\n\nA fotografia da casa à noite, com as luzes acesas, tira-se com o telemóvel. Cinco regras: a hora certa, uns vinte minutos depois do pôr do sol; todas as luzes acesas, por dentro e por fora; o telemóvel apoiado, sem flash; a casa direita, sem inclinar o telemóvel para cima; e uma de dentro, com a lareira ou a mesa posta.\n\nJá tem uma destas no site? Responda sim ou não.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #turismoportugal #fotografia #reservasdiretas #gonthrive",
@@ -5413,6 +5413,36 @@
         "/ficheiros/publicar/2026-12-28/C33-07.png",
         "/ficheiros/publicar/2026-12-28/C33-08.png"
       ]
+    },
+    "ig": {
+      "id": "18078559463491191",
+      "permalink": "https://www.instagram.com/p/Dhfc1gmlOBm/"
+    },
+    "fb": {
+      "id": "1507905375729537_122120079783554626"
+    },
+    "publicado": "2026-12-28T11:59:22.508Z",
+    "metricas": [],
+    "atual": {
+      "tipo": "agora",
+      "ts": "2026-12-28T11:59:22.511Z",
+      "ig": {
+        "views": 0,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0,
+        "total_interactions": 0,
+        "follows": 0,
+        "profile_visits": 0
+      },
+      "fb": {
+        "post_media_view": 0,
+        "post_total_media_view_unique": 0,
+        "post_clicks": 0,
+        "post_reactions_by_type_total": {}
+      }
     }
   },
   "R59": {
