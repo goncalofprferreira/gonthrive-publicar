@@ -4848,6 +4848,30 @@
             "love": 1
           }
         }
+      },
+      {
+        "tipo": "7d",
+        "ts": "2026-12-29T11:59:30.816Z",
+        "ig": {
+          "views": 77,
+          "reach": 25,
+          "saved": 0,
+          "shares": 0,
+          "comments": 0,
+          "likes": 4,
+          "total_interactions": 6,
+          "follows": 0,
+          "profile_visits": 0
+        },
+        "fb": {
+          "post_media_view": 34,
+          "post_total_media_view_unique": 22,
+          "post_clicks": 2,
+          "post_reactions_by_type_total": {
+            "like": 3,
+            "love": 1
+          }
+        }
       }
     ],
     "atual": {
@@ -5637,7 +5661,7 @@
     }
   },
   "C34": {
-    "estado": "agendado",
+    "estado": "publicado",
     "quando": "2026-12-29T12:00:00.000Z",
     "peca": {
       "legenda": "Comente QUERO e veja o site da sua casa.\n\nAntes de fechar 2026, cinco números da sua casa que vale a pena saber de cor:\n\n1. Quantas noites esteve ocupada.\n2. Quantas reservas foram diretas.\n3. De que países vieram os hóspedes.\n4. Quantos dias antes reservaram, em média.\n5. Quantos já tinham ficado antes.\n\nCada um diz alguma coisa sobre o site: a língua que falta, a época que precisa de uma razão para vir, quando mostrar as novidades.\n\nQual destes não sabe? Responda com o número.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #turismoportugal #reservasdiretas #gonthrive",
@@ -5651,6 +5675,36 @@
         "/ficheiros/publicar/2026-12-29/C34-07.png",
         "/ficheiros/publicar/2026-12-29/C34-08.png"
       ]
+    },
+    "ig": {
+      "id": "18158042095554036",
+      "permalink": "https://www.instagram.com/p/DhiBo8kgOfo/"
+    },
+    "fb": {
+      "id": "1507905375729537_122120358333554626"
+    },
+    "publicado": "2026-12-29T11:59:30.814Z",
+    "metricas": [],
+    "atual": {
+      "tipo": "agora",
+      "ts": "2026-12-29T11:59:33.949Z",
+      "ig": {
+        "views": 0,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0,
+        "total_interactions": 0,
+        "follows": 0,
+        "profile_visits": 0
+      },
+      "fb": {
+        "post_media_view": 0,
+        "post_total_media_view_unique": 0,
+        "post_clicks": 0,
+        "post_reactions_by_type_total": {}
+      }
     }
   },
   "R72": {
