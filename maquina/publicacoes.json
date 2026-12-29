@@ -5708,7 +5708,7 @@
     }
   },
   "R72": {
-    "estado": "agendado",
+    "estado": "publicado",
     "quando": "2026-12-29T19:00:00.000Z",
     "peca": {
       "legenda": "Comente QUERO e veja o site da sua casa.\n\n«Casa do Vale», «Casa Vale», «C. do Vale». Três nomes, e é a mesma casa.\n\nNa placa, no mapa e no site. Quem procura o nome da placa encontra outro. Será a mesma casa?\n\nO mesmo nome, igual em todo o lado.\n\nCena de exemplo: a Casa do Vale não existe.\n\nO nome da sua casa está escrito igual em todo o lado?\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #reservasdiretas #turismoportugal #gonthrive",
@@ -5716,6 +5716,36 @@
       "video_fb": "/ficheiros/producao/videos/c057/c057-fb.mp4",
       "capa": "/ficheiros/posts/capas-reels/R72.jpg",
       "duracao": 24.5
+    },
+    "ig": {
+      "id": "18140510209863637",
+      "permalink": "https://www.instagram.com/reel/Dhiwb6QzIFv/"
+    },
+    "fb": {
+      "id": "1701493671374094"
+    },
+    "publicado": "2026-12-29T19:00:21.136Z",
+    "metricas": [],
+    "atual": {
+      "tipo": "agora",
+      "ts": "2026-12-29T19:00:21.138Z",
+      "ig": {
+        "views": 0,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 0,
+        "ig_reels_video_view_total_time": 0
+      },
+      "fb": {
+        "blue_reels_play_count": 0,
+        "fb_reels_total_plays": 0,
+        "post_video_avg_time_watched": 0,
+        "post_video_followers": 0
+      }
     }
   },
   "R76": {
