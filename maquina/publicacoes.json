@@ -5619,7 +5619,29 @@
       "id": "1507905375729537_122120079783554626"
     },
     "publicado": "2026-12-28T11:59:22.508Z",
-    "metricas": [],
+    "metricas": [
+      {
+        "tipo": "48h",
+        "ts": "2026-12-30T11:59:24.925Z",
+        "ig": {
+          "views": 57,
+          "reach": 19,
+          "saved": 0,
+          "shares": 0,
+          "comments": 0,
+          "likes": 2,
+          "total_interactions": 5,
+          "follows": 0,
+          "profile_visits": 2
+        },
+        "fb": {
+          "post_media_view": 2,
+          "post_total_media_view_unique": 1,
+          "post_clicks": 0,
+          "post_reactions_by_type_total": {}
+        }
+      }
+    ],
     "atual": {
       "tipo": "agora",
       "ts": "2026-12-30T11:34:10.620Z",
@@ -5854,7 +5876,7 @@
     }
   },
   "C35": {
-    "estado": "agendado",
+    "estado": "publicado",
     "quando": "2026-12-30T12:00:00.000Z",
     "peca": {
       "legenda": "Comente QUERO e veja o site da sua casa.\n\nUm hóspede publicou uma fotografia linda da sua casa. Pode pô-la no site? A regra geral é que a fotografia é de quem a tirou: pede-se autorização, por escrito; diz-se onde vai aparecer; põe-se o nome de quem a tirou, se quiser; e, se aparecem pessoas que se reconhecem, recorta-se a fotografia ou pede-se também a elas.\n\nA mensagem para pedir está na penúltima página, para copiar. (Regra geral, não é aconselhamento jurídico.)\n\nJá tem fotografias de hóspedes guardadas? Responda sim ou não.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #turismoportugal #fotografia #reservasdiretas #gonthrive",
@@ -5868,6 +5890,36 @@
         "/ficheiros/publicar/2026-12-30/C35-07.png",
         "/ficheiros/publicar/2026-12-30/C35-08.png"
       ]
+    },
+    "ig": {
+      "id": "18122119097032027",
+      "permalink": "https://www.instagram.com/p/Dhkmb21DGdn/"
+    },
+    "fb": {
+      "id": "1507905375729537_122120617011554626"
+    },
+    "publicado": "2026-12-30T11:59:24.922Z",
+    "metricas": [],
+    "atual": {
+      "tipo": "agora",
+      "ts": "2026-12-30T11:59:28.509Z",
+      "ig": {
+        "views": 0,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0,
+        "total_interactions": 0,
+        "follows": 0,
+        "profile_visits": 0
+      },
+      "fb": {
+        "post_media_view": 0,
+        "post_total_media_view_unique": 0,
+        "post_clicks": 0,
+        "post_reactions_by_type_total": {}
+      }
     }
   },
   "R67": {
