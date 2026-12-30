@@ -4876,7 +4876,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-30T07:43:56.111Z",
+      "ts": "2026-12-30T09:00:21.873Z",
       "ig": {
         "views": 85,
         "reach": 28,
@@ -4966,7 +4966,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-30T07:43:59.967Z",
+      "ts": "2026-12-30T09:00:25.058Z",
       "ig": {
         "views": 43,
         "reach": 29,
@@ -5025,11 +5025,32 @@
           "post_video_avg_time_watched": 2085,
           "post_video_followers": 0
         }
+      },
+      {
+        "tipo": "7d",
+        "ts": "2026-12-30T09:00:31.431Z",
+        "ig": {
+          "views": 33,
+          "reach": 25,
+          "saved": 0,
+          "shares": 0,
+          "comments": 0,
+          "likes": 1,
+          "total_interactions": 2,
+          "ig_reels_avg_watch_time": 5632,
+          "ig_reels_video_view_total_time": 146442
+        },
+        "fb": {
+          "blue_reels_play_count": 178,
+          "fb_reels_total_plays": 187,
+          "post_video_avg_time_watched": 2079,
+          "post_video_followers": 0
+        }
       }
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-30T07:44:03.878Z",
+      "ts": "2026-12-30T09:00:27.743Z",
       "ig": {
         "views": 33,
         "reach": 25,
@@ -5042,9 +5063,9 @@
         "ig_reels_video_view_total_time": 146442
       },
       "fb": {
-        "blue_reels_play_count": 177,
-        "fb_reels_total_plays": 186,
-        "post_video_avg_time_watched": 2085,
+        "blue_reels_play_count": 178,
+        "fb_reels_total_plays": 187,
+        "post_video_avg_time_watched": 2079,
         "post_video_followers": 0
       }
     }
@@ -5099,7 +5120,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-30T07:44:08.565Z",
+      "ts": "2026-12-30T09:00:34.194Z",
       "ig": {
         "views": 66,
         "reach": 24,
@@ -5161,7 +5182,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-30T07:44:12.461Z",
+      "ts": "2026-12-30T09:00:37.056Z",
       "ig": {
         "views": 92,
         "reach": 63,
@@ -5230,7 +5251,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-30T07:44:15.611Z",
+      "ts": "2026-12-30T09:00:40.169Z",
       "ig": {
         "views": 103,
         "reach": 31,
@@ -5293,7 +5314,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-30T07:44:19.537Z",
+      "ts": "2026-12-30T09:00:43.339Z",
       "ig": {
         "views": 43,
         "reach": 28,
@@ -5356,7 +5377,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-30T07:44:22.877Z",
+      "ts": "2026-12-30T09:00:46.322Z",
       "ig": {
         "views": 69,
         "reach": 47,
@@ -5425,7 +5446,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-30T07:44:26.157Z",
+      "ts": "2026-12-30T09:00:49.031Z",
       "ig": {
         "views": 89,
         "reach": 22,
@@ -5488,7 +5509,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-30T07:44:29.853Z",
+      "ts": "2026-12-30T09:00:51.906Z",
       "ig": {
         "views": 97,
         "reach": 68,
@@ -5529,20 +5550,42 @@
       "id": "1493002118975143"
     },
     "publicado": "2026-12-28T09:00:29.200Z",
-    "metricas": [],
+    "metricas": [
+      {
+        "tipo": "48h",
+        "ts": "2026-12-30T09:00:57.160Z",
+        "ig": {
+          "views": 305,
+          "reach": 199,
+          "saved": 0,
+          "shares": 0,
+          "comments": 0,
+          "likes": 5,
+          "total_interactions": 7,
+          "ig_reels_avg_watch_time": 4751,
+          "ig_reels_video_view_total_time": 940786
+        },
+        "fb": {
+          "blue_reels_play_count": 195,
+          "fb_reels_total_plays": 210,
+          "post_video_avg_time_watched": 1788,
+          "post_video_followers": 0
+        }
+      }
+    ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-30T07:44:33.350Z",
+      "ts": "2026-12-30T09:00:54.446Z",
       "ig": {
-        "views": 299,
-        "reach": 197,
+        "views": 305,
+        "reach": 199,
         "saved": 0,
         "shares": 0,
         "comments": 0,
-        "likes": 4,
-        "total_interactions": 6,
-        "ig_reels_avg_watch_time": 4720,
-        "ig_reels_video_view_total_time": 925302
+        "likes": 5,
+        "total_interactions": 7,
+        "ig_reels_avg_watch_time": 4751,
+        "ig_reels_video_view_total_time": 940786
       },
       "fb": {
         "blue_reels_play_count": 195,
@@ -5579,7 +5622,7 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-30T07:44:37.023Z",
+      "ts": "2026-12-30T09:00:59.628Z",
       "ig": {
         "views": 57,
         "reach": 19,
@@ -5620,7 +5663,7 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-30T07:44:41.204Z",
+      "ts": "2026-12-30T09:01:03.108Z",
       "ig": {
         "views": 64,
         "reach": 37,
@@ -5661,7 +5704,7 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-30T07:44:44.847Z",
+      "ts": "2026-12-30T09:01:06.190Z",
       "ig": {
         "views": 22,
         "reach": 14,
@@ -5708,7 +5751,7 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-30T07:44:48.162Z",
+      "ts": "2026-12-30T09:01:08.765Z",
       "ig": {
         "views": 67,
         "reach": 21,
@@ -5749,7 +5792,7 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-30T07:44:52.459Z",
+      "ts": "2026-12-30T09:01:12.020Z",
       "ig": {
         "views": 47,
         "reach": 32,
@@ -5770,7 +5813,7 @@
     }
   },
   "R76": {
-    "estado": "agendado",
+    "estado": "publicado",
     "quando": "2026-12-30T09:00:00.000Z",
     "peca": {
       "legenda": "Comente QUERO e veja o site da sua casa.\n\nTrinta de dezembro, nove da noite. «Ainda tem vaga para amanhã?»\n\nUm casal decidiu à última hora passar o fim de ano fora. No site da casa, o telefone e a mensagem estão à vista. Ligam. A resposta chega em minutos.\n\nÀ última hora, decide quem responde mais depressa.\n\nCena de exemplo: o casal e a Casa do Vale são inventados.\n\nQuanto tempo leva a responder a uma mensagem à noite?\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #reservasdiretas #turismoportugal #gonthrive",
@@ -5778,6 +5821,36 @@
       "video_fb": "/ficheiros/producao/videos/c058/c058-fb.mp4",
       "capa": "/ficheiros/posts/capas-reels/R76.jpg",
       "duracao": 23.8
+    },
+    "ig": {
+      "id": "18029209247933835",
+      "permalink": "https://www.instagram.com/reel/DhkQkM2KdQD/"
+    },
+    "fb": {
+      "id": "3219981578172122"
+    },
+    "publicado": "2026-12-30T09:00:21.871Z",
+    "metricas": [],
+    "atual": {
+      "tipo": "agora",
+      "ts": "2026-12-30T09:01:15.025Z",
+      "ig": {
+        "views": 0,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 0,
+        "ig_reels_video_view_total_time": 0
+      },
+      "fb": {
+        "blue_reels_play_count": 0,
+        "fb_reels_total_plays": 0,
+        "post_video_avg_time_watched": 0,
+        "post_video_followers": 0
+      }
     }
   },
   "C35": {
@@ -5933,7 +6006,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-30T07:44:56.429Z",
+      "ts": "2026-12-30T09:01:17.800Z",
       "ig": {
         "views": 36,
         "reach": 21,
@@ -5995,7 +6068,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2026-12-30T07:44:59.990Z",
+      "ts": "2026-12-30T09:01:20.461Z",
       "ig": {
         "views": 677,
         "reach": 476,
