@@ -6364,13 +6364,43 @@
     }
   },
   "R80": {
-    "estado": "agendado",
+    "estado": "publicado",
     "quando": "2027-01-01T00:00:00.000Z",
     "peca": {
       "legenda": "Feliz Ano Novo!\n\nA Gonthrive deseja a todos um bom 2027, com a casa cheia e hóspedes que queiram voltar.\n\n#anonovo #alojamentolocal #gonthrive",
       "video": "/ficheiros/producao/videos/c069/c069.mp4",
       "capa": "/ficheiros/posts/capas-reels/R80.jpg",
       "duracao": 15.5
+    },
+    "ig": {
+      "id": "17977399122238571",
+      "permalink": "https://www.instagram.com/reel/DhocWoRsoxh/"
+    },
+    "fb": {
+      "id": "1690614465868747"
+    },
+    "publicado": "2027-01-01T00:00:18.377Z",
+    "metricas": [],
+    "atual": {
+      "tipo": "agora",
+      "ts": "2027-01-01T00:00:18.379Z",
+      "ig": {
+        "views": 0,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 0,
+        "ig_reels_video_view_total_time": 0
+      },
+      "fb": {
+        "blue_reels_play_count": 0,
+        "fb_reels_total_plays": 0,
+        "post_video_avg_time_watched": 0,
+        "post_video_followers": 0
+      }
     }
   }
 }
