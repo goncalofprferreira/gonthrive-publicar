@@ -5461,7 +5461,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2027-01-01T23:01:21.900Z",
+      "ts": "2027-01-01T23:52:06.006Z",
       "ig": {
         "views": 70,
         "reach": 48,
@@ -5530,7 +5530,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2027-01-01T23:01:24.720Z",
+      "ts": "2027-01-01T23:52:10.917Z",
       "ig": {
         "views": 95,
         "reach": 26,
@@ -5593,7 +5593,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2027-01-01T23:01:27.991Z",
+      "ts": "2027-01-01T23:52:15.062Z",
       "ig": {
         "views": 98,
         "reach": 68,
@@ -5659,17 +5659,17 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2027-01-01T23:01:30.540Z",
+      "ts": "2027-01-01T23:52:19.752Z",
       "ig": {
-        "views": 389,
-        "reach": 258,
+        "views": 392,
+        "reach": 260,
         "saved": 0,
         "shares": 0,
         "comments": 0,
         "likes": 5,
         "total_interactions": 7,
-        "ig_reels_avg_watch_time": 4808,
-        "ig_reels_video_view_total_time": 1245482
+        "ig_reels_avg_watch_time": 4799,
+        "ig_reels_video_view_total_time": 1257574
       },
       "fb": {
         "blue_reels_play_count": 195,
@@ -5728,7 +5728,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2027-01-01T23:01:33.501Z",
+      "ts": "2027-01-01T23:52:24.521Z",
       "ig": {
         "views": 64,
         "reach": 23,
@@ -5791,7 +5791,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2027-01-01T23:01:36.403Z",
+      "ts": "2027-01-01T23:52:28.276Z",
       "ig": {
         "views": 69,
         "reach": 39,
@@ -5854,7 +5854,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2027-01-01T23:01:38.870Z",
+      "ts": "2027-01-01T23:52:32.651Z",
       "ig": {
         "views": 24,
         "reach": 16,
@@ -5923,7 +5923,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2027-01-01T23:01:41.775Z",
+      "ts": "2027-01-01T23:52:37.831Z",
       "ig": {
         "views": 75,
         "reach": 27,
@@ -5986,7 +5986,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2027-01-01T23:01:44.814Z",
+      "ts": "2027-01-01T23:52:42.043Z",
       "ig": {
         "views": 59,
         "reach": 40,
@@ -6049,7 +6049,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2027-01-01T23:01:47.853Z",
+      "ts": "2027-01-01T23:52:46.226Z",
       "ig": {
         "views": 45,
         "reach": 27,
@@ -6118,7 +6118,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2027-01-01T23:01:50.671Z",
+      "ts": "2027-01-01T23:52:49.919Z",
       "ig": {
         "views": 85,
         "reach": 24,
@@ -6156,10 +6156,32 @@
       "id": "1909739023690633"
     },
     "publicado": "2026-12-30T23:15:08.942Z",
-    "metricas": [],
+    "metricas": [
+      {
+        "tipo": "48h",
+        "ts": "2027-01-01T23:52:57.607Z",
+        "ig": {
+          "views": 52,
+          "reach": 36,
+          "saved": 0,
+          "shares": 0,
+          "comments": 0,
+          "likes": 4,
+          "total_interactions": 6,
+          "ig_reels_avg_watch_time": 3280,
+          "ig_reels_video_view_total_time": 127925
+        },
+        "fb": {
+          "blue_reels_play_count": 232,
+          "fb_reels_total_plays": 250,
+          "post_video_avg_time_watched": 1968,
+          "post_video_followers": 0
+        }
+      }
+    ],
     "atual": {
       "tipo": "agora",
-      "ts": "2027-01-01T23:01:54.535Z",
+      "ts": "2027-01-01T23:52:53.450Z",
       "ig": {
         "views": 52,
         "reach": 36,
@@ -6408,7 +6430,7 @@
     ],
     "atual": {
       "tipo": "agora",
-      "ts": "2027-01-01T23:01:57.297Z",
+      "ts": "2027-01-01T23:53:00.718Z",
       "ig": {
         "views": 678,
         "reach": 476,
@@ -6448,17 +6470,17 @@
     "metricas": [],
     "atual": {
       "tipo": "agora",
-      "ts": "2027-01-01T23:02:00.244Z",
+      "ts": "2027-01-01T23:53:05.130Z",
       "ig": {
-        "views": 318,
-        "reach": 247,
+        "views": 319,
+        "reach": 248,
         "saved": 0,
         "shares": 1,
         "comments": 0,
         "likes": 3,
         "total_interactions": 5,
-        "ig_reels_avg_watch_time": 2812,
-        "ig_reels_video_view_total_time": 753834
+        "ig_reels_avg_watch_time": 2808,
+        "ig_reels_video_view_total_time": 755361
       },
       "fb": {
         "blue_reels_play_count": 177,
