@@ -6202,7 +6202,7 @@
     }
   },
   "R65": {
-    "estado": "agendado",
+    "estado": "publicado",
     "quando": "2027-01-02T09:00:00.000Z",
     "peca": {
       "legenda": "Comente QUERO e veja o site da sua casa.\n\nHá uma parte do site que quase ninguém desenha, o fundo da página. E é lá que o hóspede vê se a casa é a sério.\n\nNo fundo da página da Oryza está a morada inteira, o telefone e o email, e o registo do alojamento local. Quem desce até aqui encontra quem está por trás da casa.\n\nO que está hoje no fundo da página do seu site?\n\nSite no ar em oryzaguesthouse.com, mostrado com autorização da casa.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #reservasdiretas #turismoportugal #gonthrive",
@@ -6213,6 +6213,35 @@
       "colaboradores": [
         "oryzaguesthouse"
       ]
+    },
+    "ig": {
+      "id": "18174948748480168",
+      "permalink": "https://www.instagram.com/reel/Dhr-8dzNE3j/"
+    },
+    "fb": {
+      "id": "1732004648427470"
+    },
+    "publicado": "2027-01-02T09:00:21.047Z",
+    "metricas": [],
+    "atual": {
+      "tipo": "agora",
+      "ts": "2027-01-02T09:00:21.049Z",
+      "ig": {
+        "views": 0,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 0,
+        "ig_reels_video_view_total_time": 0
+      },
+      "fb": {
+        "blue_reels_play_count": 0,
+        "fb_reels_total_plays": 0,
+        "post_video_avg_time_watched": 0
+      }
     }
   },
   "C37": {
