@@ -6267,7 +6267,7 @@
     }
   },
   "C37": {
-    "estado": "agendado",
+    "estado": "publicado",
     "quando": "2027-01-02T12:00:00.000Z",
     "peca": {
       "legenda": "Comente QUERO e veja o site da sua casa.\n\nAs palavras para o site da sua casa já foram escritas, pelos hóspedes. Leia as opiniões do ano, sublinhe as palavras que se repetem, escolha as três que mais aparecem e ponha-as no primeiro ecrã e na página dos quartos, com as suas palavras. Uma opinião inteira, tal como está, só com autorização de quem a escreveu.\n\nQual é a palavra que mais lhe escrevem? Responda com uma palavra.\n\nComente QUERO e veja o site da sua casa.\n\n#alojamentolocal #turismoportugal #hospitalidade #reservasdiretas #gonthrive",
@@ -6281,6 +6281,36 @@
         "/ficheiros/publicar/2027-01-02/C37-07.png",
         "/ficheiros/publicar/2027-01-02/C37-08.png"
       ]
+    },
+    "ig": {
+      "id": "18174102670484774",
+      "permalink": "https://www.instagram.com/p/DhsU02MoNtr/"
+    },
+    "fb": {
+      "id": "1507905375729537_122121409749554626"
+    },
+    "publicado": "2027-01-02T11:59:34.057Z",
+    "metricas": [],
+    "atual": {
+      "tipo": "agora",
+      "ts": "2027-01-02T11:59:34.059Z",
+      "ig": {
+        "views": 0,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "comments": 0,
+        "likes": 0,
+        "total_interactions": 0,
+        "follows": 0,
+        "profile_visits": 0
+      },
+      "fb": {
+        "post_media_view": 0,
+        "post_total_media_view_unique": 0,
+        "post_clicks": 0,
+        "post_reactions_by_type_total": {}
+      }
     }
   },
   "R66": {
